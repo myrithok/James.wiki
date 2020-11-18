@@ -37,7 +37,6 @@ Samuel Alderson
 Instructor: Dr. Jacques Carette
 Course: Computer Science 4ZP6
 Date: October 19th, 2020
-
 # Table of Contents
 ### [1](#1). Introduction
 - [1.1](#1.1) The Purpose of the Project
@@ -49,7 +48,7 @@ Date: October 19th, 2020
 - [1.4](#1.4) Definitions, Acronyms, and Abbreviations
 - [1.5](#1.5) References
 - [1.6](#1.6) Document Overview
-### [2](#2). Product Overview
+###[2](#2). Product Overview
 - [2.1](#2.1) Product Perspective
     - [2.1.1](#2.1.1) Context of Requirements
     - [2.1.2](#2.1.2) System Interfaces
@@ -63,7 +62,7 @@ Date: October 19th, 2020
 - [2.4](#2.4) User Characteristics
 - [2.5](#2.5) Assumptions and Dependencies
 - [2.6](#2.6) Apportioning of Requirements
-### [3](#3). Specific Requirements
+###[3](#3). Specific Requirements
 - [3.1](#3.1) External Interfaces
 - [3.2](#3.2) Functional
 - [3.3](#3.3) Usability Requirements
@@ -73,7 +72,7 @@ Date: October 19th, 2020
 - [3.7](#3.7) Design and Implementation
 ### [4](#4). Verification
 ### [5](#5). Project Planning
-#### [6](#6). Citations
+### [6](#6). Citations
 
 ## 1. Introduction <a name="1"></a>
 #### 1.1 The Purpose of the Project <a name="1.1"></a>
@@ -398,80 +397,107 @@ There are no future requirements to be implemented past the duration of the caps
 ## 3. Specific Requirements <a name="3"></a>
 #### 3.1 External Interfaces <a name="3.1"></a>
 
-User Interfaces
+###### User Interfaces
 
 ID: 3-1-1 <a name="3-1-1"></a>
+
 Type: Non-functional
-Description
-The tool shall have a frontend web application interface
-Rationale
-The tool will be accessible on a web browser
-Fit Criterion
-The tool is always easy to access
-Priority
-Very High
+
+Description: The tool shall have a frontend web application interface
+
+Rationale: The tool will be accessible on a web browser
+
+Fit Criterion: The tool is always easy to access
+
+Priority: Very High
 
 
 ID: 3-1-2 <a name="3-1-2"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application shall contain easy to manage toolbars, buttons, panes, containers, and grids.
-Rationale
+
+Rationale:
 The application is easy to control via keyboard and mouse
-Fit Criterion
+
+Fit Criterion:
 The tool will be simple for anyone to use
-Priority
+
+Priority:
 Very High
-Hardware Interfaces
+
+###### Hardware Interfaces
 
 No hardware requirements can be specified.
 
-Software Interfaces
+###### Software Interfaces
 
 ID: 3-1-3 <a name="3-1-3"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall allow the import of text documents via text data format
-Rationale
+
+Rationale:
 The application will operate on user corpus text files
-Fit Criterion
+
+Fit Criterion:
 The tool operates on any user stored text data
-Priority
+
+Priority:
 High
 
 
 ID: 3-1-4 <a name="3-1-4"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall allow the export of text documents via text data format
-Rationale
+
+Rationale:
 The application will output processed text files
-Fit Criterion
+
+Fit Criterion:
 The tool operation result can always be outputted in text file format.
-Priority
+
+Priority:
 High
 
 ID: 3-1-5 <a name="3-1-5"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall allow the import of excel sheets via CSV data format
-Rationale
+
+Rationale:
 The application will operate on preprocessed user excel sheets
-Fit Criterion
+
+Fit Criterion:
 The tool operates on any CSV preprocessed data
-Priority
+
+Priority:
 High
 
 
 ID: 3-1-6 <a name="3-1-6"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall allow the export of excel sheets via CSV data format
-Rationale
+
+Rationale:
 The application will output processed text files in CSV format
-Fit Criterion
+
+Fit Criterion:
 The tool operation result can always be outputted in CSV format
-Priority
+
+Priority:
 High
 
 
@@ -480,53 +506,73 @@ High
 
 #### 3.2 Functional <a name="3.2"></a>
 
-Machine Learning
+###### Machine Learning
 
 ID: 3-2-1 <a name="3-2-1"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall implement unsupervised machine learning technology to process texts 
-Rationale
+
+Rationale:
 The tool can process texts to detect patterns adaptively without explicit programmer intervention
-Fit Criterion
+
+Fit Criterion:
 The tool exhibits automated learning all of the time
-Priority
+
+Priority:
 Very High
 
-Data Preprocessing
+###### Data Preprocessing
 
 ID: 3-2-2 <a name="3-2-2"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall filter out numerals, stop words, and newline characters
-Rationale
+
+Rationale:
 The tool will perform preprocessing to clean the data of spurious content
-Fit Criterion
+
+Fit Criterion:
 The tool must remove numerals, stop words, and newline characters first all of the time
-Priority
+
+Priority:
 Very High
 
 ID: 3-2-3 <a name="3-2-3"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall turn all word letters to lowercase
-Rationale
+
+Rationale:
 The tool will reduce the number of unique words in the dictionary by removing capital letters
-Fit Criterion
+
+Fit Criterion:
 The tool must turn all letters within a new text to lowercase every time 
-Priority
+
+Priority:
 Very High
 
 
 ID: 3-2-4 <a name="3-2-4"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall break strings into tokens of words
-Rationale
+
+Rationale:
 The tool will operate on a list of words 
-Fit Criterion
+
+Fit Criterion:
 The tool must tokenize new text all of the time
-Priority
+
+Priority:
 Very High
 
 
@@ -535,81 +581,111 @@ Very High
 
 
 ID: 3-2-5 <a name="3-2-5"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall perform stemming to reduce each word to its lemma
-Rationale
+
+Rationale:
 The tool will remove suffixes and prefixes from words to reduce the total number of unique words in the dictionary
-Fit Criterion
+
+Fit Criterion:
 The tool must run a new text through stemming all of the time  
-Priority
+
+Priority:
 Very High
 
 
 ID: 3-2-6 <a name="3-2-6"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall perform negation handling to convert words with apostrophes to their standard lexicon.
-Rationale
+
+Rationale:
 The tool will convert contraction words to their base components for the NLP algorithms.
-Fit Criterion
+
+Fit Criterion:
 The tool must run a new text through negation handling all of the time  
-Priority
+
+Priority:
 Very High
 
 
 
 
 ID: 3-2-7 <a name="3-2-7"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall normalize the data so words of various forms will be converted to their canonical form.
-Rationale
+
+Rationale:
 The tool will normalize words in order to help group together words with the same meaning but different forms.
-Fit Criterion
+
+Fit Criterion:
 The tool must run a new text through normalization all of the time  
-Priority
+
+Priority:
 Very High
 
 
 ID: 3-2-8 <a name="3-2-8"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall remove noise from the data using regular expressions.
-Rationale
+
+Rationale:
 Noise does not add meaning or information to the data.
-Fit Criterion
+
+Fit Criterion:
 The tool will remove noise from a new text all of the time.
-Priority
+
+Priority:
 Very High
 
 
 
 
 
-Topic Modelling
+###### Topic Modelling
 
 ID: 3-2-9 <a name="3-2-9"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall acquire the user specified number of components to detect in a corpus text
-Rationale
+
+Rationale:
 The tool can detect the number of components specified by the user 
-Fit Criterion
+
+Fit Criterion:
 The tool will detect the user specified number of components all the time
-Priority
+
+Priority:
 High
 
 
 ID: 3-2-10 <a name="3-2-10"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall build an LDA model from the preprocessed data
-Rationale
+
+Rationale:
 The tool will build a topic model through LDA
-Fit Criterion
+
+Fit Criterion:
 The tool must build a topic model all of the time
-Priority
+
+Priority:
 Very High
 
 
@@ -617,26 +693,36 @@ Very High
 
 
 ID: 3-2-11 <a name="3-2-11"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall infer the topics from the LDA model
-Rationale
+
+Rationale:
 The tool will have a predefined set of topics to apply to the newly built LDA model
-Fit Criterion
+
+Fit Criterion:
 The tool will infer the topics correctly 80% of the time
-Priority
+
+Priority:
 High
 
 
 ID: 3-2-12 <a name="3-2-12"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall categorize a text file by the topics it covers
-Rationale
+
+Rationale:
 The tool will classify the users text files by the components
-Fit Criterion
+
+Fit Criterion:
 The tool will categorize a document correctly 70% of the time
-Priority
+
+Priority:
 High
 
 
@@ -644,107 +730,147 @@ High
 
 
 
-Sentiment Analysis
+###### Sentiment Analysis
 
 ID: 3-2-13 <a name="3-2-13"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall categorize text by sentiment
-Rationale
+
+Rationale:
 The tool can detect positive, negative, or neutral sentiments within a text
-Fit Criterion
+
+Fit Criterion:
 The tool will detect the sentiment within a text correctly %70 of the time
-Priority
+
+Priority:
 High
 
 
 ID: 3-2-14 <a name="3-2-14"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall detect a sentiment within a component of the topic model
-Rationale
+
+Rationale:
 The tool can detect a spectrum of positive to negative sentiments towards topics
-Fit Criterion
+
+Fit Criterion:
 The tool will detect a topics  sentiment correctly 80% of the time
-Priority
+
+Priority:
 High
 
 
-GUI 
+###### GUI 
 
 ID: 3-2-15 <a name="3-2-15"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall receive text files through the user interface and send it to the backend to be processed.
-Rationale
+
+Rationale:
 The user need not interact directly with the processing application, but rather through a user interface.
-Fit Criterion
+
+Fit Criterion:
 The tool will send the user’s input to the backend 100% of the time.
-Priority
+
+Priority:
 High
 
 
 ID: 3-2-16 <a name="3-2-16"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall contain drop zones for multiple file uploads by the user
-Rationale
+
+Rationale:
 The user will be able to upload multiple files for comparing results
-Fit Criterion
+
+Fit Criterion:
 The application will accept multiple file uploads all of the time
-Priority
+
+Priority:
 Very High
 
 
 
 
 ID: 3-2-17 <a name="3-2-17"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall contain a button to clear the current uploaded files
-Rationale
+
+Rationale:
 The user must be able to change the files being uploaded
-Fit Criterion
+
+Fit Criterion:
 The application can clear contents all of the time
-Priority
+
+Priority:
 Very High
 
 
 ID: 3-2-18 <a name="3-2-18"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall contain a button to execute file processing
-Rationale
+
+Rationale:
 The user will be able to process the files being uploaded
-Fit Criterion
+
+Fit Criterion:
 The application can process files at any time
-Priority
+
+Priority:
 Very High
 
 
 
 
 ID: 3-2-19 <a name="3-2-19"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall contain a visual state to indicate the backend is processing the data
-Rationale
+
+Rationale:
 The user will have some indication that work is being processed
-Fit Criterion
+
+Fit Criterion:
 The application will always inform the user when it  is loading/processing
-Priority
+
+Priority:
 Very High
 
 
 ID: 3-2-20 <a name="3-2-20"></a>
+
 Type: Functional
-Description
+
+Description:
 The application shall contain a section to display the historic results of processed files.
-Rationale
+
+Rationale:
 The user will be able to see action histories via the apps  container
-Fit Criterion
+
+Fit Criterion:
 The user can view their entire action histories at any time
-Priority
+
+Priority:
 Very High
 
 
@@ -752,26 +878,36 @@ Very High
 
 
 ID: 3-2-21 <a name="3-2-21"></a>
+
 Type: Functional
-Description
+
+Description:
 The app will contain an element to represent the file containing the results generated from each execution
-Rationale
+
+Rationale:
 The user will be able to retrieve a results file
-Fit Criterion
+
+Fit Criterion:
 The app has a an element representing each run of the algorithm all of the time 
-Priority
+
+Priority:
 Very High
 
 
 ID: 3-2-22 <a name="3-2-22"></a>
+
 Type: Functional
-Description
+
+Description:
 Clicking on the file element from requirement 3-2-18 shall download the file to the user device
-Rationale
+
+Rationale:
 The user will be able to download the results
-Fit Criterion
+
+Fit Criterion:
 The user can download the results file elements all of the time
-Priority
+
+Priority:
 Very High
 
 
@@ -779,54 +915,75 @@ Very High
 
 
 ID: 3-2-23 <a name="3-2-23"></a>
+
 Type: Functional
-Description
+
+Description:
 The tool shall report on the statistical results through visualization on the GUI
-Rationale
+
+Rationale:
 The tool will provide visualization on the results of the data processed
-Fit Criterion
+
+Fit Criterion:
 The tool can provide data visualization 100% of the time.
-Priority
+
+Priority:
 Medium
 
 #### 3.3 Usability Requirements  <a name="3.3"></a>
 
-Cultural and Political Requirements
+###### Cultural and Political Requirements
 
 ID: 3-3-1  <a name="3-3-1"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application shall not contain text, images, or media that is purposely offensive
-Rationale
+
+Rationale:
 The application does not emotionally harm its users
-Fit Criterion
+
+Fit Criterion:
 Persons of any ethnic or religious group can use the tool without fear of prejudice
-Priority
+
+Priority:
 High
-Legal Requirements
+
+###### Legal Requirements
 
 ID: 3-3-2 <a name="3-3-2"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The tool shall comply with all relevant privacy acts
-Rationale
+
+Rationale:
 The tool is legally bound to comply with privacy standards
-Fit Criterion
+
+Fit Criterion:
 The tool will comply with privacy standards all of the time
-Priority
+
+Priority:
 Very High
 
-Usability Requirements
+###### Usability Requirements
 
 ID: 3-3-3 <a name="3-3-3"></a>
+
 Type: Non-functional
-Description
+
+Description:
 A user above the age of 12 should be able to understand and utilize all features of the UI
-Rationale
+
+Rationale:
 The application will be simple and easy to understand for nonexperts
-Fit Criterion
+
+Fit Criterion:
 The application is usable for most of the population
-Priority
+
+Priority:
 Medium
 
 
@@ -834,53 +991,73 @@ Medium
 
 
 ID: 3-3-4 <a name="3-3-4"></a>
+
 Type: Non-functional
-Description
+
+Description:
 A user will be able to understand and utilize the features in less than 5 minutes.
-Rationale
+
+Rationale:
 The application will have good performance and response time.
-Fit Criterion
+
+Fit Criterion:
 The user has a good experience with the application.
-Priority
+
+Priority:
 Medium
 
-Look and Feel Requirements
+###### Look and Feel Requirements
 
 ID: 3-3-5 <a name="3-3-5"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The frontend UI shall provide simple clear instructions for operating the application
-Rationale
+
+Rationale:
 The application will be operable in a self-contained manner
-Fit Criterion
+
+Fit Criterion:
 All users will be able to operate the application with recourse to another source of information
-Priority
+
+Priority:
 Medium
 
 
 
 
 ID: 3-3-6 <a name="3-3-6"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The required data type for inputs and outputs shall be clearly labelled
-Rationale
+
+Rationale:
 The labels ensure the user will always know which data type applies to any operation
-Fit Criterion
+
+Fit Criterion:
 Users will identify the correct data type all of the time
-Priority
+
+Priority:
 Medium
 
 
 ID: 3-3-7 <a name="3-3-7"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application will have a modern design which is pleasant to view and use.
-Rationale
+
+Rationale:
 The design will ensure the users view the application as trustworthy and of high quality.
-Fit Criterion
+
+Fit Criterion:
 Users will be satisfied with the look of the application
-Priority
+
+Priority:
 Medium
 
 
@@ -888,46 +1065,61 @@ Medium
 
 
 ID: 3-3-8 <a name="3-3-8"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application will not display unsolicited windows or graphics
-Rationale
+
+Rationale:
 The design will ensure the users are not distracted or annoyed by obstructing pages and windows.
-Fit Criterion
+
+Fit Criterion:
 Users will be satisfied with the look of the application
-Priority
+
+Priority:
 Medium
 
 #### 3.4 Operational Requirements  <a name="3.4"></a>
 
-Expected Physical Environment
+###### Expected Physical Environment
 
 ID: 3-4-1 <a name="3-4-1"></a>
+
 Type: Non-functional
-Description
+
+Description:
 Users shall access the tool at a personal computer in normal environmental conditions
-Rationale
+
+Rationale:
 The users will be responsible and operate a computer in their preferred environmental conditions
-Fit Criterion
+
+Fit Criterion:
 The users operate the tool in controlled conditions all of the time
-Priority
+
+Priority:
 Very Low
-Expected Technological Requirements
+###### Expected Technological Requirements
 
 
 ID: 3-4-2 <a name="3-4-2"></a>
+
 Type: Non-functional
-Description
+
+Description:
 Users shall interact with a computer of generally modern technology
-Rationale
+
+Rationale:
 The users will be responsible for their standard of computer technology
-Fit Criterion
+
+Fit Criterion:
 The users operate the tool with sufficiently powerful computer technology all of the time
-Priority
+
+Priority:
 Very Low
 
 
-Partner Application 
+###### Partner Application 
 
 No partner application requirements can be specified.
 
@@ -947,158 +1139,213 @@ No partner application requirements can be specified.
 
 #### 3.5 Quality of Service  <a name="3.5"></a>
 
-Performance Requirements
+###### Performance Requirements
 
 ID: 3-5-1 <a name="3-5-1"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The GUI buttons shall have a maximum response time of ½ seconds to all valid user interactions 
-Rationale
+
+Rationale:
 The user will not experience delay with GUI interactions
-Fit Criterion
+
+Fit Criterion:
 Users will experience the maximum response time 95% of the time.
-Priority
+
+Priority:
 High
 
-Precision Requirements
+###### Precision Requirements
 
 ID: 3-5-2 <a name="3-5-2"></a>
+
 Type: Non-functional
-Description
+
+Description:
 All floating point variable outpoints shall be accurate to two decimal places
-Rationale
+
+Rationale:
 The user will have two decimal points of precision
-Fit Criterion
+
+Fit Criterion:
 All user will experience two decimal points of precision all of the time
-Priority
+
+Priority:
 Low
-Reliability and Availability Requirements
+###### Reliability and Availability Requirements
 
 ID: 3-5-3 <a name="3-5-3"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application shall be available for use 24 hours a day, and 365 days a year
-Rationale
+
+Rationale:
 The application will be available at any time it is needed by a user
-Fit Criterion
+
+Fit Criterion:
 All users can access the application all of the time
-Priority
+
+Priority:
 Medium
 
-Capacity Requirements
+###### Capacity Requirements
 
 ID: 3-5-4 <a name="3-5-4"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application shall serve all users at any time
-Rationale
+
+Rationale:
 There is no limit to the number of users
-Fit Criterion
+
+Fit Criterion:
 A user can access the application all of the time
-Priority
+
+Priority:
 High
 
 
 
 
-Security
+###### Security
 
 ID: 3-5-5 <a name="3-5-5"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The tool shall not collect user data
-Rationale
+
+Rationale:
 The users privacy will always be maintained
-Fit Criterion
+
+Fit Criterion:
 A tool maintains privacy of the user at all times
-Priority
+
+Priority:
 High
 #### 3.6 Standards Compliance <a name="3.6"></a>
 
 ID: 3-6-1 <a name="3-6-1"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The application shall adhere to all terms and conditions set out by McMaster University’s Academic Integrity regulations
-Rationale
+
+Rationale:
 The application developers will not use others ideas without permission
-Fit Criterion
+
+Fit Criterion:
 All ideas put into the application are originally created by the developers
-Priority
+
+Priority:
 Very High
 
 ID: 3-6-2 <a name="3-6-2"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The project results shall meet the standards set by the course instructor
-Rationale
+
+Rationale:
 The course of the project will follow the high standard set by the instructor
-Fit Criterion
+
+Fit Criterion:
 The tool will meet the instructors standards all of the time
-Priority
+
+Priority:
 High
 #### 3.7 Design and Implementation <a name="3.7"></a>
 
-Installation
+###### Installation
 
 ID: 3-7-1 <a name="3-7-1"></a>
+
 Type: Non-functional
-Description
+
+Description:
 Users shall install a web browser on their computer device
-Rationale
+
+Rationale:
 The tool will run smoothly provided the user installs a web browser
-Fit Criterion
+
+Fit Criterion:
 The tool will run smoothly on a web browser all of the time
-Priority
+
+Priority:
 Very Low
 
 
-Distribution
+###### Distribution
 
 No distribution requirements can be specified.
 
-Maintainability
+###### Maintainability
 
 ID: 3-7-2 <a name="3-7-2"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The tool software shall be updated on an “as-needed” basis
-Rationale
+
+Rationale:
 The tool will have updates as required
-Fit Criterion
+
+Fit Criterion:
 The tool will always be updated whenever necessary
-Priority
+
+Priority:
 Low
 
 
 ID: 3-7-3 <a name="3-7-3"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The tool shall be easily modifiable for the addition of further features
-Rationale
+
+Rationale:
 The tool will be modified in the case a client requests new features
-Fit Criterion
+
+Fit Criterion:
 The tool will be modified every time a client requests new features
-Priority
+
+Priority:
 Medium
 
-Reusability
+###### Reusability
 
 No reusability requirements can be specified.
 
-Portability
+###### Portability
 
 ID: 3-7-4 <a name="3-7-4"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The tool shall run on Windows, Linux, and MacIntosh environments
-Rationale
+
+Rationale:
 The tool will be portable between operating systems
-Fit Criterion
+
+Fit Criterion:
 The tool can ported between operating systems all of the time
-Priority
+
+Priority:
 Medium
 
-Cost
+###### Cost
 
 No cost requirements can be specified.
 
@@ -1116,30 +1363,40 @@ No cost requirements can be specified.
 
 
 
-Deadline
+###### Deadline
 
 ID: 3-7-5 <a name="3-7-5"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The tool shall be available for showcase on April 8th, 2021
-Rationale
+
+Rationale:
 The Faculty of Engineering Capstone Day will be the deadline for the tool
-Fit Criterion
+
+Fit Criterion:
 All materials for the tool are available for showcase on capstone day
-Priority
+
+Priority:
 Very High
 
-Proof of Concept
+###### Proof of Concept
     
 ID: 3-7-6 <a name="3-7-6"></a>
+
 Type: Non-functional
-Description
+
+Description:
 The first prototype shall be available October 28th, 2020
-Rationale
+
+Rationale:
 A very coarse prototype will provide proof of concept
-Fit Criterion
+
+Fit Criterion:
 All deliverables scheduled will be available on time
-Priority
+
+Priority:
 Very High
 
 ## 4. Verification  <a name="4"></a>
