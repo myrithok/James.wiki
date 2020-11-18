@@ -48,7 +48,7 @@ Date: October 19th, 2020
 - [1.4](#1.4) Definitions, Acronyms, and Abbreviations
 - [1.5](#1.5) References
 - [1.6](#1.6) Document Overview
-###[2](#2). Product Overview
+### [2](#2). Product Overview
 - [2.1](#2.1) Product Perspective
     - [2.1.1](#2.1.1) Context of Requirements
     - [2.1.2](#2.1.2) System Interfaces
@@ -62,7 +62,7 @@ Date: October 19th, 2020
 - [2.4](#2.4) User Characteristics
 - [2.5](#2.5) Assumptions and Dependencies
 - [2.6](#2.6) Apportioning of Requirements
-###[3](#3). Specific Requirements
+### [3](#3). Specific Requirements
 - [3.1](#3.1) External Interfaces
 - [3.2](#3.2) Functional
 - [3.3](#3.3) Usability Requirements
