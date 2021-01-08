@@ -399,7 +399,8 @@ There are no future requirements to be implemented past the duration of the caps
 
 ###### User Interfaces
 
-ID: 3-1-1 <a name="3-1-1"></a>
+ID: 3-1-1 <a name="3-1-1"></a> 
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -412,7 +413,8 @@ Fit Criterion: The tool is always easy to access
 Priority: Very High
 
 
-ID: 3-1-2 <a name="3-1-2"></a>
+ID: 3-1-2 <a name="3-1-2"></a> 
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -435,11 +437,12 @@ No hardware requirements can be specified.
 ###### Software Interfaces
 
 ID: 3-1-3 <a name="3-1-3"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link)) 
 
 Type: Functional
 
 Description:
-The application shall allow the import of text documents via text data format
+The application shall allow the import of text documents via UTF-8 text data format
 
 Rationale:
 The application will operate on user corpus text files
@@ -451,12 +454,13 @@ Priority:
 High
 
 
-ID: 3-1-4 <a name="3-1-4"></a>
+ID: 3-1-4 <a name="3-1-4"></a> 
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
 Description:
-The application shall allow the export of text documents via text data format
+The application shall allow the export of text documents via UTF-8 text data format
 
 Rationale:
 The application will output processed text files
@@ -467,6 +471,7 @@ The tool operation result can always be outputted in text file format.
 Priority:
 High
 
+<!---
 ID: 3-1-5 <a name="3-1-5"></a>
 
 Type: Functional
@@ -482,8 +487,9 @@ The tool operates on any CSV preprocessed data
 
 Priority:
 High
+-->
 
-
+<!---
 ID: 3-1-6 <a name="3-1-6"></a>
 
 Type: Functional
@@ -499,7 +505,7 @@ The tool operation result can always be outputted in CSV format
 
 Priority:
 High
-
+-->
 
 
 
@@ -508,7 +514,8 @@ High
 
 ###### Machine Learning
 
-ID: 3-2-1 <a name="3-2-1"></a>
+ID: 3-2-1 <a name="3-2-1"></a> 
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -524,9 +531,44 @@ The tool exhibits automated learning all of the time
 Priority:
 Very High
 
+ID: 3-2-24 <a name="3-2-24"></a> 
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool shall implement supervised machine learning technology to process texts 
+
+Rationale:
+The tool can process texts to detect patterns adaptively with pre-training
+
+Fit Criterion:
+The tool exhibits semi-automated learning all of the time
+
+Priority:
+Very High
+
+ID: 3-2-25 <a name="3-2-25"></a> 
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The naive bayes algorithm is used for unsupervised text classification 
+
+Rationale:
+The naive bayes machine learning algorithm is very accurate
+
+Fit Criterion:
+The unsupervised machine learning is accurate all of the time
+
+Priority:
+Very High
+
 ###### Data Preprocessing
 
 ID: 3-2-2 <a name="3-2-2"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -543,6 +585,7 @@ Priority:
 Very High
 
 ID: 3-2-3 <a name="3-2-3"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -560,6 +603,7 @@ Very High
 
 
 ID: 3-2-4 <a name="3-2-4"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -581,6 +625,7 @@ Very High
 
 
 ID: 3-2-5 <a name="3-2-5"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -598,6 +643,7 @@ Very High
 
 
 ID: 3-2-6 <a name="3-2-6"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -617,6 +663,7 @@ Very High
 
 
 ID: 3-2-7 <a name="3-2-7"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -634,6 +681,7 @@ Very High
 
 
 ID: 3-2-8 <a name="3-2-8"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -649,13 +697,62 @@ The tool will remove noise from a new text all of the time.
 Priority:
 Very High
 
+ID: 3-2-26 <a name="3-2-26"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
+Type: Functional
 
+Description:
+The tool creates a dictionary of the corpora list of words 
+
+Rationale:
+A dictionary maps a key to each word used in the model
+
+Fit Criterion:
+The will requires a dictionary for modelling all of the time
+
+Priority:
+Very High
+
+ID: 3-2-27 <a name="3-2-27"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool creates a corpus, which is a vector form of words and there frequencies 
+
+Rationale:
+A corpus is the input into the machine learning model
+
+Fit Criterion:
+The tool will require a corpus for machine learning all of the time
+
+Priority:
+Very High
+
+ID: 3-2-29 <a name="3-2-29"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool converts text into a list of distinct sentences
+
+Rationale:
+A list of sentences is needed to infer topics and sentiments
+
+Fit Criterion:
+The tool will convert a string to a list of strings all of the time
+
+Priority:
+Very High
 
 
 ###### Topic Modelling
 
 ID: 3-2-9 <a name="3-2-9"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -673,6 +770,7 @@ High
 
 
 ID: 3-2-10 <a name="3-2-10"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -693,6 +791,7 @@ Very High
 
 
 ID: 3-2-11 <a name="3-2-11"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -710,6 +809,7 @@ High
 
 
 ID: 3-2-12 <a name="3-2-12"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -725,6 +825,40 @@ The tool will categorize a document correctly 70% of the time
 Priority:
 High
 
+ID: 3-2-30 <a name="3-2-30"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool shall compute the optimal number of topics with coherence scoring
+
+Rationale:
+If the number of topics is not specified by the user then the model chooses the optimal
+
+Fit Criterion:
+The model will operate with the conditions of optimal coherence score by default if not otherwise specified
+
+Priority:
+High
+
+ID: 3-2-31 <a name="3-2-31"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool shall identify the topic from each sentence in a text
+
+Rationale:
+The topic model infers topics from strings 
+
+Fit Criterion:
+The machine learning model will predict topics from sentences all of the time
+
+Priority:
+High
+
 
 
 
@@ -733,6 +867,7 @@ High
 ###### Sentiment Analysis
 
 ID: 3-2-13 <a name="3-2-13"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -750,6 +885,7 @@ High
 
 
 ID: 3-2-14 <a name="3-2-14"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -765,10 +901,27 @@ The tool will detect a topics  sentiment correctly 80% of the time
 Priority:
 High
 
+ID: 3-2-32 <a name="3-2-32"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool shall load and use predefined sentiment models to detect sentiment in text
+
+Rationale:
+The web provides free to use sentiment models
+
+Fit Criterion:
+The tool will apply a sentiment model all of the time
+
+Priority:
+High
 
 ###### GUI 
 
 ID: 3-2-15 <a name="3-2-15"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -786,6 +939,7 @@ High
 
 
 ID: 3-2-16 <a name="3-2-16"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -805,6 +959,7 @@ Very High
 
 
 ID: 3-2-17 <a name="3-2-17"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -822,6 +977,7 @@ Very High
 
 
 ID: 3-2-18 <a name="3-2-18"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -841,6 +997,7 @@ Very High
 
 
 ID: 3-2-19 <a name="3-2-19"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -858,6 +1015,7 @@ Very High
 
 
 ID: 3-2-20 <a name="3-2-20"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -878,6 +1036,7 @@ Very High
 
 
 ID: 3-2-21 <a name="3-2-21"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -895,6 +1054,7 @@ Very High
 
 
 ID: 3-2-22 <a name="3-2-22"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -915,6 +1075,7 @@ Very High
 
 
 ID: 3-2-23 <a name="3-2-23"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Functional
 
@@ -935,6 +1096,7 @@ Medium
 ###### Cultural and Political Requirements
 
 ID: 3-3-1  <a name="3-3-1"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -953,6 +1115,7 @@ High
 ###### Legal Requirements
 
 ID: 3-3-2 <a name="3-3-2"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -971,6 +1134,7 @@ Very High
 ###### Usability Requirements
 
 ID: 3-3-3 <a name="3-3-3"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -991,6 +1155,7 @@ Medium
 
 
 ID: 3-3-4 <a name="3-3-4"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1009,6 +1174,7 @@ Medium
 ###### Look and Feel Requirements
 
 ID: 3-3-5 <a name="3-3-5"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1028,6 +1194,7 @@ Medium
 
 
 ID: 3-3-6 <a name="3-3-6"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1045,6 +1212,7 @@ Medium
 
 
 ID: 3-3-7 <a name="3-3-7"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1065,6 +1233,7 @@ Medium
 
 
 ID: 3-3-8 <a name="3-3-8"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1085,6 +1254,7 @@ Medium
 ###### Expected Physical Environment
 
 ID: 3-4-1 <a name="3-4-1"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1103,6 +1273,7 @@ Very Low
 
 
 ID: 3-4-2 <a name="3-4-2"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1138,10 +1309,11 @@ No partner application requirements can be specified.
 
 
 #### 3.5 Quality of Service  <a name="3.5"></a>
-
+<!---
 ###### Performance Requirements
 
 ID: 3-5-1 <a name="3-5-1"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1156,10 +1328,11 @@ Users will experience the maximum response time 95% of the time.
 
 Priority:
 High
-
+-->
 ###### Precision Requirements
 
 ID: 3-5-2 <a name="3-5-2"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1177,6 +1350,7 @@ Low
 ###### Reliability and Availability Requirements
 
 ID: 3-5-3 <a name="3-5-3"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1195,6 +1369,7 @@ Medium
 ###### Capacity Requirements
 
 ID: 3-5-4 <a name="3-5-4"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1216,6 +1391,7 @@ High
 ###### Security
 
 ID: 3-5-5 <a name="3-5-5"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1233,6 +1409,7 @@ High
 #### 3.6 Standards Compliance <a name="3.6"></a>
 
 ID: 3-6-1 <a name="3-6-1"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1249,6 +1426,7 @@ Priority:
 Very High
 
 ID: 3-6-2 <a name="3-6-2"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1268,6 +1446,7 @@ High
 ###### Installation
 
 ID: 3-7-1 <a name="3-7-1"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1291,6 +1470,7 @@ No distribution requirements can be specified.
 ###### Maintainability
 
 ID: 3-7-2 <a name="3-7-2"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1308,6 +1488,7 @@ Low
 
 
 ID: 3-7-3 <a name="3-7-3"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1330,6 +1511,7 @@ No reusability requirements can be specified.
 ###### Portability
 
 ID: 3-7-4 <a name="3-7-4"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1366,6 +1548,7 @@ No cost requirements can be specified.
 ###### Deadline
 
 ID: 3-7-5 <a name="3-7-5"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1384,6 +1567,7 @@ Very High
 ###### Proof of Concept
     
 ID: 3-7-6 <a name="3-7-6"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1392,6 +1576,23 @@ The first prototype shall be available October 28th, 2020
 
 Rationale:
 A very coarse prototype will provide proof of concept
+
+Fit Criterion:
+All deliverables scheduled will be available on time
+
+Priority:
+Very High
+
+ID: 3-7-7 <a name="3-7-7"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Non-functional
+
+Description:
+The second prototype shall be available January 13th, 2021
+
+Rationale:
+The prototype shall cover two-thirds of the specified requirements
 
 Fit Criterion:
 All deliverables scheduled will be available on time
@@ -1504,4 +1705,6 @@ The product web domain can be free if implemented on a free-trial basis, or free
 ## 6. Citations  <a name="6"></a>
 
 Onan, A., Korukoglu, S. and Bulut, H. (2016). LDA-based Topic Modelling in Text Sentiment Classification: An Empirical Analysis. International Journal of Computational Linguistics and Applications, Vol 7(1), 101–119
+
+
 
