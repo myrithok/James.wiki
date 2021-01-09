@@ -29,6 +29,7 @@ Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th
     - [2.3.2](#2.3.2) Run-time Entities
 ### [3](#3). Modules for View-Controller Design
 - [3.1](#3.1) JamesApp
+    - [3.1.1](#3.1.1) The Webpage
 ### [4](#4). Modules for Model Design
 - [4.1](#4.1) JamesTM
     - [4.1.1](#4.1.1) Calculate LDA Model
@@ -129,25 +130,274 @@ None.
 We will not maintain user data on a server and users get total privacy. 
 #### 2.3 Concepts <a name="2.3"></a>
 ##### 2.3.1 Design-time Entities <a name="2.3.1"></a>
+* Word - The basic unit of discrete data, designed to be an item from a vocabulary.
+* Document - A sequence of words.
+* Corpus - A collection of documents.
+* Model View Controller (MVC) - This design separates internal representations of information from the ways a user interacts with information. The user has access to the View, while the Controller and Model are hidden. 
+* Natural Language Processing (NLP) - The science of processing text and the extraction relevant information from text. This element allows extraction of textual information without human labour.
+* Lexical Semantics - The Analysis of lexical units of words, sub-words, and affixes. This element determines the meanings attributed to word parts of a lexicon as they correlate to the structure of a language. 
+* Distributional Semantics - The study of quantifying and categorizing semantic meanings based on distribution properties in large samples of text. This element allows us to infer meanings of words from their distributional similarity to other words. . 
+* Sentiment Analysis (SA) - The extraction of subjective information from a text. This element is useful for getting an author’s feeling or opinion of a textual item.
+* Terminology Extraction (TE) - The collection of a vocabulary of topic-relevant terms constituting a domain or subject. This element defines abstract topics by word associations.
+* Word Sense Disambiguation (WSD) - The selection of word meaning which makes the most sense in a given context. This element determines a words definition from a set of possible definitions.
+* Topic Segmentation (TS) - Separate a chunk of text into segments corresponding to distinct topics. This element allows the identification of a topic given by the segment. 
+* Cognition - the mental action or process of acquiring knowledge and understanding through thought, experience, and the senses. This element is attributed to a text through the author’s sentiments. 
+
 ##### 2.3.2 Run-time Entities <a name="2.3.2"></a>
+* Tokenization - The separation of a chunk of continuous text into individual words.
+* Word Type Count - The total number of distinct words in a text.
+* Token Count -  The total number of all words in a text.
+* Type Token Ratio - A means of assessing lexical diversity in a text.
+* tf-idf scheme - for each document in a corpus, the number of occurrences of each word is counted (tf), and compared to the number of occurrences for each word in the entire corpus (idf). The end result is a term by document matrix whose columns contain the tf-idf values.
+* Lemmatization - The removal of inflectional endings of a word and leaving the base dictionary form called a lemma.
+* Parts of Speech (POS) Tagging - The categorization of words by similar grammatical properties.
+* Stemming - The process of removal inflected or derived words to their root form 
+* Coherence Scoring - a score by measuring the degree of semantic similarity between high scoring words in the topic. This tells us how strong the topic model is for any given number of topics. 
+* Latent Dirichlet Allocation (LDA) - a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar. This model allows us to group words by topics. 
 
 ## 3. Modules for View-Controller Design <a name="3"></a>
 #### 3.1 JamesApp <a name="3.1"></a>
+###### Required Libraries
+| Name              | Description                                                      |   |   |   |
+|-------------------|------------------------------------------------------------------|---|---|---|
+| 1. React          | a javascript library for implementing User Interfaces            |   |   |   |
+| 2. Fortawesome    | a library for managing icons and typefaces                       |   |   |   |
+| 3. Material-ui    | a library of react components and themes                         |   |   |   |
+| 4. Axios          | an HTTP client for browser                                       |   |   |   |
+| 5. Lodash         | a javascript utility library                                     |   |   |   |
+| 6. Node-sass      | a library for binding Node.js to Sass                            |   |   |   |
+| 7. React-dropzone | a library for implementing drag-and-drop zones with React        |   |   |   |
+| 8.. Flask         | supports design and implementation of web applications in python |   |   |   |
+
+##### 3.1.1 The Webpage <a name="3.1.1"></a>
+This module contains both the view and controller elements of the MVC design pattern, and fulfills the requirements for the GUI specified by the SRS. It displays the frontend UI and allows users to interact with the application. It routes files from the web server to backend processing. The backend is kept hidden from the user and the entire functionality of the Model is kept secret.
+###### Description of Implementation
+This module acquires one file from the dropbox and presents the outputted results to file. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. (3-2-15), (3-2-16), (3-2-17), (3-2-18), (3-2-19), (3-2-20), (3-2-21), (3-2-22), (3-2-23), 
+(3-1-1), (3-1-2))
+###### Module Interface Specification
+| Access Program Name | Parameters Used                            | Description                                                                                              |   |   |
+|---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|---|---|
+| 1. Download files   | Form data containing processed files       | The REST request through which the frontend interacts with the server to acquire processed files.        |   |   |
+| 2. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |   |   |
+ 
+
+###### Module Internal Design
+
 ## 4. Modules for Model Design <a name="4"></a>
+The Model Design section contains all the modules comprising the model elements of the MVC. It encompassses all of the methods necessary to fulfill the algorithmic requirements specified by the SRS. The outputted results are passed to the view and controller and presented to the user.
 #### 4.1 JamesTM <a name="4.1"></a>
+These modules function on the preprocessed text files. The module includes functions for training a topic model and making predictions with a trained model.
+###### Required Libraries
+| Name              | Description                                                |   |   |   |
+|-------------------|------------------------------------------------------------|---|---|---|
+| 1. pandas         | Creation of dataframes for data manipulation and analysis  |   |   |   |
+| 2. gensim         | Open source topic modeling and natural language processing |   |   |   |
+| 3. nltk           | Text and language pre-processing                           |   |   |   |
+| 4. Scikit-learn   | Machine learning models                                    |   |   |   |
+| 5. Numpy          | Multi-dimensional arrays and matrices                      |   |   |   |
+| 6. Beautiful Soup | Parsing HTML and XML documents                             |   |   |   |
 ##### 4.1.1 Calculate LDA Model <a name="4.1.1"></a>
+###### Description of Implementation
+This module creates the LDA topic model with the preprocessed input of corpus and dictionary. This module’s secret is the use of the ldamodel function from the gensim library. (ref. (3-2-10))
+###### Module Interface Specification
+| Access Program Name | Parameters                  | Output   | Description                        |   |
+|---------------------|-----------------------------|----------|------------------------------------|---|
+| buildTopicModel     | corpus, dictionary, integer | ldamodel | build LDA with preprocessed inputs |   |
+###### Module Internal Design
+
+def buildTopicModel(corpus, id2word, topicNum): <br>
+&nbsp;    chunksize = 2000 <br>
+&nbsp;    passes = 20 <br>
+&nbsp;    iterations = 400 <br>
+&nbsp;   eval_every = None <br>
+&nbsp;    ldaModel = ldamodel.LdaModel(corpus = corpus, <br>
+&nbsp;&nbsp;                         num_topics=topicNum, <br>
+&nbsp;&nbsp;                         id2word=id2word, <br>
+&nbsp;&nbsp;                         chunksize=chunksize, <br>
+&nbsp;&nbsp;                         alpha='auto', <br>
+&nbsp;&nbsp;                         eta='auto', <br>
+&nbsp;&nbsp;                         iterations=iterations, <br>
+&nbsp;&nbsp;                         passes=passes, <br>
+&nbsp;&nbsp;                         eval_every=eval_every) <br>
+return ldamodel
 ##### 4.1.2 Coherence Scoring <a name="4.1.2"></a>
+###### Description of Implementation
+Any number of topics can be specified for a given topic model, but the optimal number can be inferred from the highest coherence score. A group of LDA models are calculated and compared by coherence, and the number of topics with best score is returned. This module’s secret is the use of the previous module to build LDA and also hides all the scores generated except the best one. (ref. (3-2-9))
+###### Module Interface Specification
+| Access Program Name | Parameters         | Output  | Description                                              |   |
+|---------------------|--------------------|---------|----------------------------------------------------------|---|
+| optimal_coherence   | dictionary, corpus | integer | return the number of topics with optimal coherence score |   |
+###### Module Internal Design
+def get_max(scores): <br>
+&nbsp;	max = 1 <br>
+&nbsp;	for i in range(2,length(scores): <br>
+&nbsp;&nbsp;		if scores[i] > scores[max]: <br>
+&nbsp;&nbsp;&nbsp;			max = i <br>
+&nbsp;	return max <br>
+
+def optimal_coherence(corpus, dictionary): <br>
+&nbsp;scores = [] <br>
+&nbsp;for num_topics in range(1,10): <br>
+&nbsp;&nbsp;model = buildTopicModel(corpus, dictionary, num_topics) <br>
+&nbsp;&nbsp;scores.append(CoherenceModel(model, corpus).get_coherence())     <br>  			
+return get_max(scores)
 ##### 4.1.3 Find Topics <a name="4.1.3"></a>
+###### Description of Implementation
+This module identifies topics within strings of text. An LDA model defines a set of topics and a sentence is assigned the topic of maximum likelihood. The secret in this module is the use of the gensim library method.  (ref. (3-2-11))
+###### Module Interface Specification
+| Access Program Name | Parameters       | Output  | Description                                                                                      |
+|---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
+| getSentenceTopics   | corpus, ldamodel | integer | input an ldamodel and a corpus (bow form of string) and get the most likely topic of a sentence  |
+###### Module Internal Design
+def getSentenceTopics(sentence_bow, topicModel): <br>
+&nbsp;  return topicModel.get_document_topics(sentence_bow,0.0)[0] <br>
 #### 4.2 JamesSA <a name="4.2"></a>
+The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. 
+###### Required Libraries
+| Name              | Description                                               |   |   |
+|-------------------|-----------------------------------------------------------|---|---|
+| 1. pandas         | Creation of dataframes for data manipulation and analysis |   |   |
+| 3. nltk           | Text and language pre-processing                          |   |   |
+| 5. textblob       | Text processing and sentiment analysis                    |   |   |
+| 6. NRClex         | Sentiment Analysis model                                  |   |   |
+| 7. Scikit-learn   | Machine learning models                                   |   |   |
+| 8. Numpy          | Multi-dimensional arrays and matrices                     |   |   |
+| 9. Beautiful Soup | Parsing HTML and XML documents                            |   |   |
 ##### 4.2.1 Load Sentiment Model <a name="4.2.1"></a>
+###### Description of Implementation
+In order to attribute a sentiment to any word in a novel text we use a pretrained model defining sentiment scores for an entire corpus of sentences. This module's secret is the use of the pickle library to load the serialized list of sentiment scores from a text file. (ref. (3-2-24))
+###### Module Interface Specification
+| Access Program Name | Parameters | Output       | Description                                                                           |
+|---------------------|------------|--------------|---------------------------------------------------------------------------------------|
+| loadSentimentModel  |            | pickled list | A sentiment model is a list of word sentiment scores serialized by the pickle library |
+###### Module Internal Design
+def sentimentFilename(): <br>
+&nbsp;return "jamesSentimentModel.pickle" <br>
+
+def loadSentimentModel(): <br>
+&nbsp;f = open(jamesConfig.sentimentFilename(),"rb") <br>
+&nbsp;sentimentModel = pickle.load(f) <br>
+&nbsp;f.close() <br>
+return sentimentModel <br>
+
 ##### 4.2.2 Sentence Sentiments <a name="4.2.2"></a>
+###### Description of Implementation
+This module takes a sentence string (section 5.1.3) and a sentiment model and classifies the sentiment as positive or negative for each sentence. Since each sentence belongs to a topic (section 5.1.4), the sentiment toward a topic can be inferred. This module's secret is the use of the naive bayes classifier machine learning technology. (ref. (3-2-13), (3-2-14), (3-2-25))
+###### Module Interface Specification
+| Access Program Name   | Parameters                   | Output | Description                                                                                         |
+|-----------------------|------------------------------|--------|-----------------------------------------------------------------------------------------------------|
+| getSentenceSentiments | list of tuples, pickles list | float  | For a given sentence “corpus/bow”, and a sentiment model, infer a sentiment score for that sentence |
+###### Module Internal Design
+def getSentenceSentiment(text, model): <br>
+&nbsp;custom_tokens = saPreProcess(text) <br>
+&nbsp;results = model.prob_classify(dict([token, True] for token in custom_tokens)) <br>
+return (results.prob('Positive') * 2) - 1 <br>
 ##### 4.2.3 Process Results <a name="4.2.3"></a>
+###### Description of Implementation
+The execution of the model is performed in the main process function. The secret of this module is the use of a separate class to store the results. (ref. (3-1-4)) 
+###### Module Interface Specification
+| Access Program Name | Parameters | Output        | Description                                                                                             |
+|---------------------|------------|---------------|---------------------------------------------------------------------------------------------------------|
+| process             | string     | Class Results | A given string is read from the front-end and processed. The results are stored and sent to front-end.  |
+###### Module Internal Design
 #### 4.3 Preprocessing <a name="4.3"></a>
+The Preprocessing modules encapsulate the basic functions used to transform raw text into a
+format readable by a topic model. The implementation details are hidden from the topic modelling modules. The modules are included in the order they are executed.  
+###### Required Libraries
+| Name      | Description                                                |   |   |
+|-----------|------------------------------------------------------------|---|---|
+| 1. pandas | Creation of dataframes for data manipulation and analysis  |   |   |
+| 2. gensim | Open source topic modeling and natural language processing |   |   |
+| 3. nltk   | Text and language pre-processing                           |   |   |
 ##### 4.3.1 Tokenization <a name="4.3.1"></a>
+###### Description of Implementation
+A fundamental step of natural language processing is to break text into smaller chunks. For our
+purposes, we are separating the sentences of a text into words. The text that was a string will become a list of strings (words).  This module's secret is tokenizing a sentence into words and  removing punctuation with gensim’s simple_preprocess method. (ref. (3-2-2), (3-2-3), (3-2-4), (3-2-6), (3-2-8))
+###### Module Interface Specification
+| Access Program Name | Parameters     | Output             | Description                           |
+|---------------------|----------------|--------------------|---------------------------------------|
+| text_to_words       | list of string | 2D list of strings | Tokenize texts into constituent words |
+###### Module Internal Design
+def sent_to_words(sentences): <br>
+&nbsp;   for sentence in sentences: <br>
+&nbsp;       # deacc=True removes punctuations <br>
+&nbsp;       yield(gensim.utils.simple_preprocess(str(sentence), deacc=True)) <br>
+
+def text_to_words(texts): <br>
+&nbsp;   return list(sent_to_words(texts) <br>
 ##### 4.3.2 Removal of Stopwords <a name="4.3.2"></a>
+###### Description of Implementation
+Stopwords are the most common words in any natural language. For building NLP models, these stopwords do not help define meaning to the topics of a text. The stopword corpus must be downloaded and installed separately. This module's secret is selecting out words not in the stopword list using gensim’s simple_preprocess method. (ref. (3-2-2))
+###### Module Interface Specification
+| Access Program Name | Parameters         | Output             | Description                                        |
+|---------------------|--------------------|--------------------|----------------------------------------------------|
+| remove_stopwords    | 2D list of strings | 2D list of strings | Remove words from list that are in stopword corpus |
+###### Module Internal Design
+def remove_stopwords(texts): <br>
+&nbsp;    stop_words = stopwords.words('english') <br>
+&nbsp;    return ([[word for word in gensim.utils.simple_preprocess(str(doc)) if word not in stop_words] for doc in texts]) <br>
 ##### 4.3.3 Lemmatization <a name="4.3.3"></a>
+###### Description of Implementation
+Lemmatization is the process of grouping together inflected forms of words so that they may be
+analyzed as a single item. This module’s secret is reducing each word to its lemma form using the spacy library. The en_core_web_sm method needs to be downloaded and installed separately. (ref. (3-2-5))
+###### Module Interface Specification
+| Access Program Name | Parameters         | Output             | Description                      |
+|---------------------|--------------------|--------------------|----------------------------------|
+| lemmatization       | 2D list of strings | 2D list of strings | Change each word into lemma form |
+###### Module Internal Design
+def lemmatization(texts, allowed_postags=['NOUN', 'ADJ', 'VERB', 'ADV']): <br>
+&nbsp;   texts_out = [] <br>
+&nbsp;   nlp = spacy.load('en_core_web_sm', disable=['parser', 'ner']) <br>
+&nbsp;   for sent in texts: <br>
+&nbsp;&nbsp;       doc = nlp(" ".join(sent)) <br>
+&nbsp;&nbsp;       texts_out.append([token.lemma_ for token in doc if token.pos_ in allowed_postags]) <br>
+&nbsp;   return texts_out <br>
 ##### 4.3.4 Create Dictionary <a name="4.3.4"></a>
+###### Description of Implementation
+Now we should have the list of words that will create a good corpus. At this point we use the dictionary data type to give an integer ID to each word. This module’s secret is using Gensims Dictionary method. (ref. (3-2-26))
+###### Module Interface Specification
+| Access Program Name | Parameters         | Output     | Description                                              |
+|---------------------|--------------------|------------|----------------------------------------------------------|
+| createID2Word       | 2D list of strings | dictionary | Make a dictionary data type of all the words in the list |
+###### Module Internal Design
+def create_id2word(data): <br>
+&nbsp;   return gensim.corpora.Dictionary(data) <br>
 ##### 4.3.5 Create Corpus <a name="4.3.5"></a>
+###### Description of Implementation
+We can now turn the dictionary into the numerical representation topic models can understand.
+A word frequency count is created for each text in the corpora. A topic model compares the word frequencies from each document to the whole corpora. This module’s secret is the gensim dictionary method ‘doc2bow’, with a corpus text as input, is used to create a corpus. (ref. (3-2-27))
+###### Module Interface Specification
+| Access Program Name | Parameters                     | Output                     | Description                                       |
+|---------------------|--------------------------------|----------------------------|---------------------------------------------------|
+| createCorpus        | dictionary, 2D list of strings | 2D list of tuples (corpus) | Create the corpus to feed into the topic modeller |
+###### Module Internal Design
+def create_corpus(id2word, data): <br>
+&nbsp;   return [id2word.doc2bow(text) for text in data] <br>
 ##### 4.3.6 Separate Sentences <a name="4.3.6"></a>
+###### Description of Implementation
+Once the LDA model is running, we require as input individual sentences from the text, so we prepare them here. This module keeps the python methods for string parsing a secret.(ref. (3-2-2), (2-3-29))
+###### Module Interface Specification
+| Access Program Name | Parameters | Output          | Description                                  |
+|---------------------|------------|-----------------|----------------------------------------------|
+| separate_Sentences  | String     | List of Strings | Parse a string by sentence and output a list |
+###### Module Internal Design
+def sentenceFilter(sentence): <br>
+&nbsp;	if re.search('[a-zA-Z]', sentence): <br>
+&nbsp;&nbsp;		return True <br>
+&nbsp;	return False <br>
+
+def sentenceCleaner(sentence): <br>
+&nbsp;	sentence = sentence + "." <br>
+&nbsp;	if sentence[0] == " ": <br>
+&nbsp;&nbsp;		sentence = sentence[1:] <br>
+&nbsp;	return sentence <br>
+
+def separateSentences(data): <br>
+&nbsp;text = data.replace("\n","") <br>
+&nbsp;sentences = text.split(".") <br>
+&nbsp;cleaned = map(sentenceCleaner,sentences) <br>
+&nbsp;cleaned = filter(sentenceFilter,cleaned) <br>
+return list(cleaned) <br>
+
 
 ## 5. Uses Relationship <a name="5"></a>
