@@ -98,9 +98,14 @@ CSV files are not likely to be processed by the app because they are not typical
 ###### Likely Changes
 LDA may not sufficiently solve the problem. The output of LDA is occasionally nonsensical. As such, the machine learning technique used for the topic modelling may be improved or reconsidered to improve accuracy. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10), [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 
-Results of a topic model always depend on the chosen number of topics. It seems there is an optimal number according to a ‘coherence score’, and this number may be automatically set in the model making user input unnecessary. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
+Results of a topic model always depend on the chosen number of topics. One way of finding an optimal number is by calculating a ‘coherence score’. The ability to choose between automatically choosing a number of topics using the coherence score or having the user input the number of expected topics manually may be added to increase functionality. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
 
 Each of the many machine learning algorithms for categorizing texts into topics have their own costs and benefits. The app will use the one that provides greatest accuracy in the context of philosophy. (ref. [(3-2-25)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-25))
+
+The output of LDA topic modelling will have weights for different words and their predicted topics. By allowing the user to manually filter out unrelated words, the software can be designed to take that information into consideration. Such an addition would increase the accuracy and quality of the topic modelling and following sentiment analysis output.
+
+Additional parameters such as chunksize, passes and iterations can affect the output of the topic model. Currently these values are pre-set, but the ability for the user to adjust such values from the frontend may be added for increased functionality. 
+
 ###### Unlikely Changes
 The backend is going to operate a topic model in some context.
 ##### 2.2.3 Sentiment Modelling Behaviour <a name="2.2.3"></a>
