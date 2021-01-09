@@ -157,6 +157,8 @@ We will not maintain user data on a server and users get total privacy.
 
 ## 3. Modules for View-Controller Design <a name="3"></a>
 #### 3.1 JamesApp <a name="3.1"></a>
+This module contains both the view and controller elements of the MVC design pattern, and fulfills the requirements for the GUI specified by the SRS. It displays the frontend UI and allows users to interact with the application. It routes files from the web server to backend processing. The backend is kept hidden from the user and the entire functionality of the Model is kept secret.
+
 ###### Required Libraries
 | Name              | Description                                                      |   |   |   |
 |-------------------|------------------------------------------------------------------|---|---|---|
@@ -170,7 +172,6 @@ We will not maintain user data on a server and users get total privacy.
 | 8.. Flask         | supports design and implementation of web applications in python |   |   |   |
 
 ##### 3.1.1 The Webpage <a name="3.1.1"></a>
-This module contains both the view and controller elements of the MVC design pattern, and fulfills the requirements for the GUI specified by the SRS. It displays the frontend UI and allows users to interact with the application. It routes files from the web server to backend processing. The backend is kept hidden from the user and the entire functionality of the Model is kept secret.
 ###### Description of Implementation
 This module acquires one file from the dropbox and presents the outputted results to file. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. (3-2-15), (3-2-16), (3-2-17), (3-2-18), (3-2-19), (3-2-20), (3-2-21), (3-2-22), (3-2-23), 
 (3-1-1), (3-1-2))
