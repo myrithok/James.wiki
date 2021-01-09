@@ -825,6 +825,23 @@ The tool will categorize a document correctly 70% of the time
 Priority:
 High
 
+ID: 3-2-28 <a name="3-2-28"></a>
+(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+
+Type: Functional
+
+Description:
+The tool shall incorporate labeled data from texts to train machine learning
+
+Rationale:
+Each text will cover a set of topics that can be used to infer topics on new texts
+
+Fit Criterion:
+The model will have supervised training data all of the time
+
+Priority:
+High
+
 ID: 3-2-30 <a name="3-2-30"></a>
 (design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
