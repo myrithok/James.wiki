@@ -85,9 +85,15 @@ The modules which perform the tasks of the backend model are JamesTM, JamesSA, a
 #### 2.2 Anticipated Changes <a name="2.2"></a>
 ##### 2.2.1 Data Representation <a name="2.2.1"></a>
 ###### Likely Changes
-CSV files are not likely to be processed by the app because they are not typically used to store corpus texts. (ref. [(3-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-5), [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
+Data currently can only be uploaded by the user in a single text document. This option may be expanded in the future to include zip files containing multiple documents.
+
+Only English documents uploaded by the user will work with the software. In the future, this may be expanded to include documents in different languages. 
+
 ###### Unlikely Changes
 The tool is a function which relays input and output from and to the user. The fundamental data type for the input and output is a text format file. Text files are the most common format for written works, such as William James, and are necessary for natural language processing of data outside of a dataframe. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
+
+CSV files are not likely to be processed by the app because they are not typically used to store corpus texts. (ref. [(3-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-5), [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
+
 ##### 2.2.2 Topic Modelling Behaviour <a name="2.2.2"></a>
 ###### Likely Changes
 LDA may not sufficiently solve the problem. The output of LDA is occasionally nonsensical. As such, the machine learning technique used for the topic modelling may be improved or reconsidered to improve accuracy. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10), [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
