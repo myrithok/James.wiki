@@ -400,7 +400,7 @@ There are no future requirements to be implemented past the duration of the caps
 ###### User Interfaces
 
 ID: 3-1-1 <a name="3-1-1"></a> 
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link))
 
 Type: Non-functional
 
@@ -414,7 +414,7 @@ Priority: Very High
 
 
 ID: 3-1-2 <a name="3-1-2"></a> 
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link))
 
 Type: Non-functional
 
@@ -437,7 +437,7 @@ No hardware requirements can be specified.
 ###### Software Interfaces
 
 ID: 3-1-3 <a name="3-1-3"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link)) 
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link)) 
 
 Type: Functional
 
@@ -455,7 +455,7 @@ High
 
 
 ID: 3-1-4 <a name="3-1-4"></a> 
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-) (code links: [1](link))
 
 Type: Functional
 
@@ -515,7 +515,7 @@ High
 ###### Machine Learning
 
 ID: 3-2-1 <a name="3-2-1"></a> 
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link))
 
 Type: Functional
 
@@ -532,7 +532,7 @@ Priority:
 Very High
 
 ID: 3-2-24 <a name="3-2-24"></a> 
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link))
 
 Type: Functional
 
@@ -549,12 +549,12 @@ Priority:
 Very High
 
 ID: 3-2-25 <a name="3-2-25"></a> 
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link))
 
 Type: Functional
 
 Description:
-The naive bayes algorithm is used for unsupervised text classification 
+The naive-bayes algorithm is used for unsupervised text classification 
 
 Rationale:
 The naive bayes machine learning algorithm is very accurate
@@ -568,7 +568,7 @@ Very High
 ###### Data Preprocessing
 
 ID: 3-2-2 <a name="3-2-2"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -585,7 +585,7 @@ Priority:
 Very High
 
 ID: 3-2-3 <a name="3-2-3"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -603,7 +603,7 @@ Very High
 
 
 ID: 3-2-4 <a name="3-2-4"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -625,7 +625,7 @@ Very High
 
 
 ID: 3-2-5 <a name="3-2-5"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -643,7 +643,7 @@ Very High
 
 
 ID: 3-2-6 <a name="3-2-6"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -663,7 +663,7 @@ Very High
 
 
 ID: 3-2-7 <a name="3-2-7"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -681,7 +681,7 @@ Very High
 
 
 ID: 3-2-8 <a name="3-2-8"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
 
 Type: Functional
 
@@ -698,7 +698,7 @@ Priority:
 Very High
 
 ID: 3-2-26 <a name="3-2-26"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](link))
 
 Type: Functional
 
@@ -715,7 +715,7 @@ Priority:
 Very High
 
 ID: 3-2-27 <a name="3-2-27"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](link))
 
 Type: Functional
 
@@ -732,7 +732,7 @@ Priority:
 Very High
 
 ID: 3-2-29 <a name="3-2-29"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](link))
 
 Type: Functional
 
@@ -752,7 +752,7 @@ Very High
 ###### Topic Modelling
 
 ID: 3-2-9 <a name="3-2-9"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](link))
 
 Type: Functional
 
@@ -770,7 +770,7 @@ High
 
 
 ID: 3-2-10 <a name="3-2-10"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link))
 
 Type: Functional
 
@@ -791,7 +791,7 @@ Very High
 
 
 ID: 3-2-11 <a name="3-2-11"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link))
 
 Type: Functional
 
@@ -809,7 +809,7 @@ High
 
 
 ID: 3-2-12 <a name="3-2-12"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link))
 
 Type: Functional
 
@@ -826,7 +826,7 @@ Priority:
 High
 
 ID: 3-2-28 <a name="3-2-28"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](link))
 
 Type: Functional
 
@@ -843,7 +843,7 @@ Priority:
 High
 
 ID: 3-2-30 <a name="3-2-30"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](link))
 
 Type: Functional
 
@@ -860,7 +860,7 @@ Priority:
 High
 
 ID: 3-2-31 <a name="3-2-31"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link))
 
 Type: Functional
 
@@ -884,7 +884,7 @@ High
 ###### Sentiment Analysis
 
 ID: 3-2-13 <a name="3-2-13"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link))
 
 Type: Functional
 
@@ -902,7 +902,7 @@ High
 
 
 ID: 3-2-14 <a name="3-2-14"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link))
 
 Type: Functional
 
@@ -919,7 +919,7 @@ Priority:
 High
 
 ID: 3-2-32 <a name="3-2-32"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](link))
 
 Type: Functional
 
@@ -938,7 +938,7 @@ High
 ###### GUI 
 
 ID: 3-2-15 <a name="3-2-15"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -956,7 +956,7 @@ High
 
 
 ID: 3-2-16 <a name="3-2-16"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -976,7 +976,7 @@ Very High
 
 
 ID: 3-2-17 <a name="3-2-17"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -994,7 +994,7 @@ Very High
 
 
 ID: 3-2-18 <a name="3-2-18"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -1014,7 +1014,7 @@ Very High
 
 
 ID: 3-2-19 <a name="3-2-19"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -1032,7 +1032,7 @@ Very High
 
 
 ID: 3-2-20 <a name="3-2-20"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -1053,7 +1053,7 @@ Very High
 
 
 ID: 3-2-21 <a name="3-2-21"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -1071,7 +1071,7 @@ Very High
 
 
 ID: 3-2-22 <a name="3-2-22"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -1092,7 +1092,7 @@ Very High
 
 
 ID: 3-2-23 <a name="3-2-23"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Functional
 
@@ -1113,7 +1113,6 @@ Medium
 ###### Cultural and Political Requirements
 
 ID: 3-3-1  <a name="3-3-1"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1132,7 +1131,6 @@ High
 ###### Legal Requirements
 
 ID: 3-3-2 <a name="3-3-2"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1151,7 +1149,6 @@ Very High
 ###### Usability Requirements
 
 ID: 3-3-3 <a name="3-3-3"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1172,7 +1169,6 @@ Medium
 
 
 ID: 3-3-4 <a name="3-3-4"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1191,7 +1187,7 @@ Medium
 ###### Look and Feel Requirements
 
 ID: 3-3-5 <a name="3-3-5"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1211,7 +1207,7 @@ Medium
 
 
 ID: 3-3-6 <a name="3-3-6"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
+(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1229,7 +1225,6 @@ Medium
 
 
 ID: 3-3-7 <a name="3-3-7"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1250,7 +1245,6 @@ Medium
 
 
 ID: 3-3-8 <a name="3-3-8"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1271,7 +1265,6 @@ Medium
 ###### Expected Physical Environment
 
 ID: 3-4-1 <a name="3-4-1"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1290,7 +1283,6 @@ Very Low
 
 
 ID: 3-4-2 <a name="3-4-2"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1349,7 +1341,6 @@ High
 ###### Precision Requirements
 
 ID: 3-5-2 <a name="3-5-2"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1367,7 +1358,6 @@ Low
 ###### Reliability and Availability Requirements
 
 ID: 3-5-3 <a name="3-5-3"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1386,7 +1376,6 @@ Medium
 ###### Capacity Requirements
 
 ID: 3-5-4 <a name="3-5-4"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1408,7 +1397,6 @@ High
 ###### Security
 
 ID: 3-5-5 <a name="3-5-5"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1426,7 +1414,6 @@ High
 #### 3.6 Standards Compliance <a name="3.6"></a>
 
 ID: 3-6-1 <a name="3-6-1"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1443,7 +1430,6 @@ Priority:
 Very High
 
 ID: 3-6-2 <a name="3-6-2"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1463,7 +1449,6 @@ High
 ###### Installation
 
 ID: 3-7-1 <a name="3-7-1"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1487,7 +1472,6 @@ No distribution requirements can be specified.
 ###### Maintainability
 
 ID: 3-7-2 <a name="3-7-2"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1505,7 +1489,6 @@ Low
 
 
 ID: 3-7-3 <a name="3-7-3"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1528,7 +1511,6 @@ No reusability requirements can be specified.
 ###### Portability
 
 ID: 3-7-4 <a name="3-7-4"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1565,7 +1547,6 @@ No cost requirements can be specified.
 ###### Deadline
 
 ID: 3-7-5 <a name="3-7-5"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1584,7 +1565,6 @@ Very High
 ###### Proof of Concept
     
 ID: 3-7-6 <a name="3-7-6"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
@@ -1601,7 +1581,6 @@ Priority:
 Very High
 
 ID: 3-7-7 <a name="3-7-7"></a>
-(design wiki links: [1]("user-content-3-1-3")) (code links: [1](link))
 
 Type: Non-functional
 
