@@ -399,18 +399,15 @@ There are no future requirements to be implemented past the duration of the caps
 
 ###### User Interfaces
 
-ID: 3-1-1 <a name="3-1-1"></a> 
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link))
+| ID:| 3-1-1<aname="3-1-1"></a>(designwikilinks:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-))(codelinks:[1](link)) |
+--- | ---
+| Type:| Non-functional |
+| Description:| Thetoolshallhaveafrontendwebapplicationinterface |
+| Rationale:| Thetoolwillbeaccessibleonawebbrowser |
+| Fit Criterion:| Thetoolisalwayseasytoaccess |
+| Priority:| VeryHigh |
 
-Type: Non-functional
 
-Description: The tool shall have a frontend web application interface
-
-Rationale: The tool will be accessible on a web browser
-
-Fit Criterion: The tool is always easy to access
-
-Priority: Very High
 
 
 ID: 3-1-2 <a name="3-1-2"></a> 
