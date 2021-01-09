@@ -403,3 +403,4 @@ return list(cleaned) <br>
 
 ## 5. Uses Relationship <a name="5"></a>
 ![11](https://user-images.githubusercontent.com/73412954/104078828-01407580-51ee-11eb-9b98-05d6282c8e83.PNG)
+![12](https://user-images.githubusercontent.com/73412954/104078869-3f3d9980-51ee-11eb-8f2f-32d34b7826da.PNG)
