@@ -51,16 +51,16 @@ Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th
 ## 1. Revision History <a name="1"></a>
 #### 1.1 Software Requirements Specification <a name="1.1"></a>
 ###### Additions
-* (3-2-24) The machine learning technology required has expanded to include supervised as well as unsupervised. 
-* (3-2-25) The naive-bayes algorithm is used for unsupervised text classification
-* (3-2-26) The tool creates a dictionary of the corpora list of words 
-* (3-2-27) The tool creates a corpus in vector form
-* (3-2-28) Labelled data from texts (eg. philosophy) required for training machine learning models
-* (3-2-29) The tool converts text into a list of distinct sentences
-* (3-2-30) If the number of topics is not specified by the user the model will use the number with the optimal coherence score
-* (3-2-31) The tool identifies topics from each sentence is a text
-* (3-2-32) The tool can load predefined sentiment models
-* (3-7-7) The second prototype is under development.
+* [(3-2-24)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-24) The machine learning technology required has expanded to include supervised as well as unsupervised. 
+* [(3-2-25)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-25) The naive-bayes algorithm is used for unsupervised text classification
+* [(3-2-26)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-26) The tool creates a dictionary of the corpora list of words 
+* [(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27) The tool creates a corpus in vector form
+* [(3-2-28)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-28) Labelled data from texts (eg. philosophy) required for training machine learning models
+* [(3-2-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29) The tool converts text into a list of distinct sentences
+* [(3-2-30)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-30) If the number of topics is not specified by the user the model will use the number with the optimal coherence score
+* [(3-2-31)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-31) The tool identifies topics from each sentence is a text
+* [(3-2-32)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-32) The tool can load predefined sentiment models
+* [(3-7-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-7-7) The second prototype is under development.
 
 ###### Removals
 * (3-5-1) An explicit time limit on buttons does not apply to web applications and button response time depends on network load. 
@@ -68,9 +68,9 @@ Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th
 * (3-1-6) The exportation of excel sheets to the suer is no longer required or supported.
 
 ###### Changes
-* (3-2-23) The statistical results of the application are acquired in a downloadable file instead of on screen display.. 
-* (3-1-3) Our text data format is specified as UTF-8 
-* (3-1-4) Out text data format is specified as UTF-8
+* [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) The statistical results of the application are acquired in a downloadable file instead of on screen display.. 
+* [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3) Our text data format is specified as UTF-8 
+* [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) Out text data format is specified as UTF-8
 
 ## 2. Design Decisions <a name="2"></a>
 #### 2.1 Model-View-Controller <a name="2.1"></a>
@@ -85,42 +85,42 @@ The modules which perform the tasks of the backend model are JamesTM, JamesSA, a
 #### 2.2 Anticipated Changes <a name="2.2"></a>
 ##### 2.2.1 Data Representation <a name="2.2.1"></a>
 ###### Likely Changes
-CSV files are not likely to be processed by the app because they are not typically used to store corpus texts. (ref. (3-1-5), (3-1-6))
+CSV files are not likely to be processed by the app because they are not typically used to store corpus texts. (ref. [(3-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-5), [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
 ###### Unlikely Changes
-The tool is a function which relays input and output from and to the user. The fundamental data type for the input and output is a text format file. Text files are the most common format for written works, such as William James, and are necessary for natural language processing of data outside of a dataframe. (ref. (3-1-3), (3-1-4))
+The tool is a function which relays input and output from and to the user. The fundamental data type for the input and output is a text format file. Text files are the most common format for written works, such as William James, and are necessary for natural language processing of data outside of a dataframe. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
 ##### 2.2.2 Topic Modelling Behaviour <a name="2.2.2"></a>
 ###### Likely Changes
-LDA may not sufficiently solve the problem. The output of LDA is occasionally nonsensical. As such, the machine learning technique used for the topic modelling may be improved or reconsidered to improve accuracy. (ref. (3-2-10), (3-2-11))
+LDA may not sufficiently solve the problem. The output of LDA is occasionally nonsensical. As such, the machine learning technique used for the topic modelling may be improved or reconsidered to improve accuracy. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10), [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 
-Results of a topic model always depend on the chosen number of topics. It seems there is an optimal number according to a ‘coherence score’, and this number may be automatically set in the model making user input unnecessary. (ref. (3-2-9))
+Results of a topic model always depend on the chosen number of topics. It seems there is an optimal number according to a ‘coherence score’, and this number may be automatically set in the model making user input unnecessary. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
 
-Each of the many machine learning algorithms for categorizing texts into topics have their own costs and benefits. The app will use the one that provides greatest accuracy in the context of philosophy. (ref. (3-2-25))
+Each of the many machine learning algorithms for categorizing texts into topics have their own costs and benefits. The app will use the one that provides greatest accuracy in the context of philosophy. (ref. [(3-2-25)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-25))
 ###### Unlikely Changes
 The backend is going to operate a topic model in some context.
 ##### 2.2.3 Sentiment Modelling Behaviour <a name="2.2.3"></a>
 ###### Likely Changes
 Sentiment analysis is supervised machine learning and will require a training dataset suitable for philosophical texts. There are no existing sentiment labels specific to philosophy. The results will depend on the developed labels which will change over time as we acquire more accurate results. 
-(ref. (3-2-13), (3-2-14))
+(ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
 
-Sentiment analysis can be run on a sentence, paragraph or an entire document. We are striving to find the scale that fits with the associated topic model. The sentiment score will depend on our design decision which we will fine tune. (ref. (3-2-13), (3-2-14))
+Sentiment analysis can be run on a sentence, paragraph or an entire document. We are striving to find the scale that fits with the associated topic model. The sentiment score will depend on our design decision which we will fine tune. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
 ###### Unlikely Changes
 The backend is going to operate sentiment analysis in some context.
 ##### 2.2.4 Preprocessing Behaviour <a name="2.2.4"></a>
 ###### Likely Changes
-The current preprocessing specification supports LDA implementation, but there are newer technologies we are discovering, which do not require explicit text preprocessing. The Top2Vec library, for instance, encodes a topic model from a list of sentences. (ref. (3-2-2), (3-2-3), (3-2-4), (3-2-5), (3-2-6), (3-2-7), (3-2-8))
+The current preprocessing specification supports LDA implementation, but there are newer technologies we are discovering, which do not require explicit text preprocessing. The Top2Vec library, for instance, encodes a topic model from a list of sentences. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5), [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6), [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8))
 ###### Unlikely Changes
 The preparation of text for input to a topic model will require at least transforming the text to a list. There will always exist some minimal amount of text preprocessing for a functioning  application. 
 
-There will always be some minimum human effort required to function with the application. The application cannot simply preprocess every possible file consisting of text. For instance, the user will be responsible for transforming a pdf file to text. (ref. (3-1-3), (3-1-4))
+There will always be some minimum human effort required to function with the application. The application cannot simply preprocess every possible file consisting of text. For instance, the user will be responsible for transforming a pdf file to text. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
 ##### 2.2.5 Hardware Specifics <a name="2.2.5"></a>
 ###### Likely Changes
 None.
 ###### Unlikely Changes
-The application will be exclusively accessible through a web app. We are not considering including mobile functionality for our app. People tend not to use a language processor on their phone. (ref. (3-4-1), (3-4-2))
+The application will be exclusively accessible through a web app. We are not considering including mobile functionality for our app. People tend not to use a language processor on their phone. (ref. [(3-4-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-4-1), [(3-4-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-4-2))
 ##### 2.2.6 View-Controller Configuration <a name="2.2.6"></a>
 ###### Likely Changes
 Since a topic model functions on any number of texts, our dropboxes will allow multi-drop. The topic model can be used to query unseen corpus texts, so we will include a separate dropbox for that. The topic model can also be updated to include new corpus text using that dropbox. 
-(ref. (3-2-15), (3-2-16))
+(ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16))
 ###### Unlikely Changes
 The backend must be hidden from the user and will not be visible on the web application view.
 ##### 2.2.7 Security <a name="2.2.7"></a>
@@ -173,8 +173,7 @@ This module contains both the view and controller elements of the MVC design pat
 
 ##### 3.1.1 The Webpage <a name="3.1.1"></a>
 ###### Description of Implementation
-This module acquires one file from the dropbox and presents the outputted results to file. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. (3-2-15), (3-2-16), (3-2-17), (3-2-18), (3-2-19), (3-2-20), (3-2-21), (3-2-22), (3-2-23), 
-(3-1-1), (3-1-2))
+This module acquires one file from the dropbox and presents the outputted results to file. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                            | Description                                                                                              |   |   |
 |---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|---|---|
@@ -185,7 +184,7 @@ This module acquires one file from the dropbox and presents the outputted result
 ###### Module Internal Design
 
 ## 4. Modules for Model Design <a name="4"></a>
-The Model Design section contains all the modules comprising the model elements of the MVC. It encompassses all of the methods necessary to fulfill the algorithmic requirements specified by the SRS. The outputted results are passed to the view and controller and presented to the user.
+The Model Design section contains all the modules comprising the model elements of the MVC. It encompasses all of the methods necessary to fulfill the algorithmic requirements specified by the SRS. The outputted results are passed to the view and controller and presented to the user.
 #### 4.1 JamesTM <a name="4.1"></a>
 These modules function on the preprocessed text files. The module includes functions for training a topic model and making predictions with a trained model.
 ###### Required Libraries
@@ -199,7 +198,7 @@ These modules function on the preprocessed text files. The module includes funct
 | 6. Beautiful Soup | Parsing HTML and XML documents                             |   |   |   |
 ##### 4.1.1 Calculate LDA Model <a name="4.1.1"></a>
 ###### Description of Implementation
-This module creates the LDA topic model with the preprocessed input of corpus and dictionary. This module’s secret is the use of the ldamodel function from the gensim library. (ref. (3-2-10))
+This module creates the LDA topic model with the preprocessed input of corpus and dictionary. This module’s secret is the use of the ldamodel function from the gensim library. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10))
 ###### Module Interface Specification
 | Access Program Name | Parameters                  | Output   | Description                        |   |
 |---------------------|-----------------------------|----------|------------------------------------|---|
@@ -223,7 +222,7 @@ def buildTopicModel(corpus, id2word, topicNum): <br>
 return ldamodel
 ##### 4.1.2 Coherence Scoring <a name="4.1.2"></a>
 ###### Description of Implementation
-Any number of topics can be specified for a given topic model, but the optimal number can be inferred from the highest coherence score. A group of LDA models are calculated and compared by coherence, and the number of topics with best score is returned. This module’s secret is the use of the previous module to build LDA and also hides all the scores generated except the best one. (ref. (3-2-9))
+Any number of topics can be specified for a given topic model, but the optimal number can be inferred from the highest coherence score. A group of LDA models are calculated and compared by coherence, and the number of topics with best score is returned. This module’s secret is the use of the previous module to build LDA and also hides all the scores generated except the best one. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output  | Description                                              |   |
 |---------------------|--------------------|---------|----------------------------------------------------------|---|
@@ -244,7 +243,7 @@ def optimal_coherence(corpus, dictionary): <br>
 return get_max(scores)
 ##### 4.1.3 Find Topics <a name="4.1.3"></a>
 ###### Description of Implementation
-This module identifies topics within strings of text. An LDA model defines a set of topics and a sentence is assigned the topic of maximum likelihood. The secret in this module is the use of the gensim library method.  (ref. (3-2-11))
+This module identifies topics within strings of text. An LDA model defines a set of topics and a sentence is assigned the topic of maximum likelihood. The secret in this module is the use of the gensim library method.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
@@ -266,7 +265,7 @@ The Sentiment Analysis Modules encapsulate the sentiment analysis including both
 | 9. Beautiful Soup | Parsing HTML and XML documents                            |   |   |
 ##### 4.2.1 Load Sentiment Model <a name="4.2.1"></a>
 ###### Description of Implementation
-In order to attribute a sentiment to any word in a novel text we use a pretrained model defining sentiment scores for an entire corpus of sentences. This module's secret is the use of the pickle library to load the serialized list of sentiment scores from a text file. (ref. (3-2-24))
+In order to attribute a sentiment to any word in a novel text we use a pretrained model defining sentiment scores for an entire corpus of sentences. This module's secret is the use of the pickle library to load the serialized list of sentiment scores from a text file. (ref. [(3-2-24)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-24))
 ###### Module Interface Specification
 | Access Program Name | Parameters | Output       | Description                                                                           |
 |---------------------|------------|--------------|---------------------------------------------------------------------------------------|
@@ -283,7 +282,7 @@ return sentimentModel <br>
 
 ##### 4.2.2 Sentence Sentiments <a name="4.2.2"></a>
 ###### Description of Implementation
-This module takes a sentence string (section 5.1.3) and a sentiment model and classifies the sentiment as positive or negative for each sentence. Since each sentence belongs to a topic (section 5.1.4), the sentiment toward a topic can be inferred. This module's secret is the use of the naive bayes classifier machine learning technology. (ref. (3-2-13), (3-2-14), (3-2-25))
+This module takes a sentence string and a sentiment model and classifies the sentiment as positive or negative for each sentence. Since each sentence belongs to a topic, the sentiment toward a topic can be inferred. This module's secret is the use of the naive-bayes classifier machine learning technology. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14), [(3-2-25)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-25))
 ###### Module Interface Specification
 | Access Program Name   | Parameters                   | Output | Description                                                                                         |
 |-----------------------|------------------------------|--------|-----------------------------------------------------------------------------------------------------|
@@ -295,7 +294,7 @@ def getSentenceSentiment(text, model): <br>
 return (results.prob('Positive') * 2) - 1 <br>
 ##### 4.2.3 Process Results <a name="4.2.3"></a>
 ###### Description of Implementation
-The execution of the model is performed in the main process function. The secret of this module is the use of a separate class to store the results. (ref. (3-1-4)) 
+The execution of the model is performed in the main process function. The secret of this module is the use of a separate class to store the results. (ref. [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4)) 
 ###### Module Interface Specification
 | Access Program Name | Parameters | Output        | Description                                                                                             |
 |---------------------|------------|---------------|---------------------------------------------------------------------------------------------------------|
@@ -313,7 +312,7 @@ format readable by a topic model. The implementation details are hidden from the
 ##### 4.3.1 Tokenization <a name="4.3.1"></a>
 ###### Description of Implementation
 A fundamental step of natural language processing is to break text into smaller chunks. For our
-purposes, we are separating the sentences of a text into words. The text that was a string will become a list of strings (words).  This module's secret is tokenizing a sentence into words and  removing punctuation with gensim’s simple_preprocess method. (ref. (3-2-2), (3-2-3), (3-2-4), (3-2-6), (3-2-8))
+purposes, we are separating the sentences of a text into words. The text that was a string will become a list of strings (words).  This module's secret is tokenizing a sentence into words and  removing punctuation with gensim’s simple_preprocess method. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8))
 ###### Module Interface Specification
 | Access Program Name | Parameters     | Output             | Description                           |
 |---------------------|----------------|--------------------|---------------------------------------|
@@ -340,7 +339,7 @@ def remove_stopwords(texts): <br>
 ##### 4.3.3 Lemmatization <a name="4.3.3"></a>
 ###### Description of Implementation
 Lemmatization is the process of grouping together inflected forms of words so that they may be
-analyzed as a single item. This module’s secret is reducing each word to its lemma form using the spacy library. The en_core_web_sm method needs to be downloaded and installed separately. (ref. (3-2-5))
+analyzed as a single item. This module’s secret is reducing each word to its lemma form using the spacy library. The en_core_web_sm method needs to be downloaded and installed separately. (ref. [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output             | Description                      |
 |---------------------|--------------------|--------------------|----------------------------------|
@@ -355,7 +354,7 @@ def lemmatization(texts, allowed_postags=['NOUN', 'ADJ', 'VERB', 'ADV']): <br>
 &nbsp;   return texts_out <br>
 ##### 4.3.4 Create Dictionary <a name="4.3.4"></a>
 ###### Description of Implementation
-Now we should have the list of words that will create a good corpus. At this point we use the dictionary data type to give an integer ID to each word. This module’s secret is using Gensims Dictionary method. (ref. (3-2-26))
+Now we should have the list of words that will create a good corpus. At this point we use the dictionary data type to give an integer ID to each word. This module’s secret is using Gensims Dictionary method. (ref. [(3-2-26)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-26))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output     | Description                                              |
 |---------------------|--------------------|------------|----------------------------------------------------------|
@@ -366,7 +365,7 @@ def create_id2word(data): <br>
 ##### 4.3.5 Create Corpus <a name="4.3.5"></a>
 ###### Description of Implementation
 We can now turn the dictionary into the numerical representation topic models can understand.
-A word frequency count is created for each text in the corpora. A topic model compares the word frequencies from each document to the whole corpora. This module’s secret is the gensim dictionary method ‘doc2bow’, with a corpus text as input, is used to create a corpus. (ref. (3-2-27))
+A word frequency count is created for each text in the corpora. A topic model compares the word frequencies from each document to the whole corpora. This module’s secret is the gensim dictionary method ‘doc2bow’, with a corpus text as input, is used to create a corpus. (ref. [(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27))
 ###### Module Interface Specification
 | Access Program Name | Parameters                     | Output                     | Description                                       |
 |---------------------|--------------------------------|----------------------------|---------------------------------------------------|
@@ -376,7 +375,7 @@ def create_corpus(id2word, data): <br>
 &nbsp;   return [id2word.doc2bow(text) for text in data] <br>
 ##### 4.3.6 Separate Sentences <a name="4.3.6"></a>
 ###### Description of Implementation
-Once the LDA model is running, we require as input individual sentences from the text, so we prepare them here. This module keeps the python methods for string parsing a secret.(ref. (3-2-2), (2-3-29))
+Once the LDA model is running, we require as input individual sentences from the text, so we prepare them here. This module keeps the python methods for string parsing a secret.(ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(2-3-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29))
 ###### Module Interface Specification
 | Access Program Name | Parameters | Output          | Description                                  |
 |---------------------|------------|-----------------|----------------------------------------------|
