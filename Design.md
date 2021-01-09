@@ -85,60 +85,74 @@ The modules which perform the tasks of the backend model are JamesTM, JamesSA, a
 #### 2.2 Anticipated Changes <a name="2.2"></a>
 ##### 2.2.1 Data Representation <a name="2.2.1"></a>
 ###### Likely Changes
-Data currently can only be uploaded by the user in a single text document. This option may be expanded in the future to include zip files containing multiple documents.
+1. Data currently can only be uploaded by the user in a single text document. This option may be expanded in the future to include zip files containing multiple documents.
 
-Only English documents uploaded by the user will work with the software. In the future, this may be expanded to include documents in different languages. 
+2. Only English documents uploaded by the user will work with the software. In the future, this may be expanded to include documents in different languages. 
 
 ###### Unlikely Changes
-The tool is a function which relays input and output from and to the user. The fundamental data type for the input and output is a text format file. Text files are the most common format for written works, such as William James, and are necessary for natural language processing of data outside of a dataframe. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
+1. The tool is a function which relays input and output from and to the user. The fundamental data type for the input and output is a text format file. Text files are the most common format for written works, such as William James, and are necessary for natural language processing of data outside of a dataframe. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
 
-CSV files are not likely to be processed by the app because they are not typically used to store corpus texts. (ref. [(3-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-5), [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
+2. CSV files are not likely to be processed by the app because they are not typically used to store corpus texts. (ref. [(3-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-5), [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
 
 ##### 2.2.2 Topic Modelling Behaviour <a name="2.2.2"></a>
 ###### Likely Changes
-LDA may not sufficiently solve the problem. The output of LDA is occasionally nonsensical. As such, the machine learning technique used for the topic modelling may be improved or reconsidered to improve accuracy. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10), [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+1. LDA may not sufficiently solve the problem. The output of LDA is occasionally nonsensical. As such, the machine learning technique used for the topic modelling may be improved or reconsidered to improve accuracy. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10), [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 
-Results of a topic model always depend on the chosen number of topics. One way of finding an optimal number is by calculating a ‘coherence score’. The ability to choose between automatically choosing a number of topics using the coherence score or having the user input the number of expected topics manually may be added to increase functionality. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
+2. Results of a topic model always depend on the chosen number of topics. One way of finding an optimal number is by calculating a ‘coherence score’. The ability to choose between automatically choosing a number of topics using the coherence score or having the user input the number of expected topics manually may be added to increase functionality. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
 
-Each of the many machine learning algorithms for categorizing texts into topics have their own costs and benefits. The app will use the one that provides greatest accuracy in the context of philosophy. (ref. [(3-2-25)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-25))
+3. Each of the many machine learning algorithms for categorizing texts into topics have their own costs and benefits. The app will use the one that provides greatest accuracy in the context of philosophy. (ref. [(3-2-25)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-25))
 
-The output of LDA topic modelling will have weights for different words and their predicted topics. By allowing the user to manually filter out unrelated words, the software can be designed to take that information into consideration. Such an addition would increase the accuracy and quality of the topic modelling and following sentiment analysis output.
+4. The output of LDA topic modelling will have weights for different words and their predicted topics. By allowing the user to manually filter out unrelated words, the software can be designed to take that information into consideration. Such an addition would increase the accuracy and quality of the topic modelling and following sentiment analysis output.
 
-Additional parameters such as chunksize, passes and iterations can affect the output of the topic model. Currently these values are pre-set, but the ability for the user to adjust such values from the frontend may be added for increased functionality. 
+5. Additional parameters such as chunksize, passes and iterations can affect the output of the topic model. Currently these values are pre-set, but the ability for the user to adjust such values from the frontend may be added for increased functionality. 
 
 ###### Unlikely Changes
-The backend is going to operate a topic model in some context.
+1. The backend is going to operate a topic model in some context.
+
 ##### 2.2.3 Sentiment Modelling Behaviour <a name="2.2.3"></a>
 ###### Likely Changes
-Sentiment analysis is supervised machine learning and will require a training dataset suitable for philosophical texts. There are no existing sentiment labels specific to philosophy. The results will depend on the developed labels which will change over time as we acquire more accurate results. 
+1. Sentiment analysis is supervised machine learning and will require a training dataset suitable for philosophical texts. Currently, there are no existing sentiment analysis datasets specific to philosophy. In the future, we expect to build such a dataset and have our sentiment analysis model train on that data to acquire more accurate results.
 (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
 
-Sentiment analysis can be run on a sentence, paragraph or an entire document. We are striving to find the scale that fits with the associated topic model. The sentiment score will depend on our design decision which we will fine tune. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
+2. Sentiment analysis can be run on a sentence, paragraph or an entire document. We are striving to find the scale that fits with the associated topic model. The sentiment score will depend on our design decision which we will fine tune. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
+
+3. The number of labels that the sentiment analysis can assign is dependent on the training set. If the training set is changed, the model may be output more labels than it currently does. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
+
+4. The current machine learning algorithm used in sentiment analysis is logistic regression. This algorithm may be changed depending on the accuracy of the results when compared with different classification algorithms. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
+
+
 ###### Unlikely Changes
-The backend is going to operate sentiment analysis in some context.
+1. The backend is going to operate sentiment analysis in some context.
+
 ##### 2.2.4 Preprocessing Behaviour <a name="2.2.4"></a>
 ###### Likely Changes
-The current preprocessing specification supports LDA implementation, but there are newer technologies we are discovering, which do not require explicit text preprocessing. The Top2Vec library, for instance, encodes a topic model from a list of sentences. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5), [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6), [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8))
-###### Unlikely Changes
-The preparation of text for input to a topic model will require at least transforming the text to a list. There will always exist some minimal amount of text preprocessing for a functioning  application. 
+1. The current preprocessing specification supports LDA implementation, but there are newer technologies we are discovering, which do not require explicit text preprocessing. The Top2Vec library, for instance, encodes a topic model from a list of sentences. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5), [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6), [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8))
 
-There will always be some minimum human effort required to function with the application. The application cannot simply preprocess every possible file consisting of text. For instance, the user will be responsible for transforming a pdf file to text. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
+
+###### Unlikely Changes
+1. The preparation of text for input to a topic model will require at least transforming the text to a list. There will always exist some minimal amount of text preprocessing for a functioning  application. 
+
+2. There will always be some minimum human effort required to function with the application. The application cannot simply preprocess every possible file consisting of text. For instance, the user will be responsible for transforming a pdf file to text. (ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3), [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4))
 ##### 2.2.5 Hardware Specifics <a name="2.2.5"></a>
 ###### Likely Changes
 None.
 ###### Unlikely Changes
-The application will be exclusively accessible through a web app. We are not considering including mobile functionality for our app. People tend not to use a language processor on their phone. (ref. [(3-4-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-4-1), [(3-4-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-4-2))
+1. The application will be exclusively accessible through a web app. We are not considering including mobile functionality for our app. People tend not to use a language processor on their phone. (ref. [(3-4-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-4-1), [(3-4-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-4-2))
+
 ##### 2.2.6 View-Controller Configuration <a name="2.2.6"></a>
 ###### Likely Changes
-Since a topic model functions on any number of texts, our dropboxes will allow multi-drop. The topic model can be used to query unseen corpus texts, so we will include a separate dropbox for that. The topic model can also be updated to include new corpus text using that dropbox. 
+1. Since a topic model functions on any number of texts, our dropboxes will allow multi-drop. The topic model can be used to query unseen corpus texts, so we will include a separate dropbox for that. The topic model can also be updated to include new corpus text using that dropbox. 
 (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16))
+
 ###### Unlikely Changes
-The backend must be hidden from the user and will not be visible on the web application view.
+1. The backend must be hidden from the user and will not be visible on the web application view.
+
 ##### 2.2.7 Security <a name="2.2.7"></a>
 ###### Likely Changes
 None.
 ###### Unlikely Changes
-We will not maintain user data on a server and users get total privacy. 
+1. We will not maintain user data on a server and users get total privacy. 
+
 #### 2.3 Concepts <a name="2.3"></a>
 ##### 2.3.1 Design-time Entities <a name="2.3.1"></a>
 * Word - The basic unit of discrete data, designed to be an item from a vocabulary.
