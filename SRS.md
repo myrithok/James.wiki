@@ -661,230 +661,103 @@ High
 
 ###### Sentiment Analysis
 
-ID: 3-2-13 <a name="3-2-13"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link))
+| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall categorize text by sentiment |
+| Rationale:|  The tool can detect positive, negative, or neutral sentiments within a text |
+| Fit Criterion:|  The tool will detect the sentiment within a text correctly %70 of the time |
+| Priority:|  High |
 
-Type: Functional
+| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall detect a sentiment within a component of the topic model |
+| Rationale:|  The tool can detect a spectrum of positive to negative sentiments towards topics |
+| Fit Criterion:|  The tool will detect a topics sentiment correctly 80% of the time |
+| Priority:|  High |
 
-Description:
-The tool shall categorize text by sentiment
-
-Rationale:
-The tool can detect positive, negative, or neutral sentiments within a text
-
-Fit Criterion:
-The tool will detect the sentiment within a text correctly %70 of the time
-
-Priority:
-High
-
-
-ID: 3-2-14 <a name="3-2-14"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall detect a sentiment within a component of the topic model
-
-Rationale:
-The tool can detect a spectrum of positive to negative sentiments towards topics
-
-Fit Criterion:
-The tool will detect a topics  sentiment correctly 80% of the time
-
-Priority:
-High
-
-ID: 3-2-32 <a name="3-2-32"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall load and use predefined sentiment models to detect sentiment in text
-
-Rationale:
-The web provides free to use sentiment models
-
-Fit Criterion:
-The tool will apply a sentiment model all of the time
-
-Priority:
-High
+| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall load and use predefined sentiment models to detect sentiment in text |
+| Rationale:|  The web provides free to use sentiment models |
+| Fit Criterion:|  The tool will apply a sentiment model all of the time |
+| Priority:|  High |
 
 ###### GUI 
 
-ID: 3-2-15 <a name="3-2-15"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall receive text files through the user interface and send it to the backend to be processed.
-
-Rationale:
-The user need not interact directly with the processing application, but rather through a user interface.
-
-Fit Criterion:
-The tool will send the user’s input to the backend 100% of the time.
-
-Priority:
-High
-
-
-ID: 3-2-16 <a name="3-2-16"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The application shall contain drop zones for multiple file uploads by the user
-
-Rationale:
-The user will be able to upload multiple files for comparing results
-
-Fit Criterion:
-The application will accept multiple file uploads all of the time
-
-Priority:
-Very High
-
-
-
-
-ID: 3-2-17 <a name="3-2-17"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The application shall contain a button to clear the current uploaded files
-
-Rationale:
-The user must be able to change the files being uploaded
-
-Fit Criterion:
-The application can clear contents all of the time
-
-Priority:
-Very High
-
-
-ID: 3-2-18 <a name="3-2-18"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The application shall contain a button to execute file processing
-
-Rationale:
-The user will be able to process the files being uploaded
-
-Fit Criterion:
-The application can process files at any time
-
-Priority:
-Very High
-
-
-
-
-ID: 3-2-19 <a name="3-2-19"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The application shall contain a visual state to indicate the backend is processing the data
-
-Rationale:
-The user will have some indication that work is being processed
-
-Fit Criterion:
-The application will always inform the user when it  is loading/processing
-
-Priority:
-Very High
-
-
-ID: 3-2-20 <a name="3-2-20"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The application shall contain a section to display the historic results of processed files.
-
-Rationale:
-The user will be able to see action histories via the apps  container
-
-Fit Criterion:
-The user can view their entire action histories at any time
-
-Priority:
-Very High
-
-
-
-
-
-ID: 3-2-21 <a name="3-2-21"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The app will contain an element to represent the file containing the results generated from each execution
-
-Rationale:
-The user will be able to retrieve a results file
-
-Fit Criterion:
-The app has a an element representing each run of the algorithm all of the time 
-
-Priority:
-Very High
-
-
-ID: 3-2-22 <a name="3-2-22"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-Clicking on the file element from requirement 3-2-18 shall download the file to the user device
-
-Rationale:
-The user will be able to download the results
-
-Fit Criterion:
-The user can download the results file elements all of the time
-
-Priority:
-Very High
-
-
-
-
-
-ID: 3-2-23 <a name="3-2-23"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall report on the statistical results through visualization on the GUI
-
-Rationale:
-The tool will provide visualization on the results of the data processed
-
-Fit Criterion:
-The tool can provide data visualization 100% of the time.
-
-Priority:
-Medium
+| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall receive text files through the user interface and send it to the backend to be processed. |
+| Rationale:|  The user need not interact directly with the processing application, but rather through a user interface. |
+| Fit Criterion:|  The tool will send the userâ€™s input to the backend 100% of the time. |
+| Priority:|  High |
+
+| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall contain drop zones for multiple file uploads by the user |
+| Rationale:|  The user will be able to upload multiple files for comparing results |
+| Fit Criterion:|  The application will accept multiple file uploads all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall contain a button to clear the current uploaded files |
+| Rationale:|  The user must be able to change the files being uploaded |
+| Fit Criterion:|  The application can clear contents all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall contain a button to execute file processing |
+| Rationale:|  The user will be able to process the files being uploaded |
+| Fit Criterion:|  The application can process files at any time |
+| Priority:|  Very High |
+
+| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall contain a visual state to indicate the backend is processing the data |
+| Rationale:|  The user will have some indication that work is being processed |
+| Fit Criterion:|  The application will always inform the user when it is loading/processing |
+| Priority:|  Very High |
+
+| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall contain a section to display the historic results of processed files. |
+| Rationale:|  The user will be able to see action histories via the apps container |
+| Fit Criterion:|  The user can view their entire action histories at any time |
+| Priority:|  Very High |
+
+| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The app will contain an element to represent the file containing the results generated from each execution |
+| Rationale:|  The user will be able to retrieve a results file |
+| Fit Criterion:|  The app has a an element representing each run of the algorithm all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  Clicking on the file element from requirement 3-2-18 shall download the file to the user device |
+| Rationale:|  The user will be able to download the results |
+| Fit Criterion:|  The user can download the results file elements all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall report on the statistical results through visualization on the GUI |
+| Rationale:|  The tool will provide visualization on the results of the data processed |
+| Fit Criterion:|  The tool can provide data visualization 100% of the time. |
+| Priority:|  Medium |
 
 #### 3.3 Usability Requirements  <a name="3.3"></a>
 
