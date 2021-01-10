@@ -601,133 +601,61 @@ High
 
 ###### Topic Modelling
 
-ID: 3-2-9 <a name="3-2-9"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](link))
+| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall acquire the user specified number of components to detect in a corpus text |
+| Rationale:|  The tool can detect the number of components specified by the user |
+| Fit Criterion:|  The tool will detect the user specified number of components all the time |
+| Priority:|  High |
 
-Type: Functional
+| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall build an LDA model from the preprocessed data |
+| Rationale:|  The tool will build a topic model through LDA |
+| Fit Criterion:|  The tool must build a topic model all of the time |
+| Priority:|  Very High |
 
-Description:
-The tool shall acquire the user specified number of components to detect in a corpus text
+| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall infer the topics from the LDA model |
+| Rationale:|  The tool will have a predefined set of topics to apply to the newly built LDA model |
+| Fit Criterion:|  The tool will infer the topics correctly 80% of the time |
+| Priority:|  High |
 
-Rationale:
-The tool can detect the number of components specified by the user 
+| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall categorize a text file by the topics it covers |
+| Rationale:|  The tool will classify the users text files by the components |
+| Fit Criterion:|  The tool will categorize a document correctly 70% of the time |
+| Priority:|  High |
 
-Fit Criterion:
-The tool will detect the user specified number of components all the time
+| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall incorporate labeled data from texts to train machine learning |
+| Rationale:|  Each text will cover a set of topics that can be used to infer topics on new texts |
+| Fit Criterion:|  The model will have supervised training data all of the time |
+| Priority:|  High |
 
-Priority:
-High
+| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall compute the optimal number of topics with coherence scoring |
+| Rationale:|  If the number of topics is not specified by the user then the model chooses the optimal |
+| Fit Criterion:|  The model will operate with the conditions of optimal coherence score by default if not otherwise specified |
+| Priority:|  High |
 
-
-ID: 3-2-10 <a name="3-2-10"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall build an LDA model from the preprocessed data
-
-Rationale:
-The tool will build a topic model through LDA
-
-Fit Criterion:
-The tool must build a topic model all of the time
-
-Priority:
-Very High
-
-
-
-
-
-ID: 3-2-11 <a name="3-2-11"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall infer the topics from the LDA model
-
-Rationale:
-The tool will have a predefined set of topics to apply to the newly built LDA model
-
-Fit Criterion:
-The tool will infer the topics correctly 80% of the time
-
-Priority:
-High
-
-
-ID: 3-2-12 <a name="3-2-12"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall categorize a text file by the topics it covers
-
-Rationale:
-The tool will classify the users text files by the components
-
-Fit Criterion:
-The tool will categorize a document correctly 70% of the time
-
-Priority:
-High
-
-ID: 3-2-28 <a name="3-2-28"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall incorporate labeled data from texts to train machine learning
-
-Rationale:
-Each text will cover a set of topics that can be used to infer topics on new texts
-
-Fit Criterion:
-The model will have supervised training data all of the time
-
-Priority:
-High
-
-ID: 3-2-30 <a name="3-2-30"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall compute the optimal number of topics with coherence scoring
-
-Rationale:
-If the number of topics is not specified by the user then the model chooses the optimal
-
-Fit Criterion:
-The model will operate with the conditions of optimal coherence score by default if not otherwise specified
-
-Priority:
-High
-
-ID: 3-2-31 <a name="3-2-31"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall identify the topic from each sentence in a text
-
-Rationale:
-The topic model infers topics from strings 
-
-Fit Criterion:
-The machine learning model will predict topics from sentences all of the time
-
-Priority:
-High
-
-
-
+| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall identify the topic from each sentence in a text |
+| Rationale:|  The topic model infers topics from strings |
+| Fit Criterion:|  The machine learning model will predict topics from sentences all of the time |
+| Priority:|  High |
 
 
 
