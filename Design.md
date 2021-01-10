@@ -352,7 +352,7 @@ def text_to_words(texts): <br>
 &nbsp;   return list(sent_to_words(texts) <br>
 ##### 4.3.2 Removal of Stopwords <a name="4.3.2"></a>
 ###### Description of Implementation
-Stopwords are the most common words in any natural language. For building NLP models, these stopwords do not help define meaning to the topics of a text. The stopword corpus must be downloaded and installed separately. This module's secret is selecting out words not in the stopword list using gensim’s simple_preprocess method. (ref. (3-2-2))
+Stopwords are the most common words in any natural language. For building NLP models, these stopwords do not help define meaning to the topics of a text. The stopword corpus must be downloaded and installed separately. This module's secret is selecting out words not in the stopword list using gensim’s simple_preprocess method. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output             | Description                                        |
 |---------------------|--------------------|--------------------|----------------------------------------------------|
