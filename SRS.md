@@ -518,186 +518,85 @@ High
 
 ###### Data Preprocessing
 
-ID: 3-2-2 <a name="3-2-2"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall filter out numerals, stop words, and newline characters
-
-Rationale:
-The tool will perform preprocessing to clean the data of spurious content
-
-Fit Criterion:
-The tool must remove numerals, stop words, and newline characters first all of the time
-
-Priority:
-Very High
-
-ID: 3-2-3 <a name="3-2-3"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall turn all word letters to lowercase
-
-Rationale:
-The tool will reduce the number of unique words in the dictionary by removing capital letters
-
-Fit Criterion:
-The tool must turn all letters within a new text to lowercase every time 
-
-Priority:
-Very High
-
-
-ID: 3-2-4 <a name="3-2-4"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall break strings into tokens of words
-
-Rationale:
-The tool will operate on a list of words 
-
-Fit Criterion:
-The tool must tokenize new text all of the time
-
-Priority:
-Very High
-
-
-
-
-
-
-ID: 3-2-5 <a name="3-2-5"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall perform stemming to reduce each word to its lemma
-
-Rationale:
-The tool will remove suffixes and prefixes from words to reduce the total number of unique words in the dictionary
-
-Fit Criterion:
-The tool must run a new text through stemming all of the time  
-
-Priority:
-Very High
-
-
-ID: 3-2-6 <a name="3-2-6"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall perform negation handling to convert words with apostrophes to their standard lexicon.
-
-Rationale:
-The tool will convert contraction words to their base components for the NLP algorithms.
-
-Fit Criterion:
-The tool must run a new text through negation handling all of the time  
-
-Priority:
-Very High
-
-
-
-
-ID: 3-2-7 <a name="3-2-7"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall normalize the data so words of various forms will be converted to their canonical form.
-
-Rationale:
-The tool will normalize words in order to help group together words with the same meaning but different forms.
-
-Fit Criterion:
-The tool must run a new text through normalization all of the time  
-
-Priority:
-Very High
-
-
-ID: 3-2-8 <a name="3-2-8"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall remove noise from the data using regular expressions.
-
-Rationale:
-Noise does not add meaning or information to the data.
-
-Fit Criterion:
-The tool will remove noise from a new text all of the time.
-
-Priority:
-Very High
-
-ID: 3-2-26 <a name="3-2-26"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool creates a dictionary of the corpora list of words 
-
-Rationale:
-A dictionary maps a key to each word used in the model
-
-Fit Criterion:
-The will requires a dictionary for modelling all of the time
-
-Priority:
-Very High
-
-ID: 3-2-27 <a name="3-2-27"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool creates a corpus, which is a vector form of words and there frequencies 
-
-Rationale:
-A corpus is the input into the machine learning model
-
-Fit Criterion:
-The tool will require a corpus for machine learning all of the time
-
-Priority:
-Very High
-
-ID: 3-2-29 <a name="3-2-29"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool converts text into a list of distinct sentences
-
-Rationale:
-A list of sentences is needed to infer topics and sentiments
-
-Fit Criterion:
-The tool will convert a string to a list of strings all of the time
-
-Priority:
-Very High
+| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall filter out numerals, stop words, and newline characters |
+| Rationale:|  The tool will perform preprocessing to clean the data of spurious content |
+| Fit Criterion:|  The tool must remove numerals, stop words, and newline characters first all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall turn all word letters to lowercase |
+| Rationale:|  The tool will reduce the number of unique words in the dictionary by removing capital letters |
+| Fit Criterion:|  The tool must turn all letters within a new text to lowercase every time |
+| Priority:|  Very High |
+
+| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall break strings into tokens of words |
+| Rationale:|  The tool will operate on a list of words |
+| Fit Criterion:|  The tool must tokenize new text all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall perform stemming to reduce each word to its lemma |
+| Rationale:|  The tool will remove suffixes and prefixes from words to reduce the total number of unique words in the dictionary |
+| Fit Criterion:|  The tool must run a new text through stemming all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-6 <a name="3-2-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall perform negation handling to convert words with apostrophes to their standard lexicon. |
+| Rationale:|  The tool will convert contraction words to their base components for the NLP algorithms. |
+| Fit Criterion:|  The tool must run a new text through negation handling all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall normalize the data so words of various forms will be converted to their canonical form. |
+| Rationale:|  The tool will normalize words in order to help group together words with the same meaning but different forms. |
+| Fit Criterion:|  The tool must run a new text through normalization all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall remove noise from the data using regular expressions. |
+| Rationale:|  Noise does not add meaning or information to the data. |
+| Fit Criterion:|  The tool will remove noise from a new text all of the time. |
+| Priority:|  Very High |
+
+| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool creates a dictionary of the corpora list of words |
+| Rationale:|  A dictionary maps a key to each word used in the model |
+| Fit Criterion:|  The will requires a dictionary for modelling all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool creates a corpus, which is a vector form of words and there frequencies |
+| Rationale:|  A corpus is the input into the machine learning model |
+| Fit Criterion:|  The tool will require a corpus for machine learning all of the time |
+| Priority:|  Very High |
+
+| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool converts text into a list of distinct sentences |
+| Rationale:|  A list of sentences is needed to infer topics and sentiments |
+| Fit Criterion:|  The tool will convert a string to a list of strings all of the time |
+| Priority:|  Very High |
 
 
 ###### Topic Modelling
