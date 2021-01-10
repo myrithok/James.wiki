@@ -399,33 +399,24 @@ There are no future requirements to be implemented past the duration of the caps
 
 ###### User Interfaces
 
-| ID:| 3-1-1<aname="3-1-1"></a>(designwikilinks:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-))(codelinks:[1](link)) |
+| ID:| 3-1-1<a name="3-1-1"></a>(design wiki links:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-))(codelinks:[1](link)) |
 --- | ---
 | Type:| Non-functional |
-| Description:| Thetoolshallhaveafrontendwebapplicationinterface |
-| Rationale:| Thetoolwillbeaccessibleonawebbrowser |
-| Fit Criterion:| Thetoolisalwayseasytoaccess |
-| Priority:| VeryHigh |
+| Description:| The tool shall have a frontend web application interface |
+| Rationale:| The tool will be accessible on a web browser |
+| Fit Criterion:| The tool is always easy to access |
+| Priority:| Very High |
 
 
 
 
-ID: 3-1-2 <a name="3-1-2"></a> 
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link))
-
-Type: Non-functional
-
-Description:
-The application shall contain easy to manage toolbars, buttons, panes, containers, and grids.
-
-Rationale:
-The application is easy to control via keyboard and mouse
-
-Fit Criterion:
-The tool will be simple for anyone to use
-
-Priority:
-Very High
+| ID:|  3-1-2 <a name="3-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application shall contain easy to manage toolbars, buttons, panes, containers, and grids. |
+| Rationale:|  The application is easy to control via keyboard and mouse |
+| Fit Criterion:|  The tool will be simple for anyone to use |
+| Priority:|  Very High |
 
 ###### Hardware Interfaces
 
@@ -433,40 +424,26 @@ No hardware requirements can be specified.
 
 ###### Software Interfaces
 
-ID: 3-1-3 <a name="3-1-3"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link)) 
-
-Type: Functional
-
-Description:
-The application shall allow the import of text documents via UTF-8 text data format
-
-Rationale:
-The application will operate on user corpus text files
-
-Fit Criterion:
-The tool operates on any user stored text data
-
-Priority:
-High
+| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall allow the import of text documents via UTF-8 text data format |
+| Rationale:|  The application will operate on user corpus text files |
+| Fit Criterion:|  The tool operates on any user stored text data |
+| Priority:|  High |
 
 
-ID: 3-1-4 <a name="3-1-4"></a> 
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-) (code links: [1](link))
 
-Type: Functional
 
-Description:
-The application shall allow the export of text documents via UTF-8 text data format
+| ID:|  3-1-4 <a name="3-1-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall allow the export of text documents via UTF-8 text data format |
+| Rationale:|  The application will output processed text files |
+| Fit Criterion:|  The tool operation result can always be outputted in text file format. |
+| Priority:|  High |
 
-Rationale:
-The application will output processed text files
 
-Fit Criterion:
-The tool operation result can always be outputted in text file format.
-
-Priority:
-High
 
 <!---
 ID: 3-1-5 <a name="3-1-5"></a>
@@ -511,56 +488,33 @@ High
 
 ###### Machine Learning
 
-ID: 3-2-1 <a name="3-2-1"></a> 
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link))
+| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall implement unsupervised machine learning technology to process texts |
+| Rationale:|  The tool can process texts to detect patterns adaptively without explicit programmer intervention |
+| Fit Criterion:|  The tool exhibits automated learning all of the time |
+| Priority:|  Very High |
 
-Type: Functional
 
-Description:
-The tool shall implement unsupervised machine learning technology to process texts 
 
-Rationale:
-The tool can process texts to detect patterns adaptively without explicit programmer intervention
+| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool shall implement supervised machine learning technology to process texts |
+| Rationale:|  The tool can process texts to detect patterns adaptively with pre-training |
+| Fit Criterion:|  The tool exhibits semi-automated learning all of the time |
+| Priority:|  Very High |
 
-Fit Criterion:
-The tool exhibits automated learning all of the time
+| ID:|  3-2-25 <a name="3-2-25"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Functional |
+| Description:|  The naive-bayes algorithm is used for unsupervised text classification |
+| Rationale:|  The naive bayes machine learning algorithm is very accurate |
+| Fit Criterion:|  The unsupervised machine learning is accurate all of the time |
+| Priority:|  Very High |
 
-Priority:
-Very High
 
-ID: 3-2-24 <a name="3-2-24"></a> 
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The tool shall implement supervised machine learning technology to process texts 
-
-Rationale:
-The tool can process texts to detect patterns adaptively with pre-training
-
-Fit Criterion:
-The tool exhibits semi-automated learning all of the time
-
-Priority:
-Very High
-
-ID: 3-2-25 <a name="3-2-25"></a> 
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](link))
-
-Type: Functional
-
-Description:
-The naive-bayes algorithm is used for unsupervised text classification 
-
-Rationale:
-The naive bayes machine learning algorithm is very accurate
-
-Fit Criterion:
-The unsupervised machine learning is accurate all of the time
-
-Priority:
-Very High
 
 ###### Data Preprocessing
 
