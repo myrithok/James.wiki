@@ -85,7 +85,7 @@ The modules which perform the tasks of the backend model are JamesTM, JamesSA, a
 #### 2.2 Anticipated Changes <a name="2.2"></a>
 ##### 2.2.1 Data Representation <a name="2.2.1"></a>
 ###### Likely Changes
-1. Data currently can only be uploaded by the user in a single text document. This option may be expanded in the future to include zip files containing multiple documents.
+1. Data currently can only be uploaded by the user in a single text document. This option may be expanded in the future to include zip files containing multiple documents(ref. [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3)).
 
 2. Only English documents uploaded by the user will work with the software. In the future, this may be expanded to include documents in different languages. 
 
