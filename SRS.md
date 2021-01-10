@@ -763,191 +763,104 @@ High
 
 ###### Cultural and Political Requirements
 
-ID: 3-3-1  <a name="3-3-1"></a>
+| ID:|  3-3-1 <a name="3-3-1"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application shall not contain text, images, or media that is purposely offensive |
+| Rationale:|  The application does not emotionally harm its users |
+| Fit Criterion:|  Persons of any ethnic or religious group can use the tool without fear of prejudice |
+| Priority:|  High |
 
-Type: Non-functional
 
-Description:
-The application shall not contain text, images, or media that is purposely offensive
-
-Rationale:
-The application does not emotionally harm its users
-
-Fit Criterion:
-Persons of any ethnic or religious group can use the tool without fear of prejudice
-
-Priority:
-High
 
 ###### Legal Requirements
 
-ID: 3-3-2 <a name="3-3-2"></a>
+| ID:|  3-3-2 <a name="3-3-2"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The tool shall comply with all relevant privacy acts |
+| Rationale:|  The tool is legally bound to comply with privacy standards |
+| Fit Criterion:|  The tool will comply with privacy standards all of the time |
+| Priority:|  Very High |
 
-Type: Non-functional
 
-Description:
-The tool shall comply with all relevant privacy acts
-
-Rationale:
-The tool is legally bound to comply with privacy standards
-
-Fit Criterion:
-The tool will comply with privacy standards all of the time
-
-Priority:
-Very High
 
 ###### Usability Requirements
 
-ID: 3-3-3 <a name="3-3-3"></a>
+| ID:|  3-3-3 <a name="3-3-3"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  A user above the age of 12 should be able to understand and utilize all features of the UI |
+| Rationale:|  The application will be simple and easy to understand for nonexperts |
+| Fit Criterion:|  The application is usable for most of the population |
+| Priority:|  Medium |
 
-Type: Non-functional
-
-Description:
-A user above the age of 12 should be able to understand and utilize all features of the UI
-
-Rationale:
-The application will be simple and easy to understand for nonexperts
-
-Fit Criterion:
-The application is usable for most of the population
-
-Priority:
-Medium
-
-
-
-
-
-ID: 3-3-4 <a name="3-3-4"></a>
-
-Type: Non-functional
-
-Description:
-A user will be able to understand and utilize the features in less than 5 minutes.
-
-Rationale:
-The application will have good performance and response time.
-
-Fit Criterion:
-The user has a good experience with the application.
-
-Priority:
-Medium
+| ID:|  3-3-4 <a name="3-3-4"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  A user will be able to understand and utilize the features in less than 5 minutes. |
+| Rationale:|  The application will have good performance and response time. |
+| Fit Criterion:|  The user has a good experience with the application. |
+| Priority:|  Medium |
 
 ###### Look and Feel Requirements
 
-ID: 3-3-5 <a name="3-3-5"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
+| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The frontend UI shall provide simple clear instructions for operating the application |
+| Rationale:|  The application will be operable in a self-contained manner |
+| Fit Criterion:|  All users will be able to operate the application with recourse to another source of information |
+| Priority:|  Medium |
 
-Type: Non-functional
+| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The required data type for inputs and outputs shall be clearly labelled |
+| Rationale:|  The labels ensure the user will always know which data type applies to any operation |
+| Fit Criterion:|  Users will identify the correct data type all of the time |
+| Priority:|  Medium |
 
-Description:
-The frontend UI shall provide simple clear instructions for operating the application
+| ID:|  3-3-7 <a name="3-3-7"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application will have a modern design which is pleasant to view and use. |
+| Rationale:|  The design will ensure the users view the application as trustworthy and of high quality. |
+| Fit Criterion:|  Users will be satisfied with the look of the application |
+| Priority:|  Medium |
 
-Rationale:
-The application will be operable in a self-contained manner
-
-Fit Criterion:
-All users will be able to operate the application with recourse to another source of information
-
-Priority:
-Medium
-
-
-
-
-ID: 3-3-6 <a name="3-3-6"></a>
-(design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link))
-
-Type: Non-functional
-
-Description:
-The required data type for inputs and outputs shall be clearly labelled
-
-Rationale:
-The labels ensure the user will always know which data type applies to any operation
-
-Fit Criterion:
-Users will identify the correct data type all of the time
-
-Priority:
-Medium
-
-
-ID: 3-3-7 <a name="3-3-7"></a>
-
-Type: Non-functional
-
-Description:
-The application will have a modern design which is pleasant to view and use.
-
-Rationale:
-The design will ensure the users view the application as trustworthy and of high quality.
-
-Fit Criterion:
-Users will be satisfied with the look of the application
-
-Priority:
-Medium
-
-
-
-
-
-ID: 3-3-8 <a name="3-3-8"></a>
-
-Type: Non-functional
-
-Description:
-The application will not display unsolicited windows or graphics
-
-Rationale:
-The design will ensure the users are not distracted or annoyed by obstructing pages and windows.
-
-Fit Criterion:
-Users will be satisfied with the look of the application
-
-Priority:
-Medium
+| ID:|  3-3-8 <a name="3-3-8"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application will not display unsolicited windows or graphics |
+| Rationale:|  The design will ensure the users are not distracted or annoyed by obstructing pages and windows. |
+| Fit Criterion:|  Users will be satisfied with the look of the application |
+| Priority:|  Medium |
 
 #### 3.4 Operational Requirements  <a name="3.4"></a>
 
 ###### Expected Physical Environment
+| ID:|  3-4-1 <a name="3-4-1"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  Users shall access the tool at a personal computer in normal environmental conditions |
+| Rationale:|  The users will be responsible and operate a computer in their preferred environmental conditions |
+| Fit Criterion:|  The users operate the tool in controlled conditions all of the time |
+| Priority:|  Very Low |
 
-ID: 3-4-1 <a name="3-4-1"></a>
 
-Type: Non-functional
-
-Description:
-Users shall access the tool at a personal computer in normal environmental conditions
-
-Rationale:
-The users will be responsible and operate a computer in their preferred environmental conditions
-
-Fit Criterion:
-The users operate the tool in controlled conditions all of the time
-
-Priority:
-Very Low
 ###### Expected Technological Requirements
 
 
-ID: 3-4-2 <a name="3-4-2"></a>
+| ID:|  3-4-2 <a name="3-4-2"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  Users shall interact with a computer of generally modern technology |
+| Rationale:|  The users will be responsible for their standard of computer technology |
+| Fit Criterion:|  The users operate the tool with sufficiently powerful computer technology all of the time |
+| Priority:|  Very Low |
 
-Type: Non-functional
 
-Description:
-Users shall interact with a computer of generally modern technology
-
-Rationale:
-The users will be responsible for their standard of computer technology
-
-Fit Criterion:
-The users operate the tool with sufficiently powerful computer technology all of the time
-
-Priority:
-Very Low
 
 
 ###### Partner Application 
@@ -991,129 +904,78 @@ High
 -->
 ###### Precision Requirements
 
-ID: 3-5-2 <a name="3-5-2"></a>
+| ID:|  3-5-2 <a name="3-5-2"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  All floating point variable outpoints shall be accurate to two decimal places |
+| Rationale:|  The user will have two decimal points of precision |
+| Fit Criterion:|  All user will experience two decimal points of precision all of the time |
+| Priority:|  Low |
 
-Type: Non-functional
-
-Description:
-All floating point variable outpoints shall be accurate to two decimal places
-
-Rationale:
-The user will have two decimal points of precision
-
-Fit Criterion:
-All user will experience two decimal points of precision all of the time
-
-Priority:
-Low
 ###### Reliability and Availability Requirements
 
-ID: 3-5-3 <a name="3-5-3"></a>
-
-Type: Non-functional
-
-Description:
-The application shall be available for use 24 hours a day, and 365 days a year
-
-Rationale:
-The application will be available at any time it is needed by a user
-
-Fit Criterion:
-All users can access the application all of the time
-
-Priority:
-Medium
+| ID:|  3-5-3 <a name="3-5-3"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application shall be available for use 24 hours a day, and 365 days a year |
+| Rationale:|  The application will be available at any time it is needed by a user |
+| Fit Criterion:|  All users can access the application all of the time |
+| Priority:|  Medium |
 
 ###### Capacity Requirements
 
-ID: 3-5-4 <a name="3-5-4"></a>
+| ID:|  3-5-4 <a name="3-5-4"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application shall serve all users at any time |
+| Rationale:|  There is no limit to the number of users |
+| Fit Criterion:|  A user can access the application all of the time |
+| Priority:|  High |
 
-Type: Non-functional
 
-Description:
-The application shall serve all users at any time
-
-Rationale:
-There is no limit to the number of users
-
-Fit Criterion:
-A user can access the application all of the time
-
-Priority:
-High
 
 
 
 
 ###### Security
 
-ID: 3-5-5 <a name="3-5-5"></a>
+| ID:|  3-5-5 <a name="3-5-5"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The tool shall not collect user data |
+| Rationale:|  The users privacy will always be maintained |
+| Fit Criterion:|  A tool maintains privacy of the user at all times |
+| Priority:|  High |
 
-Type: Non-functional
 
-Description:
-The tool shall not collect user data
-
-Rationale:
-The users privacy will always be maintained
-
-Fit Criterion:
-A tool maintains privacy of the user at all times
-
-Priority:
-High
 #### 3.6 Standards Compliance <a name="3.6"></a>
+| ID:|  3-6-1 <a name="3-6-1"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The application shall adhere to all terms and conditions set out by McMaster Universityâ€™s Academic Integrity regulations |
+| Rationale:|  The application developers will not use others ideas without permission |
+| Fit Criterion:|  All ideas put into the application are originally created by the developers |
+| Priority:|  Very High |
 
-ID: 3-6-1 <a name="3-6-1"></a>
+| ID:|  3-6-2 <a name="3-6-2"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The project results shall meet the standards set by the course instructor |
+| Rationale:|  The course of the project will follow the high standard set by the instructor |
+| Fit Criterion:|  The tool will meet the instructors standards all of the time |
+| Priority:|  High |
 
-Type: Non-functional
-
-Description:
-The application shall adhere to all terms and conditions set out by McMaster University’s Academic Integrity regulations
-
-Rationale:
-The application developers will not use others ideas without permission
-
-Fit Criterion:
-All ideas put into the application are originally created by the developers
-
-Priority:
-Very High
-
-ID: 3-6-2 <a name="3-6-2"></a>
-
-Type: Non-functional
-
-Description:
-The project results shall meet the standards set by the course instructor
-
-Rationale:
-The course of the project will follow the high standard set by the instructor
-
-Fit Criterion:
-The tool will meet the instructors standards all of the time
-
-Priority:
-High
 #### 3.7 Design and Implementation <a name="3.7"></a>
 
 ###### Installation
 
-ID: 3-7-1 <a name="3-7-1"></a>
-
-Type: Non-functional
-
-Description:
-Users shall install a web browser on their computer device
-
-Rationale:
-The tool will run smoothly provided the user installs a web browser
-
-Fit Criterion:
-The tool will run smoothly on a web browser all of the time
-
-Priority:
-Very Low
+| ID:|  3-7-1 <a name="3-7-1"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  Users shall install a web browser on their computer device |
+| Rationale:|  The tool will run smoothly provided the user installs a web browser |
+| Fit Criterion:|  The tool will run smoothly on a web browser all of the time |
+| Priority:|  Very Low |
 
 
 ###### Distribution
@@ -1122,38 +984,23 @@ No distribution requirements can be specified.
 
 ###### Maintainability
 
-ID: 3-7-2 <a name="3-7-2"></a>
+| ID:|  3-7-2 <a name="3-7-2"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The tool software shall be updated on an “as-needed” basis |
+| Rationale:|  The tool will have updates as required |
+| Fit Criterion:|  The tool will always be updated whenever necessary |
+| Priority:|  Low |
 
-Type: Non-functional
-
-Description:
-The tool software shall be updated on an “as-needed” basis
-
-Rationale:
-The tool will have updates as required
-
-Fit Criterion:
-The tool will always be updated whenever necessary
-
-Priority:
-Low
+| ID:|  3-7-3 <a name="3-7-3"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The tool shall be easily modifiable for the addition of further features |
+| Rationale:|  The tool will be modified in the case a client requests new features |
+| Fit Criterion:|  The tool will be modified every time a client requests new features |
+| Priority:|  Medium |
 
 
-ID: 3-7-3 <a name="3-7-3"></a>
-
-Type: Non-functional
-
-Description:
-The tool shall be easily modifiable for the addition of further features
-
-Rationale:
-The tool will be modified in the case a client requests new features
-
-Fit Criterion:
-The tool will be modified every time a client requests new features
-
-Priority:
-Medium
 
 ###### Reusability
 
@@ -1161,21 +1008,13 @@ No reusability requirements can be specified.
 
 ###### Portability
 
-ID: 3-7-4 <a name="3-7-4"></a>
-
-Type: Non-functional
-
-Description:
-The tool shall run on Windows, Linux, and MacIntosh environments
-
-Rationale:
-The tool will be portable between operating systems
-
-Fit Criterion:
-The tool can ported between operating systems all of the time
-
-Priority:
-Medium
+| ID:|  3-7-4 <a name="3-7-4"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The tool shall run on Windows, Linux, and MacIntosh environments |
+| Rationale:|  The tool will be portable between operating systems |
+| Fit Criterion:|  The tool can ported between operating systems all of the time |
+| Priority:|  Medium |
 
 ###### Cost
 
@@ -1197,55 +1036,33 @@ No cost requirements can be specified.
 
 ###### Deadline
 
-ID: 3-7-5 <a name="3-7-5"></a>
+| ID:|  3-7-5 <a name="3-7-5"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The tool shall be available for showcase on April 8th, 2021 |
+| Rationale:|  The Faculty of Engineering Capstone Day will be the deadline for the tool |
+| Fit Criterion:|  All materials for the tool are available for showcase on capstone day |
+| Priority:|  Very High |
 
-Type: Non-functional
 
-Description:
-The tool shall be available for showcase on April 8th, 2021
-
-Rationale:
-The Faculty of Engineering Capstone Day will be the deadline for the tool
-
-Fit Criterion:
-All materials for the tool are available for showcase on capstone day
-
-Priority:
-Very High
 
 ###### Proof of Concept
     
-ID: 3-7-6 <a name="3-7-6"></a>
+| ID:|  3-7-6 <a name="3-7-6"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The first prototype shall be available October 28th, 2020 |
+| Rationale:|  A very coarse prototype will provide proof of concept |
+| Fit Criterion:|  All deliverables scheduled will be available on time |
+| Priority:|  Very High |
 
-Type: Non-functional
-
-Description:
-The first prototype shall be available October 28th, 2020
-
-Rationale:
-A very coarse prototype will provide proof of concept
-
-Fit Criterion:
-All deliverables scheduled will be available on time
-
-Priority:
-Very High
-
-ID: 3-7-7 <a name="3-7-7"></a>
-
-Type: Non-functional
-
-Description:
-The second prototype shall be available January 13th, 2021
-
-Rationale:
-The prototype shall cover two-thirds of the specified requirements
-
-Fit Criterion:
-All deliverables scheduled will be available on time
-
-Priority:
-Very High
+| ID:|  3-7-7 <a name="3-7-7"></a> |
+--- | ---
+| Type:|  Non-functional |
+| Description:|  The second prototype shall be available January 13th, 2021 |
+| Rationale:|  The prototype shall cover two-thirds of the specified requirements |
+| Fit Criterion:|  All deliverables scheduled will be available on time |
+| Priority:|  Very High |
 
 ## 4. Verification  <a name="4"></a>
 
