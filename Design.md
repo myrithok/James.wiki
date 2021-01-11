@@ -46,7 +46,7 @@ Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th
     - [4.3.4](#4.3.4) Create Dictionary
     - [4.3.5](#4.3.5) Create Corpus
     - [4.3.6](#4.3.6) Separate Sentences
-    - [4.3.7](#4.3.7) Separate Sentences
+    - [4.3.7](#4.3.7) Stemming
 ### [5](#5). Uses Relationship
 
 ## 1. Revision History <a name="1"></a>
