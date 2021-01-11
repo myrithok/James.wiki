@@ -65,12 +65,14 @@ Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th
 ###### Removals
 * (3-5-1) An explicit time limit on buttons does not apply to web applications and button response time depends on network load. 
 * (3-1-5) The importation of excel sheets from the user is no longer required or supported.
-* (3-1-6) The exportation of excel sheets to the suer is no longer required or supported.
+* (3-1-6) The exportation of excel sheets to the user is no longer required or supported.
 
 ###### Changes
 * [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) The statistical results of the application are acquired in a downloadable file instead of on screen display.. 
 * [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3) Our text data format is specified as UTF-8 
 * [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) Out text data format is specified as UTF-8
+* [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5) Changed word lemma to stem
+* [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7) Changed words normalization and normal form to lemmatization and lemma form
 
 ## 2. Design Decisions <a name="2"></a>
 #### 2.1 Model-View-Controller <a name="2.1"></a>
