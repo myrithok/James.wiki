@@ -366,7 +366,7 @@ def remove_stopwords(texts): <br>
 ##### 4.3.3 Lemmatization <a name="4.3.3"></a>
 ###### Description of Implementation
 Lemmatization is the process of grouping together inflected forms of words so that they may be
-analyzed as a single item. This module’s secret is reducing each word to its lemma form using the spacy library. The en_core_web_sm method needs to be downloaded and installed separately. (ref. [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5))
+analyzed as a single item. This module’s secret is reducing each word to its lemma form using the spacy library. The en_core_web_sm method needs to be downloaded and installed separately. (ref. [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output             | Description                      |
 |---------------------|--------------------|--------------------|----------------------------------|
@@ -426,7 +426,17 @@ def separateSentences(data): <br>
 &nbsp;cleaned = filter(sentenceFilter,cleaned) <br>
 return list(cleaned) <br>
 
-
+##### 4.3.7 Stemming <a name="4.3.7"></a>
+###### Description of Implementation
+Stemming is the process of reducing the number of words by ignoring suffixes and prefixes. This module’s secret is using the nltk library to stem words. (ref. [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5))
+###### Module Interface Specification
+| Access Program Name | Parameters         | Output             | Description                          |
+|---------------------|--------------------|--------------------|--------------------------------------|
+| preStemming          | 2D list of strings | 2D list of strings | Change each word into root stem form |
+###### Module Internal Design
+def preStemming(text):
+&nbsp;	stemmer = PorterStemmer()
+&nbsp;	return stemmer.stem(WordNetLemmatizer().lemmatize(text, pos='v'))
 ## 5. Uses Relationship <a name="5"></a>
 ![11](https://user-images.githubusercontent.com/73412954/104078828-01407580-51ee-11eb-9b98-05d6282c8e83.PNG)
 ![12](https://user-images.githubusercontent.com/73412954/104078869-3f3d9980-51ee-11eb-8f2f-32d34b7826da.PNG)
