@@ -399,7 +399,7 @@ There are no future requirements to be implemented past the duration of the caps
 
 ###### User Interfaces
 
-| ID:| 3-1-1<a name="3-1-1"></a>(design wiki links:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-))(codelinks:[1](link)) |
+| ID:| 3-1-1<a name="3-1-1"></a>(design wiki links:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-))(codelinks:[1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L12)) |
 --- | ---
 | Type:| Non-functional |
 | Description:| The tool shall have a frontend web application interface |
@@ -410,7 +410,7 @@ There are no future requirements to be implemented past the duration of the caps
 
 
 
-| ID:|  3-1-2 <a name="3-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link)) |
+| ID:|  3-1-2 <a name="3-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L1)) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The application shall contain easy to manage toolbars, buttons, panes, containers, and grids. |
@@ -424,7 +424,7 @@ No hardware requirements can be specified.
 
 ###### Software Interfaces
 
-| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](link)) |
+| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L18)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the import of text documents via UTF-8 text data format |
@@ -695,7 +695,7 @@ High
 | Fit Criterion:|  The tool will send the userâ€™s input to the backend 100% of the time. |
 | Priority:|  High |
 
-| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L33)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain drop zones for multiple file uploads by the user |
@@ -711,7 +711,7 @@ High
 | Fit Criterion:|  The application can clear contents all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L60)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a button to execute file processing |
