@@ -185,25 +185,25 @@ None.
 This module contains both the view and controller elements of the MVC design pattern, and fulfills the requirements for the GUI specified by the SRS. It displays the frontend UI and allows users to interact with the application. It routes files from the web server to backend processing. The backend is kept hidden from the user and the entire functionality of the Model is kept secret.
 
 ###### Required Libraries
-| Name              | Description                                                      |   |   |   |
-|-------------------|------------------------------------------------------------------|---|---|---|
-| 1. React          | a javascript library for implementing User Interfaces            |   |   |   |
-| 2. Fortawesome    | a library for managing icons and typefaces                       |   |   |   |
-| 3. Material-ui    | a library of react components and themes                         |   |   |   |
-| 4. Axios          | an HTTP client for browser                                       |   |   |   |
-| 5. Lodash         | a javascript utility library                                     |   |   |   |
-| 6. Node-sass      | a library for binding Node.js to Sass                            |   |   |   |
-| 7. React-dropzone | a library for implementing drag-and-drop zones with React        |   |   |   |
-| 8.. Flask         | supports design and implementation of web applications in python |   |   |   |
+| Name              | Description                                                      |
+|-------------------|------------------------------------------------------------------|
+| 1. React          | a javascript library for implementing User Interfaces            |
+| 2. Fortawesome    | a library for managing icons and typefaces                       |
+| 3. Material-ui    | a library of react components and themes                         |
+| 4. Axios          | an HTTP client for browser                                       |
+| 5. Lodash         | a javascript utility library                                     |
+| 6. Node-sass      | a library for binding Node.js to Sass                            |
+| 7. React-dropzone | a library for implementing drag-and-drop zones with React        |
+| 8.. Flask         | supports design and implementation of web applications in python |
 
 ##### 3.1.1 The Webpage <a name="3.1.1"></a>
 ###### Description of Implementation
 This module acquires one file from the dropbox and presents the outputted results to file. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
-| Access Program Name | Parameters Used                            | Description                                                                                              |   |   |
-|---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|---|---|
-| 1. Download files   | Form data containing processed files       | The REST request through which the frontend interacts with the server to acquire processed files.        |   |   |
-| 2. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |   |   |
+| Access Program Name | Parameters Used                            | Description                                                                                              |
+|---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| 1. Download files   | Form data containing processed files       | The REST request through which the frontend interacts with the server to acquire processed files.        |
+| 2. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |
  
 
 ###### Module Internal Design
@@ -213,21 +213,21 @@ The Model Design section contains all the modules comprising the model elements 
 #### 4.1 JamesTM <a name="4.1"></a>
 These modules function on the preprocessed text files. The module includes functions for training a topic model and making predictions with a trained model.
 ###### Required Libraries
-| Name              | Description                                                |   |   |   |
-|-------------------|------------------------------------------------------------|---|---|---|
-| 1. pandas         | Creation of dataframes for data manipulation and analysis  |   |   |   |
-| 2. gensim         | Open source topic modeling and natural language processing |   |   |   |
-| 3. nltk           | Text and language pre-processing                           |   |   |   |
-| 4. Scikit-learn   | Machine learning models                                    |   |   |   |
-| 5. Numpy          | Multi-dimensional arrays and matrices                      |   |   |   |
-| 6. Beautiful Soup | Parsing HTML and XML documents                             |   |   |   |
+| Name              | Description                                                |
+|-------------------|------------------------------------------------------------|
+| 1. pandas         | Creation of dataframes for data manipulation and analysis  |
+| 2. gensim         | Open source topic modeling and natural language processing |
+| 3. nltk           | Text and language pre-processing                           |
+| 4. Scikit-learn   | Machine learning models                                    |
+| 5. Numpy          | Multi-dimensional arrays and matrices                      |
+| 6. Beautiful Soup | Parsing HTML and XML documents                             |
 ##### 4.1.1 Calculate LDA Model <a name="4.1.1"></a>
 ###### Description of Implementation
 This module creates the LDA topic model with the preprocessed input of corpus and dictionary. This module’s secret is the use of the ldamodel function from the gensim library. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10))
 ###### Module Interface Specification
-| Access Program Name | Parameters                  | Output   | Description                        |   |
-|---------------------|-----------------------------|----------|------------------------------------|---|
-| buildTopicModel     | corpus, dictionary, integer | ldamodel | build LDA with preprocessed inputs |   |
+| Access Program Name | Parameters                  | Output   | Description                        |
+|---------------------|-----------------------------|----------|------------------------------------|
+| buildTopicModel     | corpus, dictionary, integer | ldamodel | build LDA with preprocessed inputs |
 ###### Module Internal Design
 
 def buildTopicModel(corpus, id2word, topicNum): <br>
