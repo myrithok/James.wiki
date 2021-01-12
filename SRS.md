@@ -424,7 +424,7 @@ No hardware requirements can be specified.
 
 ###### Software Interfaces
 
-| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L18)) |
+| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L29)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the import of text documents via UTF-8 text data format |
@@ -488,7 +488,7 @@ High
 
 ###### Machine Learning
 
-| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L10)) |
+| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L17)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall implement unsupervised machine learning technology to process texts |
@@ -498,7 +498,7 @@ High
 
 
 
-| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L13)) |
+| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L14)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall implement supervised machine learning technology to process texts |
@@ -506,7 +506,7 @@ High
 | Fit Criterion:|  The tool exhibits semi-automated learning all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-25 <a name="3-2-25"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L29)) |
+| ID:|  3-2-25 <a name="3-2-25"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L19)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The naive-bayes algorithm is used for supervised text classification |
@@ -518,7 +518,7 @@ High
 
 ###### Data Preprocessing
 
-| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L35)) |
+| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L79)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall filter out numerals, stop words, and newline characters |
@@ -526,7 +526,7 @@ High
 | Fit Criterion:|  The tool must remove numerals, stop words, and newline characters first all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L35)) |
+| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L85)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall turn all word letters to lowercase |
@@ -534,7 +534,7 @@ High
 | Fit Criterion:|  The tool must turn all letters within a new text to lowercase every time |
 | Priority:|  Very High |
 
-| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L35)) |
+| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L79)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall break strings into tokens of words |
@@ -542,7 +542,7 @@ High
 | Fit Criterion:|  The tool must tokenize new text all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](lhttps://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L77)) |
+| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](lhttps://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L100)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall perform stemming to reduce each word to its stem |
@@ -558,7 +558,7 @@ High
 | Fit Criterion:|  The tool must run a new text through negation handling all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L32)) |
+| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L67)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall lemmatize the data so words of various forms will be converted to their lemma form. |
