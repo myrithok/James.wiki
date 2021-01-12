@@ -633,7 +633,7 @@ High
 | Fit Criterion:|  The tool will categorize a document correctly 70% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L83)[2](https://github.com/myrithok/James/blob/main/api/server.py#L13)) |
+| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L83), [2](https://github.com/myrithok/James/blob/main/api/server.py#L13)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall incorporate labeled data from texts to train machine learning |
@@ -641,7 +641,7 @@ High
 | Fit Criterion:|  The model will have supervised training data all of the time |
 | Priority:|  High |
 
-| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L9),[2]https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L27) |
+| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L9),[2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L27)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall compute the optimal number of topics with coherence scoring |
