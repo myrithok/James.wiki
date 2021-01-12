@@ -633,7 +633,7 @@ High
 | Fit Criterion:|  The tool will categorize a document correctly 70% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L83), [2](https://github.com/myrithok/James/blob/main/api/server.py#L13)) |
+| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L151), [2](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall incorporate labeled data from texts to train machine learning |
@@ -641,7 +641,7 @@ High
 | Fit Criterion:|  The model will have supervised training data all of the time |
 | Priority:|  High |
 
-| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L9),[2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L27)) |
+| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L22), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L36)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall compute the optimal number of topics with coherence scoring |
@@ -649,7 +649,7 @@ High
 | Fit Criterion:|  The model will operate with the conditions of optimal coherence score by default if not otherwise specified |
 | Priority:|  High |
 
-| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L19)) |
+| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L48)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall identify the topic from each sentence in a text |
@@ -661,7 +661,7 @@ High
 
 ###### Sentiment Analysis
 
-| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L38),[2](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L20)) |
+| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L87), [2](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L51)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall categorize text by sentiment |
@@ -669,7 +669,7 @@ High
 | Fit Criterion:|  The tool will detect the sentiment within a text correctly %70 of the time |
 | Priority:|  High |
 
-| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L23),[2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L55)) |
+| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L56), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L122)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall detect a sentiment within a component of the topic model |
@@ -677,7 +677,7 @@ High
 | Fit Criterion:|  The tool will detect a topics sentiment correctly 80% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/init.py#L13),[2](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L13)) |
+| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/init.py#L22), [2](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L76)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall load and use predefined sentiment models to detect sentiment in text |
@@ -687,7 +687,7 @@ High
 
 ###### GUI 
 
-| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L18)) |
+| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall receive text files through the user interface and send it to the backend to be processed. |
@@ -703,7 +703,7 @@ High
 | Fit Criterion:|  The application will accept multiple file uploads all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a button to clear the current uploaded files |
@@ -719,7 +719,7 @@ High
 | Fit Criterion:|  The application can process files at any time |
 | Priority:|  Very High |
 
-| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a visual state to indicate the backend is processing the data |
@@ -727,7 +727,7 @@ High
 | Fit Criterion:|  The application will always inform the user when it is loading/processing |
 | Priority:|  Very High |
 
-| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a section to display the historic results of processed files. |
@@ -735,7 +735,7 @@ High
 | Fit Criterion:|  The user can view their entire action histories at any time |
 | Priority:|  Very High |
 
-| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The app will contain an element to represent the file containing the results generated from each execution |
@@ -743,7 +743,7 @@ High
 | Fit Criterion:|  The app has a an element representing each run of the algorithm all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  Clicking on the file element from requirement 3-2-18 shall download the file to the user device |
@@ -751,7 +751,7 @@ High
 | Fit Criterion:|  The user can download the results file elements all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall report on the statistical results through visualization on the GUI |
@@ -805,7 +805,7 @@ High
 
 ###### Look and Feel Requirements
 
-| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The frontend UI shall provide simple clear instructions for operating the application |
@@ -813,7 +813,7 @@ High
 | Fit Criterion:|  All users will be able to operate the application with recourse to another source of information |
 | Priority:|  Medium |
 
-| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](link)) |
+| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The required data type for inputs and outputs shall be clearly labelled |
