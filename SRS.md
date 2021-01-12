@@ -566,7 +566,7 @@ High
 | Fit Criterion:|  The tool must run a new text through lemmatization all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L77)) |
+| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L83)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall remove noise from the data using regular expressions. |
@@ -574,7 +574,7 @@ High
 | Fit Criterion:|  The tool will remove noise from a new text all of the time. |
 | Priority:|  Very High |
 
-| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L20)) |
+| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L39)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool creates a dictionary of the corpora list of words |
@@ -582,7 +582,7 @@ High
 | Fit Criterion:|  The will requires a dictionary for modelling all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L22), [2]()) |
+| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L43), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L204)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool creates a corpus, which is a vector form of words and there frequencies |
@@ -590,7 +590,7 @@ High
 | Fit Criterion:|  The tool will require a corpus for machine learning all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L7), [2](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L15), [3](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L44)) |
+| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L16), [2](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L26), [3](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L119)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool converts text into a list of distinct sentences |
@@ -609,7 +609,7 @@ High
 | Fit Criterion:|  The tool will detect the user specified number of components all the time |
 | Priority:|  High |
 
-| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L11), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L29)) |
+| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L26), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L17)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall build an LDA model from the preprocessed data |
@@ -617,7 +617,7 @@ High
 | Fit Criterion:|  The tool must build a topic model all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L13), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L21)) |
+| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L41), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L63)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall infer the topics from the LDA model |
@@ -625,7 +625,7 @@ High
 | Fit Criterion:|  The tool will infer the topics correctly 80% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L15), [2](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L24)) |
+| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L15), [2](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L72)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall categorize a text file by the topics it covers |
