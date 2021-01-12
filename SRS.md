@@ -542,7 +542,7 @@ High
 | Fit Criterion:|  The tool must tokenize new text all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](lhttps://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L100)) |
+| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L100)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall perform stemming to reduce each word to its stem |
