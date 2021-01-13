@@ -220,7 +220,7 @@ This module returns the processed file results to the user.
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                      | Description                                                                                        |
 |---------------------|--------------------------------------|----------------------------------------------------------------------------------------------------|
-| 1. Download files   | Form data containing processed files | The REST request through which the frontend interacts with the server to acquire processed files.  |
+| 1. Results   | JSON data containing results from running TM and SA on input | The REST request through which the frontend interacts with the server to acquire results on the processed data.  |
 ###### Module Internal Design
 
 ##### 3.1.3 Buttons <a name="3.1.3"></a>
