@@ -399,7 +399,7 @@ There are no future requirements to be implemented past the duration of the caps
 
 ###### User Interfaces
 
-| ID:| 3-1-1<a name="3-1-1"></a>(design wiki links:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-))(codelinks:[1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L12)) |
+| ID:| 3-1-1<a name="3-1-1"></a> (design wiki links:[1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (codelinks:[1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L12)) |
 --- | ---
 | Type:| Non-functional |
 | Description:| The tool shall have a frontend web application interface |
@@ -424,7 +424,7 @@ No hardware requirements can be specified.
 
 ###### Software Interfaces
 
-| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L29)) |
+| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L31)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the import of text documents via UTF-8 text data format |
@@ -435,7 +435,7 @@ No hardware requirements can be specified.
 
 
 
-| ID:|  3-1-4 <a name="3-1-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-) (code links: [1](link)) |
+| ID:|  3-1-4 <a name="3-1-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-) (code links: [1]() |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the export of text documents via UTF-8 text data format |
@@ -488,7 +488,7 @@ High
 
 ###### Machine Learning
 
-| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L17)) |
+| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L31)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall implement unsupervised machine learning technology to process texts |
@@ -498,7 +498,7 @@ High
 
 
 
-| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L14)) |
+| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L9)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall implement supervised machine learning technology to process texts |
@@ -506,7 +506,7 @@ High
 | Fit Criterion:|  The tool exhibits semi-automated learning all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-25 <a name="3-2-25"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L19)) |
+| ID:|  3-2-25 <a name="3-2-25"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L30)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The naive-bayes algorithm is used for supervised text classification |
@@ -518,7 +518,7 @@ High
 
 ###### Data Preprocessing
 
-| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L79)) |
+| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L130)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall filter out numerals, stop words, and newline characters |
@@ -526,7 +526,7 @@ High
 | Fit Criterion:|  The tool must remove numerals, stop words, and newline characters first all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L85)) |
+| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L134)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall turn all word letters to lowercase |
@@ -534,7 +534,7 @@ High
 | Fit Criterion:|  The tool must turn all letters within a new text to lowercase every time |
 | Priority:|  Very High |
 
-| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L79)) |
+| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L134)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall break strings into tokens of words |
@@ -542,7 +542,7 @@ High
 | Fit Criterion:|  The tool must tokenize new text all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L100)) |
+| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L124)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall perform stemming to reduce each word to its stem |
@@ -550,7 +550,7 @@ High
 | Fit Criterion:|  The tool must run a new text through stemming all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-6 <a name="3-2-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](link)) |
+| ID:|  3-2-6 <a name="3-2-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall perform negation handling to convert words with apostrophes to their standard lexicon. |
@@ -558,7 +558,7 @@ High
 | Fit Criterion:|  The tool must run a new text through negation handling all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L67)) |
+| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L146)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall lemmatize the data so words of various forms will be converted to their lemma form. |
@@ -566,7 +566,7 @@ High
 | Fit Criterion:|  The tool must run a new text through lemmatization all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L83)) |
+| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L132)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall remove noise from the data using regular expressions. |
@@ -574,7 +574,7 @@ High
 | Fit Criterion:|  The tool will remove noise from a new text all of the time. |
 | Priority:|  Very High |
 
-| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L39)) |
+| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L53)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool creates a dictionary of the corpora list of words |
@@ -582,7 +582,7 @@ High
 | Fit Criterion:|  The will requires a dictionary for modelling all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L43), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L204)) |
+| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L57), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L410)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool creates a corpus, which is a vector form of words and there frequencies |
@@ -590,7 +590,7 @@ High
 | Fit Criterion:|  The tool will require a corpus for machine learning all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L16), [2](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L26), [3](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L119)) |
+| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L35), [2](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L40), [3](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L165)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool converts text into a list of distinct sentences |
@@ -601,7 +601,7 @@ High
 
 ###### Topic Modelling
 
-| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: ) |
+| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L24), [2](https://github.com/myrithok/James/blob/main/api/server.py#L35)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall acquire the user specified number of components to detect in a corpus text |
@@ -609,7 +609,7 @@ High
 | Fit Criterion:|  The tool will detect the user specified number of components all the time |
 | Priority:|  High |
 
-| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L26), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L17)) |
+| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L45), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L31)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall build an LDA model from the preprocessed data |
@@ -617,7 +617,7 @@ High
 | Fit Criterion:|  The tool must build a topic model all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L41), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L63)) |
+| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L67), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L83)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall infer the topics from the LDA model |
@@ -625,7 +625,7 @@ High
 | Fit Criterion:|  The tool will infer the topics correctly 80% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L15), [2](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L72)) |
+| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L15), [2](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L105)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall categorize a text file by the topics it covers |
@@ -633,7 +633,7 @@ High
 | Fit Criterion:|  The tool will categorize a document correctly 70% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L151), [2](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
+| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L378), [2](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall incorporate labeled data from texts to train machine learning |
@@ -641,7 +641,7 @@ High
 | Fit Criterion:|  The model will have supervised training data all of the time |
 | Priority:|  High |
 
-| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L22), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L36)) |
+| ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L41), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L43)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall compute the optimal number of topics with coherence scoring |
@@ -649,7 +649,7 @@ High
 | Fit Criterion:|  The model will operate with the conditions of optimal coherence score by default if not otherwise specified |
 | Priority:|  High |
 
-| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L48)) |
+| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L62)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall identify the topic from each sentence in a text |
@@ -661,7 +661,7 @@ High
 
 ###### Sentiment Analysis
 
-| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L87), [2](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L51)) |
+| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L159), [2](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L75)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall categorize text by sentiment |
@@ -669,7 +669,7 @@ High
 | Fit Criterion:|  The tool will detect the sentiment within a text correctly %70 of the time |
 | Priority:|  High |
 
-| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L56), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L122)) |
+| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L70), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L361)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall detect a sentiment within a component of the topic model |
@@ -677,7 +677,7 @@ High
 | Fit Criterion:|  The tool will detect a topics sentiment correctly 80% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/init.py#L22), [2](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L76)) |
+| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/init.py#L23), [2](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L117)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall load and use predefined sentiment models to detect sentiment in text |
@@ -687,15 +687,15 @@ High
 
 ###### GUI 
 
-| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-acquire-files-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
+| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-acquire-files-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L20), [2](https://github.com/myrithok/James/blob/main/ui/src/App.js#L22)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall receive text files through the user interface and send it to the backend to be processed. |
 | Rationale:|  The user need not interact directly with the processing application, but rather through a user interface. |
-| Fit Criterion:|  The tool will send the userâ€™s input to the backend 100% of the time. |
+| Fit Criterion:|  The tool will send the user's input to the backend 100% of the time. |
 | Priority:|  High |
 
-| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L33)) |
+| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L63), [2](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L25)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain drop zones for multiple file uploads by the user |
@@ -711,10 +711,10 @@ High
 | Fit Criterion:|  The application can clear contents all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L60)) |
+| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L114), [2](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L50)) |
 --- | ---
 | Type:|  Functional |
-| Description:|  The application shall contain a button to execute file processing. The secret for this is the process to be executed on button click and the location of the backend server |
+| Description:|  The application shall contain a button to execute file processing.  |
 | Rationale:|  The user will be able to process the files being uploaded |
 | Fit Criterion:|  The application can process files at any time |
 | Priority:|  Very High |
@@ -735,7 +735,7 @@ High
 | Fit Criterion:|  The user can view their entire action histories at any time |
 | Priority:|  Very High |
 
-| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1]) |
+| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L67), [2](https://github.com/myrithok/James/blob/main/ui/src/App.js#L77)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The app will contain an element to represent the file containing the results generated from each execution |
@@ -743,7 +743,7 @@ High
 | Fit Criterion:|  The app has a an element representing each run of the algorithm all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-312-model-output-)) (code links: [1]) |
+| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-312-model-output-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L124)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  Clicking on the file element from requirement 3-2-21 shall download the file to the user device |
@@ -805,7 +805,7 @@ High
 
 ###### Look and Feel Requirements
 
-| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L124)) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The frontend UI shall provide simple clear instructions for operating the application |
@@ -813,7 +813,7 @@ High
 | Fit Criterion:|  All users will be able to operate the application with recourse to another source of information |
 | Priority:|  Medium |
 
-| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L94)) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The required data type for inputs and outputs shall be clearly labelled |
