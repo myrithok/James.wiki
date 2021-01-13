@@ -714,7 +714,7 @@ High
 | ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L60)) |
 --- | ---
 | Type:|  Functional |
-| Description:|  The application shall contain a button to execute file processing. The secret for this is the process to be executed on click and the location of the backend server |
+| Description:|  The application shall contain a button to execute file processing. The secret for this is the process to be executed on button click and the location of the backend server |
 | Rationale:|  The user will be able to process the files being uploaded |
 | Fit Criterion:|  The application can process files at any time |
 | Priority:|  Very High |
