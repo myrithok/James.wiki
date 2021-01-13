@@ -227,12 +227,23 @@ This module returns the processed file results to the user.
 ###### Description of Implementation
 (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
+| Access Program Name | Parameters Used                           | Description                                                                                                |
+|---------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| 1. getUserNumber    | Form button for entering an integer       | The Button through which the frontend interacts with the user to acquire the user desired number of topics |
+| 2. uploadDropzone   | Form dropzone for entering files          | The Button through which the frontend interacts with the user to acquire the files to be processed         |
+| 3. clear            | Form button for clearing contents         | The Button through which the frontend interacts with the user to clear contents                            |
+| 4. execute          | Form button for executing file processing | The Button through which the frontend interacts with the user to execute file processing                   |
 ###### Module Internal Design
 
 ##### 3.1.4 Visuals <a name="3.1.4"></a>
 ###### Description of Implementation
 (ref. [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
+| Access Program Name | Parameters Used                                          | Description                                                                                       |
+|---------------------|----------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| 1. processing       | Form data containing processing graphic                  | The graphic through which the frontend interacts with the user to indicate processing in progress |
+| 2. history          | Form data containing historical results                  | The graphic through which the frontend interacts with the user to show past results               |
+| 3. statistics       | Form data containing statistical results from processing | The graphic through which the frontend interacts with the user to show results                    |
 ###### Module Internal Design
 
 ## 4. Modules for Model Design <a name="4"></a>
