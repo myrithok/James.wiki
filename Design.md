@@ -359,7 +359,7 @@ def getSentenceSentiment(text, model): <br>
 return (results.prob('Positive') * 2) - 1 <br>
 ##### 4.2.3 Process Results <a name="4.2.3"></a>
 ###### Description of Implementation
-The execution of the model is performed in the main process function. The secret of this module is the use of a separate class to store the results. (ref. [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4)) 
+The execution of the model is performed in the main process function. The secret of this module is the use of a separate class to store the results. (ref. [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21)) 
 ###### Module Interface Specification
 | Access Program Name | Parameters | Output        | Description                                                                                             |
 |---------------------|------------|---------------|---------------------------------------------------------------------------------------------------------|
