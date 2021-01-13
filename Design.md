@@ -188,7 +188,7 @@ None.
 
 ## 3. Modules for View-Controller Design <a name="3"></a>
 #### 3.1 JamesApp <a name="3.1"></a>
-This module contains both the view and controller elements of the MVC design pattern, and fulfills the requirements for the GUI specified by the SRS. It displays the frontend UI and allows users to interact with the application. It routes files from the web server to backend processing. The backend is kept hidden from the user and the entire functionality of the Model is kept secret.
+These modules contains both the view and controller elements of the MVC design pattern, and fulfill the requirements for the GUI specified by the SRS. They display the frontend UI and allow users to interact with the application. Files are routed from the web server to backend processing. The backend is kept hidden from the user and the entire functionality of the Model is kept secret. The modules are written in javascript using react, Node, and NPM. These modules use REST requests for network file transfers.
 
 ###### Required Libraries
 | Name              | Description                                                      |
@@ -204,7 +204,7 @@ This module contains both the view and controller elements of the MVC design pat
 
 ##### 3.1.1 Acquire Files <a name="3.1.1"></a>
 ###### Description of Implementation
-This module acquires any number of user files through dropbox functionality. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+This module acquires any number of user files through dropbox functionality. It keeps secret the form data for the number of files counted, the set of file names, and the contents of each file, that is transmitted via POST request to the FLASK backend server. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                            | Description                                                                                              |
 |---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|
@@ -215,7 +215,7 @@ This module acquires any number of user files through dropbox functionality. The
 
 ##### 3.1.2 Model Output <a name="3.1.2"></a>
 ###### Description of Implementation
-This module returns the processed file results to the user. 
+This module returns the processed file results to the user. This modules secret is the use of the JSON file format to store and transmit the human readable text to the user. 
 (ref. [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2), [(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                      | Description                                                                                        |
@@ -225,6 +225,7 @@ This module returns the processed file results to the user.
 
 ##### 3.1.3 Buttons <a name="3.1.3"></a>
 ###### Description of Implementation
+This module implements the interface for user interaction on the webpage. The buttons allow the user to configure the desired number of topics for a topic model, to calculate results, clear historic contents, and drop files into the dropzone. Each button executes some action for which all details are kept hidden by the interface. 
 (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                           | Description                                                                                                |
@@ -237,6 +238,7 @@ This module returns the processed file results to the user.
 
 ##### 3.1.4 Visuals <a name="3.1.4"></a>
 ###### Description of Implementation
+This module implements the interface for presenting the user ancillary information. The user is shown through graphics on the interface that the model is processing, all previous model processing in recent history, and the summary of their results. The modules secret is design details for each graphic. 
 (ref. [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                                          | Description                                                                                       |
