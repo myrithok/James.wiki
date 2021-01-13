@@ -601,7 +601,7 @@ High
 
 ###### Topic Modelling
 
-| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: ) |
+| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: ) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall acquire the user specified number of components to detect in a corpus text |
@@ -687,7 +687,7 @@ High
 
 ###### GUI 
 
-| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
+| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-acquire-files-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall receive text files through the user interface and send it to the backend to be processed. |
@@ -695,7 +695,7 @@ High
 | Fit Criterion:|  The tool will send the userâ€™s input to the backend 100% of the time. |
 | Priority:|  High |
 
-| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L33)) |
+| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L33)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain drop zones for multiple file uploads by the user |
@@ -703,7 +703,7 @@ High
 | Fit Criterion:|  The application will accept multiple file uploads all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a button to clear the current uploaded files |
@@ -711,7 +711,7 @@ High
 | Fit Criterion:|  The application can clear contents all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L60)) |
+| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L60)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a button to execute file processing |
@@ -719,7 +719,7 @@ High
 | Fit Criterion:|  The application can process files at any time |
 | Priority:|  Very High |
 
-| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a visual state to indicate the backend is processing the data |
@@ -727,7 +727,7 @@ High
 | Fit Criterion:|  The application will always inform the user when it is loading/processing |
 | Priority:|  Very High |
 
-| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a section to display the historic results of processed files. |
@@ -735,7 +735,7 @@ High
 | Fit Criterion:|  The user can view their entire action histories at any time |
 | Priority:|  Very High |
 
-| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The app will contain an element to represent the file containing the results generated from each execution |
@@ -743,15 +743,15 @@ High
 | Fit Criterion:|  The app has a an element representing each run of the algorithm all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-312-model-output-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
-| Description:|  Clicking on the file element from requirement 3-2-18 shall download the file to the user device |
+| Description:|  Clicking on the file element from requirement 3-2-21 shall download the file to the user device |
 | Rationale:|  The user will be able to download the results |
 | Fit Criterion:|  The user can download the results file elements all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1]) |
+| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall report on the statistical results through visualization on the GUI |
