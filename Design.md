@@ -208,8 +208,7 @@ This module acquires any number of user files through dropbox functionality. The
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                            | Description                                                                                              |
 |---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| 1. Download files   | Form data containing processed files       | The REST request through which the frontend interacts with the server to acquire processed files.        |
-| 2. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |
+| 1. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |
  
 
 ###### Module Internal Design
@@ -219,6 +218,9 @@ This module acquires any number of user files through dropbox functionality. The
 This module returns the processed file results to the user. 
 (ref. [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2), [(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1))
 ###### Module Interface Specification
+| Access Program Name | Parameters Used                      | Description                                                                                        |
+|---------------------|--------------------------------------|----------------------------------------------------------------------------------------------------|
+| 1. Download files   | Form data containing processed files | The REST request through which the frontend interacts with the server to acquire processed files.  |
 ###### Module Internal Design
 
 ##### 3.1.3 Buttons <a name="3.1.3"></a>
