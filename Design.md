@@ -29,7 +29,10 @@ Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th
     - [2.3.2](#2.3.2) Run-time Entities
 ### [3](#3). Modules for View-Controller Design
 - [3.1](#3.1) JamesApp
-    - [3.1.1](#3.1.1) The Webpage
+    - [3.1.1](#3.1.1) Acquire Files
+    - [3.1.2](#3.1.2) Model Output
+    - [3.1.3](#3.1.3) Buttons
+    - [3.1.4](#3.1.4) Visuals
 ### [4](#4). Modules for Model Design
 - [4.1](#4.1) JamesTM
     - [4.1.1](#4.1.1) Calculate LDA Model
@@ -199,9 +202,9 @@ This module contains both the view and controller elements of the MVC design pat
 | 7. React-dropzone | a library for implementing drag-and-drop zones with React        |
 | 8.. Flask         | supports design and implementation of web applications in python |
 
-##### 3.1.1 The Webpage <a name="3.1.1"></a>
+##### 3.1.1 Acquire Files <a name="3.1.1"></a>
 ###### Description of Implementation
-This module acquires one file from the dropbox and presents the outputted results to file. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+This module acquires any number of user files through dropbox functionality. The secrets of this module is the use of Node, NPM, react, and REST requests for network file transfers. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                            | Description                                                                                              |
 |---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|
@@ -209,6 +212,25 @@ This module acquires one file from the dropbox and presents the outputted result
 | 2. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |
  
 
+###### Module Internal Design
+
+##### 3.1.2 Model Output <a name="3.1.2"></a>
+###### Description of Implementation
+This module returns the processed file results to the user. 
+(ref. [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2), [(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1))
+###### Module Interface Specification
+###### Module Internal Design
+
+##### 3.1.3 Buttons <a name="3.1.4"></a>
+###### Description of Implementation
+(ref. [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18),, [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+###### Module Interface Specification
+###### Module Internal Design
+
+##### 3.1.4 Visuals <a name="3.1.4"></a>
+###### Description of Implementation
+(ref. [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+###### Module Interface Specification
 ###### Module Internal Design
 
 ## 4. Modules for Model Design <a name="4"></a>
