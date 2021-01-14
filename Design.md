@@ -319,7 +319,51 @@ This module implements the interface for user interaction on the webpage. The bu
 | 3. clear            | Form button for clearing contents         | The Button through which the frontend interacts with the user to clear contents                            |
 | 4. execute          | Form button for executing file processing | The Button through which the frontend interacts with the user to execute file processing                   |
 ###### Module Internal Design
+```js
+<Button
+              variant="contained"
+              color="primary"
+              onClick={() =>  window.location.reload(false)}
+          >
+            Start Over
+          </Button>
+        </div>
+      ) : (
+        <div className="controls-container">
 
+          {/*
+             Optional input field to input number of topics
+          */}
+          <label className="numTopicsPrompt">(Optional) Number of Topics: </label>
+          {numTopicsInput}
+
+          <br/>
+
+          {files &&
+            files.map((file, index) => (
+              //  Custom component for each uploaded file
+              <UploadedFile
+                id={index}
+                file={file}
+                removeFile={() =>
+                  setFiles(files.filter((file) => file !== files[index]))
+                }
+              />
+            ))}
+
+          {/*
+              Button to submit files and send REST request to backend
+          */}
+          <Button
+              variant="contained"
+              color="primary"
+              disabled={isEmpty(files)}
+              onClick={() => handleSubmit()}
+          >
+            Calculate
+          </Button>
+
+```
 ##### 3.1.4 Visuals <a name="3.1.4"></a>
 ###### Description of Implementation
 This module implements the interface for presenting the user ancillary information. The user is shown through graphics on the interface that the model is processing, all previous model processing in recent history, and the summary of their results. The modules secret is design details for each graphic. 
