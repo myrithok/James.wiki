@@ -216,7 +216,36 @@ This module acquires any number of user files through dropbox functionality. It 
  
 
 ###### Module Internal Design
+```js
+<Dropzone onDrop={(acceptedFiles) => setFiles(acceptedFiles)} multiple>
+          {({ getRootProps, getInputProps }) => (
+            <div className="drop-zone" {...getRootProps()}>
+              <input {...getInputProps()} />
+              <FontAwesomeIcon icon={faCloudDownloadAlt} size="3x" />
+              <p className="file-drop-instructions">
+                Drop files or click here to select files from your drive
+              </p>
+            </div>
+          )}
+        </Dropzone>
 
+```
+```js
+
+  //Reusable function to handle input from user in a text box
+  function useInput({ type, placeholder }) {
+    const [value, setValue] = useState("");
+    const input = <Input inputMode={"numeric"} value={value} onChange={e => setValue(e.target.value)} type={type} placeholder={placeholder}/>;
+    return [value, input];
+  }
+/*
+  Function to handle the submission, accessed by the "Calculate" button
+  Data is submitted as a FormData object, as a POST request to the Flask backend server, hosted at http://localhost:5000/upload
+  formData contains the number of files, the number of topics, and each file labeled by its index
+  The response is the results from running the topic modeling and sentiment analysis algorithms on the input files
+*/
+
+```
 ##### 3.1.2 Model Output <a name="3.1.2"></a>
 ###### Description of Implementation
 This module returns the processed file results to the user. This modules secret is the use of the JSON file format to store and transmit the human readable text to the user. 
@@ -227,6 +256,57 @@ This module returns the processed file results to the user. This modules secret 
 | 1. Results   | JSON data containing results from running TM and SA on input | The REST request through which the frontend interacts with the server to acquire results on the processed data.  |
 ###### Module Internal Design
 
+```js
+  const handleSubmit = () => {
+    let formData = new FormData();
+    formData.append("fileCount", files.length);
+    formData.append("numTopics", numTopics);
+    files.forEach((file, index) => {
+      formData.append(`file${index}`, file);
+    });
+    Axios({
+      url: "http://localhost:5000/upload",
+      method: "POST",
+      data: formData,
+    }).then((response) => setResults(response));
+  };
+
+```
+```python
+def index():
+    global RESPONSE
+    if request.method == 'POST':
+        # Initialize an empty inputCorpus object, imported from jamesClasses
+        corpus = inputCorpus()
+        # Iterate through each file that should be uploaded
+        for x in range(int(request.form["fileCount"])):
+            # Files should be named 'file1', 'file2', 'file3', etc.
+            file = 'file' + str(x)
+            # If any file is not found, return an error
+            if file not in request.files:
+                return 'Error with attached files'
+            # For each file, read and decode the contents,
+            #   read the filename without the file extension, 
+            #   and add these to the inputCorpus object
+            contents = request.files.get(file).read().decode("utf-8")
+            title = request.files.get(file).filename.split(".")[0]
+            corpus.addDoc(title, contents)
+        # The number of topics is taken from the request.
+        numTopics = request.form["numTopics"]
+        # The process method imported from jamesMain produces results from the input corpus
+        # If the number of topics was specified by the user, then the process will take in that number as an argument
+        results = process(corpus) if (numTopics == "") else process(corpus, topicNum=int(numTopics))
+
+        # Convert the results to a json object, and return it to the frontend
+        RESPONSE = json.dumps(results)
+        return RESPONSE, 200
+
+    # If making a GET request, the page will display "No files received" until the server receives the input files
+    if request.method == 'GET':
+        response = RESPONSE if ("RESPONSE" in globals()) else "No files received"
+        return response, 200
+
+```
 ##### 3.1.3 Buttons <a name="3.1.3"></a>
 ###### Description of Implementation
 This module implements the interface for user interaction on the webpage. The buttons allow the user to configure the desired number of topics for a topic model, to calculate results, clear historic contents, and drop files into the dropzone. Each button executes some action for which all details are kept hidden by the interface. 
