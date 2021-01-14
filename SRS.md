@@ -1,4 +1,4 @@
-Rev. 0
+> Rev. 0
 
 
 
@@ -9,11 +9,9 @@ Rev. 0
 
 
 
-Software Requirement Specification
+> Software Requirement Specification
 
-James Project 
-
-
+> **James Project** 
 
 
 
@@ -27,16 +25,20 @@ James Project
 
 
 
-Prepared By: Team James
+
+
+> **Prepared By**: Team James
 Andrew Mitchell
 Esam Haris
 Indika Wijesundera
 Robert Vardy
 Samuel Alderson
 
-Instructor: Dr. Jacques Carette
-Course: Computer Science 4ZP6
-Date: October 19th, 2020
+> **Instructor**: Dr. Jacques Carette
+
+> **Course**: Computer Science 4ZP6
+
+> **Date**: October 19th, 2020
 # Table of Contents
 ### [1](#1). Introduction
 - [1.1](#1.1) The Purpose of the Project
