@@ -288,21 +288,7 @@ def buildTopicModel(corpus, topicNum):
                                  eval_every=settings['evalEvery'])
   return ldaModel
 ```
-def buildTopicModel(corpus, id2word, topicNum): <br>
-&nbsp;    chunksize = 2000 <br>
-&nbsp;    passes = 20 <br>
-&nbsp;    iterations = 400 <br>
-&nbsp;   eval_every = None <br>
-&nbsp;    ldaModel = ldamodel.LdaModel(corpus = corpus, <br>
-&nbsp;&nbsp;                         num_topics=topicNum, <br>
-&nbsp;&nbsp;                         id2word=id2word, <br>
-&nbsp;&nbsp;                         chunksize=chunksize, <br>
-&nbsp;&nbsp;                         alpha='auto', <br>
-&nbsp;&nbsp;                         eta='auto', <br>
-&nbsp;&nbsp;                         iterations=iterations, <br>
-&nbsp;&nbsp;                         passes=passes, <br>
-&nbsp;&nbsp;                         eval_every=eval_every) <br>
-return ldamodel
+
 ##### 4.1.2 Coherence Scoring <a name="4.1.2"></a>
 ###### Description of Implementation
 Any number of topics can be specified for a given topic model, but the optimal number can be inferred from the highest coherence score. A group of LDA models are calculated and compared by coherence, and the number of topics with best score is returned. This module’s secret is the use of the previous module to build LDA and also hides all the scores generated except the best one. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
@@ -311,19 +297,47 @@ Any number of topics can be specified for a given topic model, but the optimal n
 |---------------------|--------------------|---------|----------------------------------------------------------|---|
 | optimal_coherence   | dictionary, corpus | integer | return the number of topics with optimal coherence score |   |
 ###### Module Internal Design
-def get_max(scores): <br>
-&nbsp;	max = 1 <br>
-&nbsp;	for i in range(2,length(scores): <br>
-&nbsp;&nbsp;		if scores[i] > scores[max]: <br>
-&nbsp;&nbsp;&nbsp;			max = i <br>
-&nbsp;	return max <br>
+```python
+def buildBestCoherenceTopicModel(corpus):
+    '''
+    This method is used to the ideal number of topics for a topic model when
+    a number is not specified by the user
+    This is done by building a topic model for each number of topics between 2 and
+    a maximum, then picking the topic model from these that had the highest average
+    coherence score for its topics
+    Parameters
+    ----------
+            corpus: jamesCorpus
+                    the corpus to be modeled, as a jamesCorpus
+                    object (imported from jamesClasses)
+    Output
+    ------
+            gensim.models.ldamodel
+                    the topic model generated from the input corpus
+    '''
+    # Import the maximum number of topics to try from jamesConfig
+    maximum = jamesTopicMaximum()
+    # Initialize each variable to test the max
+    topScore = topModel = currentModel = currentResults = currentScore = None
+    # Iterate through each number of topics to try, between 2 and the maximum (inclusive)
+    for n in range(2, maximum + 1):
+        # Build the topic model for the current number of topics using buildTopicModel found above
+        currentModel = buildTopicModel(corpus, n)
+        # Get the topic results for the built topic model
+        currentResults = currentModel.top_topics(corpus.getBoW())
+        # Find the average coherence score for the topics in the current model
+        currentScore = (sum([t[1] for t in currentResults]) / len(currentResults))
+        # If this model has a higher average coherence score than the current best,
+        #   or it is the first model generated, store this model and score as the
+        #   top model and score
+        if topScore == None or currentScore > topScore:
+            topScore = currentScore
+            topModel = currentModel
+    # Return the top model that was found
+    return topModel
 
-def optimal_coherence(corpus, dictionary): <br>
-&nbsp;scores = [] <br>
-&nbsp;for num_topics in range(1,10): <br>
-&nbsp;&nbsp;model = buildTopicModel(corpus, dictionary, num_topics) <br>
-&nbsp;&nbsp;scores.append(CoherenceModel(model, corpus).get_coherence())     <br>  			
-return get_max(scores)
+```
+
 ##### 4.1.3 Find Topics <a name="4.1.3"></a>
 ###### Description of Implementation
 This module identifies topics within strings of text. An LDA model defines a set of topics and a sentence is assigned the topic of maximum likelihood. The secret in this module is the use of the gensim library method.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
