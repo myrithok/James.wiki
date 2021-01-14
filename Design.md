@@ -274,6 +274,20 @@ This module creates the LDA topic model with the preprocessed input of corpus an
 | buildTopicModel     | corpus, dictionary, integer | ldamodel | build LDA with preprocessed inputs |
 ###### Module Internal Design
 
+```python
+def buildTopicModel(corpus, topicNum):
+ settings = jamesTMSettings()
+ ldaModel = ldamodel.LdaModel(corpus=corpus.getBoW(),
+                                 num_topics=topicNum,
+                                 id2word=corpus.dic,
+                                 chunksize=settings['chunkSize'],
+                                 alpha=settings['alpha'],
+                                 eta=settings['eta'],
+                                 iterations=settings['iterations'],
+                                 passes=settings['passes'],
+                                 eval_every=settings['evalEvery'])
+  return ldaModel
+```
 def buildTopicModel(corpus, id2word, topicNum): <br>
 &nbsp;    chunksize = 2000 <br>
 &nbsp;    passes = 20 <br>
