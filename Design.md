@@ -128,7 +128,7 @@ The modules which perform the tasks of the backend model are JamesTM, JamesSA, a
 
 3. The number of labels that the sentiment analysis can assign is dependent on the training set. If the training set is changed, the model may be output more labels than it currently does. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
 
-4. The current machine learning algorithm used in sentiment analysis is logistic regression. This algorithm may be changed depending on the accuracy of the results when compared with different classification algorithms. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
+4. The current machine learning algorithm used in sentiment analysis is NaiveBayesClassifier from the nltk library. This algorithm may be changed depending on the accuracy of the results when compared with different classification algorithms. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14))
 
 
 ###### Unlikely Changes
@@ -137,6 +137,8 @@ The modules which perform the tasks of the backend model are JamesTM, JamesSA, a
 ##### 2.2.4 Preprocessing Behaviour <a name="2.2.4"></a>
 ###### Likely Changes
 1. The current preprocessing specification supports LDA implementation, but there are newer technologies we are discovering, which do not require explicit text preprocessing. The Top2Vec library, for instance, encodes a topic model from a list of sentences. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5), [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6), [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8))
+
+2. Intermediate pre-processing by the user may be added to increase accuracy of the results. For example, before topics and their related sentences are fed into the sentiment analysis the user may be given the ability to remove sentences that they believe are unrelated to a given topic. 
 
 
 ###### Unlikely Changes
