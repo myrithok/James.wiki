@@ -1,12 +1,14 @@
-Rev. 0
+> Rev. 0
 
-Design Documentation
+> Design Documentation
 
-James Project
+> James Project
 
-Prepared By: Team James Andrew Mitchell Esam Haris Indika Wijesundera Robert Vardy Samuel Alderson
+> Prepared By: **Team James** Andrew Mitchell, Esam Haris, Indika Wijesundera, Robert Vardy, Samuel Alderson
 
-Instructor: Dr. Jacques Carette Course: Computer Science 4ZP6 Date: January 13th, 2021
+> Instructor: Dr. Jacques Carette 
+> Course: Computer Science 4ZP6 
+> Date: January 13th, 2021
 
 # Table of Contents
 ### [1](#1). Revision History
