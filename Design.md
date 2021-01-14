@@ -7,7 +7,9 @@
 > **Prepared By**: **Team James** - Andrew Mitchell, Esam Haris, Indika Wijesundera, Robert Vardy, Samuel Alderson
 
 > **Instructor**: Dr. Jacques Carette 
+
 > **Course**: Computer Science 4ZP6 
+
 > **Date**: January 13th, 2021
 
 # Table of Contents
