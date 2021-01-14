@@ -2,9 +2,9 @@
 
 > Design Documentation
 
-> James Project
+> **James Project**
 
-> **Prepared By**: **Team James** - Andrew Mitchell, Esam Haris, Indika Wijesundera, Robert Vardy, Samuel Alderson
+> **Prepared By**: Team James - Andrew Mitchell, Esam Haris, Indika Wijesundera, Robert Vardy, Samuel Alderson
 
 > **Instructor**: Dr. Jacques Carette 
 
