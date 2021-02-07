@@ -66,7 +66,7 @@ py api/server.py
 - Run all tests with:
 
 ```code
-py testing/jamesAPITesting/py
+py testing/jamesAPITesting.py
 ```
 
 Note that the unit tests will take some time to complete.
