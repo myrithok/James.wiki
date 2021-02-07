@@ -43,22 +43,12 @@ To run the tests for the backend, ensure that the server is running:
 
 ### Usage
 
-- From the root, navigate to the the `api` directory with:
-
-```code
-cd api
-```
+From the root:
 
 - Install requirements with:
 
 ```code
-pip install -r requirements.txt
-```
-
-- From the `api` folder, navigate back to the the root directory with:
-
-```code
-cd ..
+pip install -r api/requirements.txt
 ```
 
 - Run setup with:
