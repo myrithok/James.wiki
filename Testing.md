@@ -1,8 +1,87 @@
 # How to run the tests
 
+## Front End
 
+- Written in JavaScript with React
 
+### Requirements
 
+- Node
+- NPM
+
+### Usage
+
+- From the root, navigate to the the `ui` directory with:
+
+```code
+cd ui
+```
+
+- Install dependencies with:
+
+```code
+npm i
+```
+
+- Run tests with:
+
+```code
+npm run tests
+```
+
+## Back End
+
+To run the tests for the backend, ensure that the server is running:
+
+- Written in python with flask, but also uses java (needed for LDA topic model)
+
+### Requirements
+
+- python3
+- pip3
+- java 
+
+### Usage
+
+- From the root, navigate to the the `api` directory with:
+
+```code
+cd api
+```
+
+- Install requirements with:
+
+```code
+pip install -r requirements.txt
+```
+
+- From the `api` folder, navigate back to the the root directory with:
+
+```code
+cd ..
+```
+
+- Run setup with:
+
+```code
+py api/setup.py
+```
+
+- Start server with:
+
+```code
+py api/server.py
+```
+
+- Run all tests with:
+
+```code
+py testing/jamesAPITesting/py
+```
+
+Note that the unit tests will take some time to complete.
+
+For Stress testing, the Locust library is used. After the completion of the unit tests, Locust will start automatically, and will be indicated in the console. Navigate to http://localhost:8089 in your browser to use Locust. The fields should be pre-filled, and simply select "Start"
 
 ### Acceptance tests
 #### UI Requirements Testing Locations <br>
