@@ -43,6 +43,6 @@ Preprocessing <br>
 [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50)<br>
 [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50)<br>
 [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50)<br>
-[(3-2-26)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-36) [link to tests] (https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L13)<br>
-[(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27) [link to tests] (https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L13)<br>
+[(3-2-26)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-36) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L13)<br>
+[(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L13)<br>
 [(3-2-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L61)<br>
