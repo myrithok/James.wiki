@@ -76,7 +76,7 @@ For Stress testing, the Locust library is used. After the completion of the unit
 ### Acceptance tests
 #### UI Requirements Testing Locations <br>
 [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadedFile/UploadedFile.test.js#L4) <br>
-[(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) not implemented<br>
+[(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) <br>
 [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L4)<br>
 [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/FilesContainer/FilesContainer.test.js#L4)<br>
 [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.test.js#L4)<br>
@@ -84,9 +84,9 @@ For Stress testing, the Locust library is used. After the completion of the unit
 [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L23)<br>
 [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L18)<br>
 [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L6)<br>
-[(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21) not implemented<br>
-[(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22) not implemented<br>
-[(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) not implemented<br>
+[(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21) <br>
+[(3-2-22)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-22) <br>
+[(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) <br>
 
 
 #### API Requirements Testing Locations <br>
