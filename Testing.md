@@ -106,7 +106,7 @@ The sentiment analysis module should be able to accurately measure the sentiment
 [(3-2-28)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-28) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L45)<br>
 [(3-2-32)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-32) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L45) <br>
 ###### Preprocessing <br>
-The preprocessing module should accurately lemmatize, tokenize and stem words such that the important words are extracted and saved. Failed test cases may indicate lost words, inappropriate lemmatizing or unwanted stemming. 
+The preprocessing module should accurately lemmatize, tokenize and stem words such that the important words are extracted and saved. Failed test cases may indicate lost words, inappropriate lemmatizing or unwanted stemming.\ 
 [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50) <br>
 [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L95) <br>
 [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50)<br>
