@@ -79,7 +79,7 @@ For Stress testing, the Locust library is used. After the completion of the unit
 [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) not implemented<br>
 [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9) <br>
 [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) <br>
-[(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.test.js#L4) <br>
+[(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) <br>
 [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17) <br>
 [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18) <br>
 [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19) <br>
@@ -98,7 +98,7 @@ For Stress testing, the Locust library is used. After the completion of the unit
 [(3-2-30)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-30) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesLDATesting.py#L78)<br>
 [(3-2-31)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-31) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesLDATesting.py#L177)<br>
 ###### Sentiment Analysis <br>
-The sentiment analysis module should be able to accurately measure the sentiment of a text. Current tests include phrases with known sentiments that should be labelled appropriately (eg the text "the dog was happy" should be labelled as having a positive sentiment.) Failed test cases should be an indicator to improve the capabilities of the SA model. 
+The sentiment analysis module should be able to accurately measure the sentiment of a text. Current tests include phrases with known sentiments that should be labelled appropriately (eg the text "the dog was happy" should be labelled as having a positive sentiment.) Failed test cases should be an indicator to improve the capabilities of the SA model.\
 [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L39) <br>
 [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L39)  <br>
 [(3-2-24)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-24) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L13)<br>
@@ -106,6 +106,7 @@ The sentiment analysis module should be able to accurately measure the sentiment
 [(3-2-28)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-28) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L45)<br>
 [(3-2-32)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-32) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L45) <br>
 ###### Preprocessing <br>
+The preprocessing module should accurately lemmatize, tokenize and stem words such that the important words are extracted and saved. Failed test cases may indicate lost words, inappropriate lemmatizing or unwanted stemming. 
 [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50) <br>
 [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L95) <br>
 [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L50)<br>
