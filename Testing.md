@@ -79,7 +79,7 @@ For Stress testing, the Locust library is used. After the completion of the unit
 [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) not implemented<br>
 [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9) <br>
 [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) <br>
-[(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) <br>
+[(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.test.js#L4) <br>
 [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17) <br>
 [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18) <br>
 [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19) <br>
