@@ -121,5 +121,10 @@ The preprocessing module should accurately lemmatize, tokenize and stem words su
 [(3-2-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L61)<br>
 
 #### API Requirements Testing Locations <br>
-[(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js)<br>
 [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.test.js#L4)<br>
+[(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L23)<br>
+[(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadedFile/UploadedFile.test.js#L22)<br>
+[(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L12)<br>
+[(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L18)<br>
+[(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/components/Topics/Topics.test.js)<br>
+[(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/components/Sentiments/Sentiments.test.js)<br>
