@@ -120,7 +120,7 @@ The preprocessing module should accurately lemmatize, tokenize and stem words su
 [(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L13)<br>
 [(3-2-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesPreProcessingTesting.py#L61)<br>
 
-#### API Requirements Testing Locations <br>
+#### UI Requirements Testing Locations <br>
 [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.test.js#L4)<br>
 [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L23)<br>
 [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadedFile/UploadedFile.test.js#L22)<br>
