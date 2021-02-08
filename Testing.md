@@ -98,6 +98,7 @@ For Stress testing, the Locust library is used. After the completion of the unit
 [(3-2-30)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-30) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesLDATesting.py#L78)<br>
 [(3-2-31)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-31) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesLDATesting.py#L177)<br>
 ###### Sentiment Analysis <br>
+The sentiment analysis module should be able to accurately measure the sentiment of a text. Current tests include phrases with known sentiments that should be labelled appropriately (eg the text "the dog was happy" should be labelled as having a positive sentiment.) Failed test cases should be an indicator to improve the capabilities of the SA model. 
 [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L39) <br>
 [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L39)  <br>
 [(3-2-24)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-24) [link to tests](https://github.com/myrithok/James/blob/main/testing/apitests/jamesSATesting.py#L13)<br>
