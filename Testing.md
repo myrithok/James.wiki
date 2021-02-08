@@ -77,7 +77,7 @@ For Stress testing, the Locust library is used. After the completion of the unit
 #### UI Requirements Testing Locations <br>
 [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L6) <br>
 [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) not implemented<br>
-[(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9) <br>
+[(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9) [link to tests](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.test.js#L4)<br>
 [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15) <br>
 [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16) <br>
 [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17) <br>
