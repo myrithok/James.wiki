@@ -48,25 +48,25 @@ From the root:
 - Install requirements with:
 
 ```code
-pip install -r api/requirements.txt
+pip3 install -r api/requirements.txt
 ```
 
 - Run setup with:
 
 ```code
-py api/setup.py
+python3 api/setup.py
 ```
 
 - Start server with:
 
 ```code
-py api/server.py
+python3 api/server.py
 ```
 
 - Run all tests with:
 
 ```code
-py testing/jamesAPITesting.py
+python3 testing/jamesAPITesting.py
 ```
 
 Note that the unit tests will take some time to complete.
