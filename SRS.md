@@ -552,7 +552,7 @@ High
 | Fit Criterion:|  The tool must run a new text through stemming all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-6 <a name="3-2-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1]) |
+| ID:|  3-2-6 <a name="3-2-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1]) (deleted Mar 30) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall perform negation handling to convert words with apostrophes to their standard lexicon. |
@@ -603,12 +603,12 @@ High
 
 ###### Topic Modelling
 
-| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L24), [2](https://github.com/myrithok/James/blob/main/api/server.py#L35)) |
+| ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L24), [2](https://github.com/myrithok/James/blob/main/api/server.py#L35)) (altered Mar 30)|
 --- | ---
 | Type:|  Functional |
-| Description:|  The tool shall acquire the user specified number of components to detect in a corpus text |
-| Rationale:|  The tool can detect the number of components specified by the user |
-| Fit Criterion:|  The tool will detect the user specified number of components all the time |
+| Description:|  The tool shall acquire the user specified integer, between 1 and 100, to represent the number components to detect in a corpus text |
+| Rationale:|  The tool can detect the number of components, between 1 and 100, specified by the user |
+| Fit Criterion:|  The tool will detect a number between 1 and 100, specified by the user all the time |
 | Priority:|  High |
 
 | ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L45), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L31)) |
@@ -729,7 +729,7 @@ High
 | Fit Criterion:|  The application will always inform the user when it is loading/processing |
 | Priority:|  Very High |
 
-| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) |
+| ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) (deleted Mar 30)|
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a section to display the historic results of processed files. |
@@ -753,13 +753,61 @@ High
 | Fit Criterion:|  The user can download the results file elements all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) |
+| ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) (deleted Mar 30)|
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall report on the statistical results through visualization on the GUI |
 | Rationale:|  The tool will provide visualization on the results of the data processed |
 | Fit Criterion:|  The tool can provide data visualization 100% of the time. |
 | Priority:|  Medium |
+
+| ID:|  4-1-1 <a name="4-1-1"></a> (created Mar 30)|
+--- | ---
+| Type:|  Functional |
+| Description:|  The upload button will be disabled once execution begins |
+| Rationale:|  The upload button will not function once calculations are processing |
+| Fit Criterion:|  The processing state will not allow further interaction with uploads. |
+| Priority:|  Medium |
+
+| ID:|  4-1-2 <a name="4-1-2"></a> (created Mar 30)|
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool will have a description on the UI that facilitates user understanding |
+| Rationale:|  The tool is difficult to understand for beginners in machine learning |
+| Fit Criterion:|  The user will be able to learn about the tool through the description all of the time |
+| Priority:|  Medium |
+
+| ID:|  4-1-3 <a name="4-1-3"></a> (created Mar 30)|
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool UI will report each topics top-words, coherence scores, and representative sentences |
+| Rationale:|  The tool user can view the useful machine learning results on the screen  |
+| Fit Criterion:|  The tool will output topic results to the UI all of the time |
+| Priority:|  High |
+
+| ID:|  4-1-4 <a name="4-1-4"></a> (created Mar 30)|
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool UI will report the top-topic, its weight, and scored sentiments for each document uploaded |
+| Rationale:|  The tool uses machine learning to identify the strongest topic within a document |
+| Fit Criterion:|  The tool will output document results to the UI all of the time |
+| Priority:|  High |
+
+| ID:|  4-1-5 <a name="4-1-5"></a> (created Mar 30)|
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool UI will report the top-topic, its weight, and scored sentiments for each document uploaded |
+| Rationale:|  The tool uses machine learning to identify the strongest topic within a document |
+| Fit Criterion:|  The tool will output document results to the UI all of the time |
+| Priority:|  High |
+
+| ID:|  4-1-6 <a name="4-1-6"></a> (created Mar 30)|
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool UI will allow the user to hide the topics not interesting to the user |
+| Rationale:|  The user will be able to choose which topics are viewable on the UI |
+| Fit Criterion:|  The tool will hide specific results at the user discretion |
+| Priority:|  High |
 
 #### 3.3 Usability Requirements  <a name="3.3"></a>
 
@@ -906,12 +954,12 @@ High
 -->
 ###### Precision Requirements
 
-| ID:|  3-5-2 <a name="3-5-2"></a> |
+| ID:|  3-5-2 <a name="3-5-2"></a> (altered Mar 30)|
 --- | ---
 | Type:|  Non-functional |
-| Description:|  All floating point variable outpoints shall be accurate to two decimal places |
-| Rationale:|  The user will have two decimal points of precision |
-| Fit Criterion:|  All user will experience two decimal points of precision all of the time |
+| Description:|  All floating point variable outpoints shall be as precise as possible |
+| Rationale:|  The user will have as much precision as possible |
+| Fit Criterion:|  All user will experience best precision all of the time |
 | Priority:|  Low |
 
 ###### Reliability and Availability Requirements
@@ -1066,6 +1114,13 @@ No cost requirements can be specified.
 | Fit Criterion:|  All deliverables scheduled will be available on time |
 | Priority:|  Very High |
 
+| ID:|  3-7-8 <a name="3-7-8"></a> |
+--- | ---
+| Type:|  Non-functional (created Mar 30)|
+| Description:|  The final project shall be available March 30th, 2021 |
+| Rationale:|  The final project shall cover all of the specified requirements |
+| Fit Criterion:|  All deliverables scheduled will be available on time |
+| Priority:|  Very High |
 ## 4. Verification  <a name="4"></a>
 
 Correctness of our Algorithms
