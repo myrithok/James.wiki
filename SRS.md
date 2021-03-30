@@ -757,6 +757,7 @@ High
 | Fit Criterion:|  The user can download the results file elements all of the time |
 | Priority:|  Very High |
 
+<!---
 | ID:|  3-2-23 <a name="3-2-23"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) (deleted Mar 30)|
 --- | ---
 | Type:|  Functional |
@@ -764,8 +765,9 @@ High
 | Rationale:|  The tool will provide visualization on the results of the data processed |
 | Fit Criterion:|  The tool can provide data visualization 100% of the time. |
 | Priority:|  Medium |
+--->
 
-| ID:|  4-1-1 <a name="4-1-1"></a> (created Mar 30)|
+| ID:|  4-1-1 <a name="4-1-1"></a> |
 --- | ---
 | Type:|  Functional |
 | Description:|  The upload button will be disabled once execution begins |
@@ -773,7 +775,7 @@ High
 | Fit Criterion:|  The processing state will not allow further interaction with uploads. |
 | Priority:|  Medium |
 
-| ID:|  4-1-2 <a name="4-1-2"></a> (created Mar 30)|
+| ID:|  4-1-2 <a name="4-1-2"></a> |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool will have a description on the UI that facilitates user understanding |
@@ -781,7 +783,7 @@ High
 | Fit Criterion:|  The user will be able to learn about the tool through the description all of the time |
 | Priority:|  Medium |
 
-| ID:|  4-1-3 <a name="4-1-3"></a> (created Mar 30)|
+| ID:|  4-1-3 <a name="4-1-3"></a> |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will report each topics top-words, coherence scores, and representative sentences |
@@ -789,7 +791,7 @@ High
 | Fit Criterion:|  The tool will output topic results to the UI all of the time |
 | Priority:|  High |
 
-| ID:|  4-1-4 <a name="4-1-4"></a> (created Mar 30)|
+| ID:|  4-1-4 <a name="4-1-4"></a> |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will report the top-topic, its weight, and scored sentiments for each document uploaded |
@@ -797,7 +799,7 @@ High
 | Fit Criterion:|  The tool will output document results to the UI all of the time |
 | Priority:|  High |
 
-| ID:|  4-1-5 <a name="4-1-5"></a> (created Mar 30)|
+| ID:|  4-1-5 <a name="4-1-5"></a> |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will allow the user to hide the topics not interesting to the user |
@@ -950,10 +952,10 @@ High
 -->
 ###### Precision Requirements
 
-| ID:|  3-5-2 <a name="3-5-2"></a> (altered Mar 30)|
+| ID:|  3-5-2 <a name="3-5-2"></a> |
 --- | ---
 | Type:|  Non-functional |
-| Description:|  All floating point variable outpoints shall be as precise as possible |
+| Description:|  All floating point variable outputs shall be as precise as possible |
 | Rationale:|  The user will have as much precision as possible |
 | Fit Criterion:|  All user will experience best precision all of the time |
 | Priority:|  Low |
@@ -1112,7 +1114,7 @@ No cost requirements can be specified.
 
 | ID:|  3-7-8 <a name="3-7-8"></a> |
 --- | ---
-| Type:|  Non-functional (created Mar 30)|
+| Type:|  Non-functional |
 | Description:|  The final project shall be available March 30th, 2021 |
 | Rationale:|  The final project shall cover all of the specified requirements |
 | Fit Criterion:|  All deliverables scheduled will be available on time |
