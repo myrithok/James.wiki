@@ -465,21 +465,14 @@ Priority:
 High
 -->
 
-ID: 3-1-6 <a name="3-1-6"></a>
+| ID:| 3-1-6 <a name="3-1-6"></a> |
+--- | ---
+| Type:|  Functional |
+| Description:|  The application shall allow the export of excel sheets via CSV data format |
+| Rationale:|  The application will output processed text files in CSV format |
+| Fit Criterion:|  The tool operation result can always be outputted in CSV format |
+| Priority:|  High |
 
-Type: Functional
-
-Description:
-The application shall allow the export of excel sheets via CSV data format
-
-Rationale:
-The application will output processed text files in CSV format
-
-Fit Criterion:
-The tool operation result can always be outputted in CSV format
-
-Priority:
-High
 
 
 
