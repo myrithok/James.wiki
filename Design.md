@@ -69,11 +69,20 @@
 * [(3-2-31)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-31) The tool identifies topics from each sentence is a text
 * [(3-2-32)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-32) The tool can load predefined sentiment models
 * [(3-7-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-7-7) The second prototype is under development.
+* [(4-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-1) The upload button is disabled once execution begins
+* [(4-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-2) The application description on the UI should facilitate understanding
+* [(4-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-3) The application results are updated to include top-words per topic
+* [(4-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-4) The application results are updated to include top-topics per document
+* [(4-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-5) The UI will allow the user to hide topics 
+
 
 ###### Removals
 * (3-5-1) An explicit time limit on buttons does not apply to web applications and button response time depends on network load. 
 * (3-1-5) The importation of excel sheets from the user is no longer required or supported.
-* (3-1-6) The exportation of excel sheets to the user is no longer required or supported.
+* (3-2-6) Negation handling is no longer needed since contractions are reduced to lemma and stem form
+* (3-1-4) The tool only supports exportation of results in csv format, not text.
+* (3-2-9) The tool now requires that the user must specify the number of topics
+* (3-2-30) The tool now requires the user must specify the number of topics
 
 ###### Changes
 * [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) The statistical results of the application are acquired in a downloadable file instead of on screen display.. 
