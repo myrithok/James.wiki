@@ -1,4 +1,4 @@
-> Rev. 0
+> Rev. 1
 
 
 
@@ -38,7 +38,7 @@ Samuel Alderson
 
 > **Course**: Computer Science 4ZP6
 
-> **Date**: October 19th, 2020
+> **Date**: March 30th, 2021
 # Table of Contents
 ### [1](#1). Introduction
 - [1.1](#1.1) The Purpose of the Project
@@ -436,7 +436,7 @@ No hardware requirements can be specified.
 
 
 
-
+<!---
 | ID:|  3-1-4 <a name="3-1-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-) (code links: [1]() |
 --- | ---
 | Type:|  Functional |
@@ -444,7 +444,7 @@ No hardware requirements can be specified.
 | Rationale:|  The application will output processed text files |
 | Fit Criterion:|  The tool operation result can always be outputted in text file format. |
 | Priority:|  High |
-
+--->
 
 
 <!---
@@ -465,7 +465,6 @@ Priority:
 High
 -->
 
-<!---
 ID: 3-1-6 <a name="3-1-6"></a>
 
 Type: Functional
@@ -481,7 +480,7 @@ The tool operation result can always be outputted in CSV format
 
 Priority:
 High
--->
+
 
 
 
@@ -552,6 +551,7 @@ High
 | Fit Criterion:|  The tool must run a new text through stemming all of the time |
 | Priority:|  Very High |
 
+<!---
 | ID:|  3-2-6 <a name="3-2-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1]) (deleted Mar 30) |
 --- | ---
 | Type:|  Functional |
@@ -559,6 +559,7 @@ High
 | Rationale:|  The tool will convert contraction words to their base components for the NLP algorithms. |
 | Fit Criterion:|  The tool must run a new text through negation handling all of the time |
 | Priority:|  Very High |
+--->
 
 | ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L146)) |
 --- | ---
@@ -602,7 +603,7 @@ High
 
 
 ###### Topic Modelling
-
+<!---
 | ID:|  3-2-9 <a name="3-2-9"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L24), [2](https://github.com/myrithok/James/blob/main/api/server.py#L35)) (altered Mar 30)|
 --- | ---
 | Type:|  Functional |
@@ -610,6 +611,7 @@ High
 | Rationale:|  The tool can detect the number of components, between 1 and 100, specified by the user |
 | Fit Criterion:|  The tool will detect a number between 1 and 100, specified by the user all the time |
 | Priority:|  High |
+--->
 
 | ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L45), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L31)) |
 --- | ---
@@ -643,6 +645,7 @@ High
 | Fit Criterion:|  The model will have supervised training data all of the time |
 | Priority:|  High |
 
+<!---
 | ID:|  3-2-30 <a name="3-2-30"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-412-coherence-scoring-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L41), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L43)) |
 --- | ---
 | Type:|  Functional |
@@ -650,6 +653,7 @@ High
 | Rationale:|  If the number of topics is not specified by the user then the model chooses the optimal |
 | Fit Criterion:|  The model will operate with the conditions of optimal coherence score by default if not otherwise specified |
 | Priority:|  High |
+--->
 
 | ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L62)) |
 --- | ---
@@ -794,14 +798,6 @@ High
 | Priority:|  High |
 
 | ID:|  4-1-5 <a name="4-1-5"></a> (created Mar 30)|
---- | ---
-| Type:|  Functional |
-| Description:|  The tool UI will report the top-topic, its weight, and scored sentiments for each document uploaded |
-| Rationale:|  The tool uses machine learning to identify the strongest topic within a document |
-| Fit Criterion:|  The tool will output document results to the UI all of the time |
-| Priority:|  High |
-
-| ID:|  4-1-6 <a name="4-1-6"></a> (created Mar 30)|
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will allow the user to hide the topics not interesting to the user |
