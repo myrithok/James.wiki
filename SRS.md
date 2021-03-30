@@ -219,12 +219,13 @@ LDA: Latent Dirichlet Allocation
 
 The 19 Volume Collected Works of William James
 
-Intelex, "The Words of William James." Intelex Pass Masters Full Text Humanities, 2020, http://crkn.nlx.com.libaccess.lib.mcmaster.ca/xtf/view?docId=jamesw/jamesw.00.xml;chunk.id=work.william.james.pmpreface.d001;toc.depth=2;toc.id=work.william.james.pmpreface.d001;hit.rank=0;brand=default
+Intelex, "The Works of William James." Intelex Pass Masters Full Text Humanities, 2020, http://crkn.nlx.com.libaccess.lib.mcmaster.ca/xtf/view?docId=jamesw/jamesw.00.xml;chunk.id=work.william.james.pmpreface.d001;toc.depth=2;toc.id=work.william.james.pmpreface.d001;hit.rank=0;brand=default
 March 30, 2021
 
 The 12 Volume Collected Letters of WIlliam James
 
-http://crkn.nlx.com.libaccess.lib.mcmaster.ca/xtf/view?docId=jamesw_c/jamesw_c.00.xml;chunk.id=div.jameswc.pmpreface.1;toc.depth=2;toc.id=div.jameswc.pmpreface.1;hit.rank=0;brand=default
+Intelex, "The Correspondence of William James." Intelex Pass Masters Full Text Humanities, 2020, http://crkn.nlx.com.libaccess.lib.mcmaster.ca/xtf/view?docId=jamesw_c/jamesw_c.00.xml;chunk.id=div.jameswc.pmpreface.1;toc.depth=2;toc.id=div.jameswc.pmpreface.1;hit.rank=0;brand=default
+March 30, 2021
 
 #### 1.6 Document Overview <a name="1.6"></a>
 
