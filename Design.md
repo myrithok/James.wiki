@@ -73,7 +73,8 @@
 * [(4-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-2) The application description on the UI should facilitate understanding
 * [(4-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-3) The application results are updated to include top-words per topic
 * [(4-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-4) The application results are updated to include top-topics per document
-* [(4-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-5) The UI will allow the user to hide topics 
+* [(4-1-5)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-5) The UI will allow the user to hide topics
+* [(3-7-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-7-8) The final code shall be available March 30, 2021
 
 
 ###### Removals
@@ -83,6 +84,7 @@
 * (3-1-4) The tool only supports exportation of results in csv format, not text.
 * (3-2-9) The tool now requires that the user must specify the number of topics
 * (3-2-30) The tool now requires the user must specify the number of topics
+* (3-2-23) The tool does not support visualization of statistical results on the UI
 
 ###### Changes
 * [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) The statistical results of the application are acquired in a downloadable file instead of on screen display.. 
@@ -90,6 +92,7 @@
 * [(3-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-4) Out text data format is specified as UTF-8
 * [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5) Changed word lemma to stem
 * [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7) Changed words normalization and normal form to lemmatization and lemma form
+* [(3-5-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-5-2) Floating point outputs shall be as precise as possible
 
 ## 2. Design Decisions <a name="2"></a>
 #### 2.1 Model-View-Controller <a name="2.1"></a>
