@@ -713,7 +713,7 @@ High
 | Fit Criterion:|  The application can clear contents all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L114), [2](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L50)) |
+| ID:|  3-2-18 <a name="3-2-18"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.js#L66)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a button to execute file processing.  |
@@ -721,7 +721,7 @@ High
 | Fit Criterion:|  The application can process files at any time |
 | Priority:|  Very High |
 
-| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) |
+| ID:|  3-2-19 <a name="3-2-19"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.js#L27)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a visual state to indicate the backend is processing the data |
@@ -738,7 +738,7 @@ High
 | Fit Criterion:|  The user can view their entire action histories at any time |
 | Priority:|  Very High |
 --->
-| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L67), [2](https://github.com/myrithok/James/blob/main/ui/src/App.js#L77)) |
+| ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L38)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The app will contain an element to represent the file containing the results generated from each execution |
@@ -746,7 +746,7 @@ High
 | Fit Criterion:|  The app has a an element representing each run of the algorithm all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-312-model-output-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L124)) |
+| ID:|  3-2-22 <a name="3-2-22"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L38)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  Clicking on the file element from requirement 3-2-21 shall download the file to the user device |
