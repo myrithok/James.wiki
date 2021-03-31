@@ -44,10 +44,7 @@
     - [4.1.3](#4.1.3) JamesPreprocessing
     - [4.1.4](#4.1.4) JamesLDA
     - [4.1.5](#4.1.5) JamesSA
-- [4.2](#4.2) JamesSA
-    - [4.2.1](#4.2.1) Load Sentiment Model
-    - [4.2.2](#4.2.2) Sentence Sentiments
-    - [4.2.3](#4.2.3) Process Results
+
 - [4.3](#4.3) Preprocessing
     - [4.3.1](#4.3.1) Tokenization
     - [4.3.2](#4.3.2) Removal of Stopwords
@@ -351,7 +348,7 @@ The Sentiment Analysis Modules encapsulate the sentiment analysis including both
 | reTrainModel   | modelType, int :'features', str :'model name' | model | This function retrains the model with a specified dataset |
 | getPredictor  | str :'model name', str :'files', int :'features' | model, tokenize| This function loads an RNN_predictor for a specified number of features |
 
-
+<!---
 #### 4.2 JamesSA <a name="4.2"></a>
 The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. 
 ###### Required Libraries
@@ -455,7 +452,7 @@ The execution of the model is performed in the main process function. The secret
 | Access Program Name | Parameters | Output        | Description                                                                                             |
 |---------------------|------------|---------------|---------------------------------------------------------------------------------------------------------|
 | process             | string     | Class Results | A given string is read from the front-end and processed. The results are stored and sent to front-end.  |
-###### Module Internal Design
+--->
 #### 4.3 Preprocessing <a name="4.3"></a>
 The Preprocessing modules encapsulate the basic functions used to transform raw text into a
 format readable by a topic model. The implementation details are hidden from the topic modelling modules. The modules are included in the order they are executed.  
