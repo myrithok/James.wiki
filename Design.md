@@ -236,7 +236,6 @@ This module returns the processed file results to the user. This modules secret 
 | Access Program Name | Parameters Used                      | Description                                                                                        |
 |---------------------|--------------------------------------|----------------------------------------------------------------------------------------------------|
 | 1. Download Files   | JSON data containing results from running TM and SA on input | The REST request through which the frontend interacts with the server to acquire results on the processed data.  |
-###### Module Internal Design
 
 ##### 3.1.3 Buttons <a name="3.1.3"></a>
 ###### Description of Implementation
