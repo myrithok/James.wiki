@@ -1,4 +1,4 @@
-> Rev. 0
+> Rev. 1
 
 > Design Documentation
 
@@ -10,7 +10,7 @@
 
 > **Course**: Computer Science 4ZP6 
 
-> **Date**: January 13th, 2021
+> **Date**: March 30th, 2021
 
 # Table of Contents
 ### [1](#1). Revision History
@@ -228,38 +228,6 @@ This module acquires any number of user files through dropbox functionality. It 
 |---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | 1. Upload files     | Form data containing files to be processed | The REST request through which the frontend interacts with the server to send the files to be processed. |
  
-
-###### Module Internal Design
-```js
-<Dropzone onDrop={(acceptedFiles) => setFiles(acceptedFiles)} multiple>
-          {({ getRootProps, getInputProps }) => (
-            <div className="drop-zone" {...getRootProps()}>
-              <input {...getInputProps()} />
-              <FontAwesomeIcon icon={faCloudDownloadAlt} size="3x" />
-              <p className="file-drop-instructions">
-                Drop files or click here to select files from your drive
-              </p>
-            </div>
-          )}
-        </Dropzone>
-
-```
-```js
-
-  //Reusable function to handle input from user in a text box
-  function useInput({ type, placeholder }) {
-    const [value, setValue] = useState("");
-    const input = <Input inputMode={"numeric"} value={value} onChange={e => setValue(e.target.value)} type={type} placeholder={placeholder}/>;
-    return [value, input];
-  }
-/*
-  Function to handle the submission, accessed by the "Calculate" button
-  Data is submitted as a FormData object, as a POST request to the Flask backend server, hosted at http://localhost:5000/upload
-  formData contains the number of files, the number of topics, and each file labeled by its index
-  The response is the results from running the topic modeling and sentiment analysis algorithms on the input files
-*/
-
-```
 ##### 3.1.2 Model Output <a name="3.1.2"></a>
 ###### Description of Implementation
 This module returns the processed file results to the user. This modules secret is the use of the JSON file format to store and transmit the human readable text to the user. 
