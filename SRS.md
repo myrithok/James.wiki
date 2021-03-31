@@ -467,7 +467,7 @@ Priority:
 High
 -->
 
-| ID:| 3-1-6 <a name="3-1-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L43))|
+| ID:| 3-1-6 <a name="3-1-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-312-download-results-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L95))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the export of excel sheets via CSV data format |
@@ -484,7 +484,7 @@ High
 
 ###### Machine Learning
 
-| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L31)) |
+| ID:|  3-2-1 <a name="3-2-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-414-jameslda-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L37)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall implement unsupervised machine learning technology to process texts |
@@ -494,7 +494,7 @@ High
 
 
 
-| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L9)) |
+| ID:|  3-2-24 <a name="3-2-24"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-415-jamessa-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L1)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall implement supervised machine learning technology to process texts |
