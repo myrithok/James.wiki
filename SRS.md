@@ -728,6 +728,7 @@ High
 | Fit Criterion:|  The application will always inform the user when it is loading/processing |
 | Priority:|  Very High |
 
+<!---
 | ID:|  3-2-20 <a name="3-2-20"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1]) (deleted Mar 30)|
 --- | ---
 | Type:|  Functional |
@@ -735,7 +736,7 @@ High
 | Rationale:|  The user will be able to see action histories via the apps container |
 | Fit Criterion:|  The user can view their entire action histories at any time |
 | Priority:|  Very High |
-
+--->
 | ID:|  3-2-21 <a name="3-2-21"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L67), [2](https://github.com/myrithok/James/blob/main/ui/src/App.js#L77)) |
 --- | ---
 | Type:|  Functional |
