@@ -663,7 +663,7 @@ High
 
 ###### Sentiment Analysis
 
-| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L159), [2](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L75)) |
+| ID:|  3-2-13 <a name="3-2-13"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-415-jamessa-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L191)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall categorize text by sentiment |
@@ -671,7 +671,7 @@ High
 | Fit Criterion:|  The tool will detect the sentiment within a text correctly %70 of the time |
 | Priority:|  High |
 
-| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-sentence-sentiments-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L70), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L361)) |
+| ID:|  3-2-14 <a name="3-2-14"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-415-jamessa-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L70)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall detect a sentiment within a component of the topic model |
@@ -679,7 +679,7 @@ High
 | Fit Criterion:|  The tool will detect a topics sentiment correctly 80% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/init.py#L23), [2](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L117)) |
+| ID:|  3-2-32 <a name="3-2-32"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-415-jamessa-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L186)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall load and use predefined sentiment models to detect sentiment in text |
