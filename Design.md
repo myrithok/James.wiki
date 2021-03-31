@@ -239,61 +239,19 @@ This module returns the processed file results to the user. This modules secret 
 
 ##### 3.1.3 Buttons <a name="3.1.3"></a>
 ###### Description of Implementation
-This module implements the interface for user interaction on the webpage. The buttons allow the user to configure the desired number of topics for a topic model, to calculate results, clear historic contents, and drop files into the dropzone. Each button executes some action for which all details are kept hidden by the interface. 
-(ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9), [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+This module implements the interface for user interaction on the webpage. There are several buttons. There is a button to input the desired number of topics, to start execution, to halt execution and reset the page, to input the desired text files, to download results, to go back to the top of page, and to hide unnecessary topics from the results. Each button executes some action for which all details are kept hidden by the interface. 
+(ref. [(3-2-16)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-16), [(3-2-17)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-17), [(3-2-18)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-18), [(3-2-21)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-21), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                           | Description                                                                                                |
 |---------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------|
-| 1. getUserNumber    | Form button for entering an integer       | The Button through which the frontend interacts with the user to acquire the user desired number of topics |
+| 1. getTopicNumber    | Form button for entering an integer       | The Button through which the frontend interacts with the user to acquire the user desired number of topics |
 | 2. uploadDropzone   | Form dropzone for entering files          | The Button through which the frontend interacts with the user to acquire the files to be processed         |
-| 3. clear            | Form button for clearing contents         | The Button through which the frontend interacts with the user to clear contents                            |
+| 3. reset            | Form button for clearing contents         | The Button through which the frontend interacts with the user to clear contents                            |
 | 4. execute          | Form button for executing file processing | The Button through which the frontend interacts with the user to execute file processing                   |
-###### Module Internal Design
-```js
-<Button
-              variant="contained"
-              color="primary"
-              onClick={() =>  window.location.reload(false)}
-          >
-            Start Over
-          </Button>
-        </div>
-      ) : (
-        <div className="controls-container">
+| 5. getResults          | Form button for acquiring processed data | The Button through which the frontend interacts with the user to download results                   |
+| 6. goToTop         | Form button for jumping from bottom of page to top | The Button through which the frontend interacts with the user to navigate the page                   |
+| 7. hideTopic         | Form button for removing a topic from the results | The Button through which the frontend interacts with the user to select desired data for the result object                   |
 
-          {/*
-             Optional input field to input number of topics
-          */}
-          <label className="numTopicsPrompt">(Optional) Number of Topics: </label>
-          {numTopicsInput}
-
-          <br/>
-
-          {files &&
-            files.map((file, index) => (
-              //  Custom component for each uploaded file
-              <UploadedFile
-                id={index}
-                file={file}
-                removeFile={() =>
-                  setFiles(files.filter((file) => file !== files[index]))
-                }
-              />
-            ))}
-
-          {/*
-              Button to submit files and send REST request to backend
-          */}
-          <Button
-              variant="contained"
-              color="primary"
-              disabled={isEmpty(files)}
-              onClick={() => handleSubmit()}
-          >
-            Calculate
-          </Button>
-
-```
 ##### 3.1.4 Visuals <a name="3.1.4"></a>
 ###### Description of Implementation
 This module implements the interface for presenting the user ancillary information. The user is shown through graphics on the interface that the model is processing, all previous model processing in recent history, and the summary of their results. The modules secret is design details for each graphic. 
