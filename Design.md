@@ -289,7 +289,7 @@ This module contains the methods to convert the processed results into a 'csv' f
 
 ##### 4.1.2 JamesClasses <a name="4.1.2"></a>
 ###### Description of Implementation
-This module contains the classes defined to store all intermediary and final results from processing. This module secrets are the encapsulation of data within classes.  (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
+This module contains the classes defined to store all intermediary and final results from processing. This module secrets are the encapsulation of data within classes. 
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output  | Description                                              |   |
 |---------------------|--------------------|---------|----------------------------------------------------------|---|
@@ -306,7 +306,6 @@ This module contains the classes defined to store all intermediary and final res
 ##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
 ###### Description of Implementation
 This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
-This module builds a gensim topic model with the user specified number of topics for an input corpus texts. The secret in this module is the use of the 
 
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
