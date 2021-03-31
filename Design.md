@@ -318,7 +318,7 @@ This module handles all preprocessing for the input corpus to prepare it for top
 
 ##### 4.1.4 JamesLDA <a name="4.1.4"></a>
 ###### Description of Implementation
-This module builds a gensim topic model with the user specified number of topics for an input corpus texts. The secret in this module is the use of the gensim coherencemodel, ldamodel, and wrapper library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+This module builds a gensim topic model with the user specified number of topics for an input corpus texts. The secret in this module is the use of the gensim coherencemodel, ldamodel, and wrapper library methods.  (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10), [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11), [(3-2-12)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-12), [(3-2-28)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-28), [(3-2-31)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-31))
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
@@ -330,7 +330,7 @@ This module builds a gensim topic model with the user specified number of topics
 
 ##### 4.1.5 JamesSA <a name="4.1.5"></a>
 ###### Description of Implementation
-The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. This modules secret is the use of Tensorflows Keras models, preprocessing, and utils library functions, as well as sklearn and Pandas and numpy for processing data.
+The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. This modules secret is the use of Tensorflows Keras models, preprocessing, and utils library functions, as well as sklearn and Pandas and numpy for processing data. (ref. [(3-2-13)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-13), [(3-2-14)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-14), [(3-2-32)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-32)
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
