@@ -304,16 +304,34 @@ This module contains the classes defined to store all intermediary and final res
 
 
 
-##### 4.1.3 Find Topics <a name="4.1.3"></a>
+##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
 ###### Description of Implementation
-This module identifies topics within strings of text. An LDA model defines a set of topics and a sentence is assigned the topic of maximum likelihood. The secret in this module is the use of the gensim library method.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+###### Module Interface Specification
+| Access Program Name | Parameters       | Output  | Description                                                                                      |
+|---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
+| preProcess   | inputCorpus | jamesCorpus | This function translates the inputCorpus to preprocessed jamesCorpus  |
+| preProcessSentence   | string :'text', gensim.corpora.Dictionar| list of tuple :'(word, index)' | This method is used to preprocess individual sentences for topic modeling  |
+| jamesLemmatize   | list of string :'words', bool :'stem' | dictionary | This method is used to lemmatize and stem text for topic modeling  |
+| separateSentences   | string :'text' | list of string :'sentence' | This method is used to separate a document into a clean list of sentences  |
+| sentenceFilter   | string :'sentence' | bool | This method is used as a filter with regular expression  |
+
+##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
+###### Description of Implementation
+This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
 | getSentenceTopics   | corpus, ldamodel | integer | input an ldamodel and a corpus (bow form of string) and get the most likely topic of a sentence  |
-###### Module Internal Design
-def getSentenceTopics(sentence_bow, topicModel): <br>
-&nbsp;  return topicModel.get_document_topics(sentence_bow,0.0)[0] <br>
+
+##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
+###### Description of Implementation
+This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+###### Module Interface Specification
+| Access Program Name | Parameters       | Output  | Description                                                                                      |
+|---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
+| getSentenceTopics   | corpus, ldamodel | integer | input an ldamodel and a corpus (bow form of string) and get the most likely topic of a sentence  |
+
 #### 4.2 JamesSA <a name="4.2"></a>
 The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. 
 ###### Required Libraries
