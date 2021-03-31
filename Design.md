@@ -45,14 +45,14 @@
     - [4.1.4](#4.1.4) JamesLDA
     - [4.1.5](#4.1.5) JamesSA
 
-- [4.3](#4.3) Preprocessing
-    - [4.3.1](#4.3.1) Tokenization
-    - [4.3.2](#4.3.2) Removal of Stopwords
-    - [4.3.3](#4.3.3) Lemmatization
-    - [4.3.4](#4.3.4) Create Dictionary
-    - [4.3.5](#4.3.5) Create Corpus
-    - [4.3.6](#4.3.6) Separate Sentences
-    - [4.3.7](#4.3.7) Stemming
+- [4.2](#4.2) Preprocessing
+    - [4.2.1](#4.2.1) Tokenization
+    - [4.2.2](#4.2.2) Removal of Stopwords
+    - [4.2.3](#4.2.3) Lemmatization
+    - [4.2.4](#4.2.4) Create Dictionary
+    - [4.2.5](#4.2.5) Create Corpus
+    - [4.2.6](#4.2.6) Separate Sentences
+    - [4.2.7](#4.2.7) Stemming
 ### [5](#5). Uses Relationship
 
 ## 1. Revision History <a name="1"></a>
@@ -453,7 +453,7 @@ The execution of the model is performed in the main process function. The secret
 |---------------------|------------|---------------|---------------------------------------------------------------------------------------------------------|
 | process             | string     | Class Results | A given string is read from the front-end and processed. The results are stored and sent to front-end.  |
 --->
-#### 4.3 Preprocessing <a name="4.3"></a>
+#### 4.2 Preprocessing <a name="4.2"></a>
 The Preprocessing modules encapsulate the basic functions used to transform raw text into a
 format readable by a topic model. The implementation details are hidden from the topic modelling modules. The modules are included in the order they are executed.  
 ###### Required Libraries
@@ -462,7 +462,7 @@ format readable by a topic model. The implementation details are hidden from the
 | 1. pandas | Creation of dataframes for data manipulation and analysis  |   |   |
 | 2. gensim | Open source topic modeling and natural language processing |   |   |
 | 3. nltk   | Text and language pre-processing                           |   |   |
-##### 4.3.1 Tokenization <a name="4.3.1"></a>
+##### 4.2.1 Tokenization <a name="4.2.1"></a>
 ###### Description of Implementation
 A fundamental step of natural language processing is to break text into smaller chunks. For our
 purposes, we are separating the sentences of a text into words. The text that was a string will become a list of strings (words).  This module's secret is tokenizing a sentence into words and  removing punctuation with gensim’s simple_preprocess method. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-6), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8))
@@ -470,124 +470,16 @@ purposes, we are separating the sentences of a text into words. The text that wa
 | Access Program Name | Parameters     | Output             | Description                           |
 |---------------------|----------------|--------------------|---------------------------------------|
 | text_to_words       | list of string | 2D list of strings | Tokenize texts into constituent words |
-###### Module Internal Design
 
-
-```python
-def separateSentences(text):
-    '''
-    This method is used to separate a document into a clean list of sentences
-    Parameters
-    ----------
-            text: str
-                    the document to be separated
-    Output
-    ------
-            list
-                    a list of strings, where each string is a sentence from the document
-    '''
-    # Add a newline after every period, exclamation point, and question mark
-    text = text.replace(".", ".\n")
-    text = text.replace("!", "!\n")
-    text = text.replace("?", "?\n")
-    # Split the text into a list of strings on every newline
-    # This should include newlines in the original text, as well as newlines
-    #   that were added after every period, exclamation point, and question mark
-    sentences = text.split("\n")
-    # Strip leading and trailing whitespace from every sentence in the list, and filter
-    #   the resulting sentences using sentenceFilter found below
-    cleaned = filter(sentenceFilter, [sentence.strip() for sentence in sentences])
-    # Convert the results back to a list, and return them
-    return list(cleaned)
-
-```
-
-##### 4.3.2 Removal of Stopwords <a name="4.3.2"></a>
+##### 4.2.2 Removal of Stopwords <a name="4.2.2"></a>
 ###### Description of Implementation
 Stopwords are the most common words in any natural language. For building NLP models, these stopwords do not help define meaning to the topics of a text. The stopword corpus must be downloaded and installed separately. This module's secret is selecting out words not in the stopword list using gensim’s simple_preprocess method. (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output             | Description                                        |
 |---------------------|--------------------|--------------------|----------------------------------------------------|
 | remove_stopwords    | 2D list of strings | 2D list of strings | Remove words from list that are in stopword corpus |
-###### Module Internal Design
-```python
-def jamesLemmatize(tokens, minTokenLen, doStem, doStemDic):
-    '''
-    This method is used to lemmatize and stem text for both topic modeling and sentiment analysis
-    It is used by preProcess and preProcessSentence above, as well as jamesSA
-    Parameters
-    ----------
-            tokens: list or str
-                    the input to be lemmatized and stemmed
-                    either a string that has not yet been tokenized, or a list representing an
-                    already tokenized string
-            minTokenLen: int
-                    the minimum allowable token length when lemmatizing the input
-            doStem: bool
-                    a setting for whether or not the input should also be stemmed
-            doStemDic: bool
-                    a setting for whether or not a word stem to word dictionary should be
-                    constructed during lemmatization and returned with the results
-    Output
-    ------
-            dict
-                    a dictionary containing the results of lemmatization
-                    if doStem and doStemDic are both true, the dictionary will have two keys:
-                    "lemmatized" which has a list representing the lemmatized input as a value,
-                    and "stemDic" which has the word stem to word dictionary as a value
-                    otherwise, the dictionary will have only have the lemmatized key and value
-    '''
-    # Initialize the objects to be returned, if needed
-    lemmatized = []
-    if doStemDic:
-        stemDic = {}
-    # Initialize a WordNetLemmatizer, imported from nltk.stem
-    lemmatizer = WordNetLemmatizer()
-    # Initialize a SnowballStemmer in english, imported from nltk.stem, if needed
-    if doStem:
-        stemmer = SnowballStemmer('english')
-    # Tokenize the text using simple_preprocess, imported from gensim.utils, if needed
-    if type(tokens) == str:
-        tokens = simple_preprocess(tokens)
-    # Tag each word using pos_tag, imported from nltk.tag, and iterate through each token and tag
-    for token, tag in pos_tag(tokens):
-        # Filter out undesired information from the token, and format it to lowercase
-        token = re.sub('http[s]?://(?:[a-zA-Z]|[0-9]|[$-_@.&+#]|[!*\(\),]|(?:%[0-9a-fA-F][0-9a-fA-F]))+', '', token)
-        token = re.sub("(@[A-Za-z0-9_]+)", "", token)
-        token = token.lower()
-        # Check whether the token is tagged as a noun, a verb, or other, and set pos appropriately
-        if tag.startswith('NN'):
-            pos = 'n'
-        elif tag.startswith('VB'):
-            pos = 'v'
-        else:
-            pos = 'a'
-        # Filter out each token that is punctuation, in STOPWORDS (imported from
-        #   gensim.parsing.preprocessing), or is shorter than the minimum acceptable token length
-        if token not in STOPWORDS and token not in string.punctuation and len(token) >= minTokenLen:
-            # Lemmatize the token using WordNetLemmatizer
-            lemma = lemmatizer.lemmatize(token, pos)
-            # Stem the token using the SnowballStemmer, if needed
-            if doStem:
-                lemma = stemmer.stem(lemma)
-                # Add the the stem to the stem dictionary as a key with a value of the lemma which produced
-                #   the stem if the stem is not already in the stem dictionary, and if a stem dictionary
-                #   is needed
-                if doStemDic:
-                    if lemma not in stemDic:
-                        stemDic[lemma] = token
-            # Add the lemma to the lemmatized list
-            lemmatized.append(lemma)
 
-    # If a stem dictionary is required, return a dictionary containing the stems list and stem dictionary
-    if doStemDic:
-        return {"lemmatized": lemmatized, "stemDic": stemDic}
-    # Otherwise, return a dictionary with only the lemmatized list
-    return {"lemmatized": lemmatized}
-
-
-```
-##### 4.3.3 Lemmatization <a name="4.3.3"></a>
+##### 4.2.3 Lemmatization <a name="4.2.3"></a>
 ###### Description of Implementation
 Lemmatization is the process of grouping together inflected forms of words so that they may be
 analyzed as a single item. This module’s secret is reducing each word to its lemma form using the spacy library. The en_core_web_sm method needs to be downloaded and installed separately. (ref. [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7))
@@ -595,84 +487,7 @@ analyzed as a single item. This module’s secret is reducing each word to its l
 | Access Program Name | Parameters         | Output             | Description                      |
 |---------------------|--------------------|--------------------|----------------------------------|
 | lemmatization       | 2D list of strings | 2D list of strings | Change each word into lemma form |
-###### Module Internal Design
-```python
-def jamesLemmatize(tokens, minTokenLen, doStem, doStemDic):
-    '''
-    This method is used to lemmatize and stem text for both topic modeling and sentiment analysis
-    It is used by preProcess and preProcessSentence above, as well as jamesSA
-    Parameters
-    ----------
-            tokens: list or str
-                    the input to be lemmatized and stemmed
-                    either a string that has not yet been tokenized, or a list representing an
-                    already tokenized string
-            minTokenLen: int
-                    the minimum allowable token length when lemmatizing the input
-            doStem: bool
-                    a setting for whether or not the input should also be stemmed
-            doStemDic: bool
-                    a setting for whether or not a word stem to word dictionary should be
-                    constructed during lemmatization and returned with the results
-    Output
-    ------
-            dict
-                    a dictionary containing the results of lemmatization
-                    if doStem and doStemDic are both true, the dictionary will have two keys:
-                    "lemmatized" which has a list representing the lemmatized input as a value,
-                    and "stemDic" which has the word stem to word dictionary as a value
-                    otherwise, the dictionary will have only have the lemmatized key and value
-    '''
-    # Initialize the objects to be returned, if needed
-    lemmatized = []
-    if doStemDic:
-        stemDic = {}
-    # Initialize a WordNetLemmatizer, imported from nltk.stem
-    lemmatizer = WordNetLemmatizer()
-    # Initialize a SnowballStemmer in english, imported from nltk.stem, if needed
-    if doStem:
-        stemmer = SnowballStemmer('english')
-    # Tokenize the text using simple_preprocess, imported from gensim.utils, if needed
-    if type(tokens) == str:
-        tokens = simple_preprocess(tokens)
-    # Tag each word using pos_tag, imported from nltk.tag, and iterate through each token and tag
-    for token, tag in pos_tag(tokens):
-        # Filter out undesired information from the token, and format it to lowercase
-        token = re.sub('http[s]?://(?:[a-zA-Z]|[0-9]|[$-_@.&+#]|[!*\(\),]|(?:%[0-9a-fA-F][0-9a-fA-F]))+', '', token)
-        token = re.sub("(@[A-Za-z0-9_]+)", "", token)
-        token = token.lower()
-        # Check whether the token is tagged as a noun, a verb, or other, and set pos appropriately
-        if tag.startswith('NN'):
-            pos = 'n'
-        elif tag.startswith('VB'):
-            pos = 'v'
-        else:
-            pos = 'a'
-        # Filter out each token that is punctuation, in STOPWORDS (imported from
-        #   gensim.parsing.preprocessing), or is shorter than the minimum acceptable token length
-        if token not in STOPWORDS and token not in string.punctuation and len(token) >= minTokenLen:
-            # Lemmatize the token using WordNetLemmatizer
-            lemma = lemmatizer.lemmatize(token, pos)
-            # Stem the token using the SnowballStemmer, if needed
-            if doStem:
-                lemma = stemmer.stem(lemma)
-                # Add the the stem to the stem dictionary as a key with a value of the lemma which produced
-                #   the stem if the stem is not already in the stem dictionary, and if a stem dictionary
-                #   is needed
-                if doStemDic:
-                    if lemma not in stemDic:
-                        stemDic[lemma] = token
-            # Add the lemma to the lemmatized list
-            lemmatized.append(lemma)
 
-    # If a stem dictionary is required, return a dictionary containing the stems list and stem dictionary
-    if doStemDic:
-        return {"lemmatized": lemmatized, "stemDic": stemDic}
-    # Otherwise, return a dictionary with only the lemmatized list
-    return {"lemmatized": lemmatized}
-
-
-```
 ##### 4.3.4 Create Dictionary <a name="4.3.4"></a>
 ###### Description of Implementation
 Now we should have the list of words that will create a good corpus. At this point we use the dictionary data type to give an integer ID to each word. This module’s secret is using Gensims Dictionary method. (ref. [(3-2-26)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-26))
@@ -680,59 +495,8 @@ Now we should have the list of words that will create a good corpus. At this poi
 | Access Program Name | Parameters         | Output     | Description                                              |
 |---------------------|--------------------|------------|----------------------------------------------------------|
 | createID2Word       | 2D list of strings | dictionary | Make a dictionary data type of all the words in the list |
-###### Module Internal Design
-```python
-def preProcess(corpus):
-    '''
-    This method handles all preprocessing for the input corpus to prepare it for analysis
-    It is used by jamesMain
-    Parameters
-    ----------
-            corpus: inputCorpus
-                    the corpus to be preprocessed, as an inputCorpus object (imported
-                    from jamesClasses)
-    Output
-    ------
-            jamesCorpus
-                    the processed corpus, as a jamesCorpus object (imported from
-                    jamesClasses)
-    '''
-    # Get the corpusDoc list from the inputCorpus (both imported from jamesClasses)
-    docs = corpus.docs
-    # Initialize objects to hold a list of lemmatized document and a stem dictionary
-    lemmatizedList = []
-    stemDic = {}
-    # Iterate through each corpusDoc (imported from jamesClasses) for preprocessing
-    for doc in docs:
-        # Separate the document into a list of sentences using the separateSentences method
-        #   (found below), and add this list to the corpusDoc object (imported from jamesClasses)
-        # This list will be used to iterate through each sentence for topic modeling and sentiment
-        #   analysis later
-        doc.addSentences(separateSentences(doc.text))
-        # Lemmatize the document using jamesLemmatize (found below)
-        lemmatized = jamesLemmatize(doc.text, minTokenLen=4, doStem=True, doStemDic=True)
-        # Add the lemmatized document stem list to the corpusDoc (imported from jamesClasses),
-        #   to be used to generate the document's word id bag of words
-        doc.addLemmatized(lemmatized["lemmatized"])
-        # Also add the lemmatized document stem list to the lemmatized list, to be used
-        #   to construct the stem id dictionary
-        lemmatizedList.append(lemmatized["lemmatized"])
-        # Update the stem dictionary with the lemmatized document stem dictionary
-        stemDic.update(lemmatized["stemDic"])
-    # Construct a word stem id dictionary from the list of lemmatized documents using
-    # Dictionary, imported from gensim.corpora
-    dic = Dictionary(lemmatizedList)
-    # Iterate through each document to generate a bag of word ids using the lemmatized
-    #   document and the word stem id dictionary, and add that bag of word ids to
-    #   the corpusDoc object(imported from jamesClasses)
-    for doc in docs:
-        doc.addBoW(dic.doc2bow(doc.lemmatized))
-    # Construct a jamesCorpus object (imported from jamesClasses) with the list of
-    #   corpusDoc objects, the word stem id dictionary, and the stem word dictionary,
-    #   and return it
-    return jamesCorpus(docs, dic, stemDic)
-```
-##### 4.3.5 Create Corpus <a name="4.3.5"></a>
+
+##### 4.2.5 Create Corpus <a name="4.2.5"></a>
 ###### Description of Implementation
 We can now turn the dictionary into the numerical representation topic models can understand.
 A word frequency count is created for each text in the corpora. A topic model compares the word frequencies from each document to the whole corpora. This module’s secret is the gensim dictionary method ‘doc2bow’, with a corpus text as input, is used to create a corpus. (ref. [(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27))
@@ -740,76 +504,23 @@ A word frequency count is created for each text in the corpora. A topic model co
 | Access Program Name | Parameters                     | Output                     | Description                                       |
 |---------------------|--------------------------------|----------------------------|---------------------------------------------------|
 | createCorpus        | dictionary, 2D list of strings | 2D list of tuples (corpus) | Create the corpus to feed into the topic modeller |
-###### Module Internal Design
-```
-def create_corpus(id2word, data):
-   return [id2word.doc2bow(text) for text in data]
-```
-##### 4.3.6 Separate Sentences <a name="4.3.6"></a>
+
+##### 4.2.6 Separate Sentences <a name="4.2.6"></a>
 ###### Description of Implementation
 Once the LDA model is running, we require as input individual sentences from the text, so we prepare them here. This module keeps the python methods for string parsing a secret.(ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(2-3-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29))
 ###### Module Interface Specification
 | Access Program Name | Parameters | Output          | Description                                  |
 |---------------------|------------|-----------------|----------------------------------------------|
 | separate_Sentences  | String     | List of Strings | Parse a string by sentence and output a list |
-###### Module Internal Design
-```python
-def separateSentences(text):
-    '''
-    This method is used to separate a document into a clean list of sentences
-    Parameters
-    ----------
-            text: str
-                    the document to be separated
-    Output
-    ------
-            list
-                    a list of strings, where each string is a sentence from the document
-    '''
-    # Add a newline after every period, exclamation point, and question mark
-    text = text.replace(".", ".\n")
-    text = text.replace("!", "!\n")
-    text = text.replace("?", "?\n")
-    # Split the text into a list of strings on every newline
-    # This should include newlines in the original text, as well as newlines
-    #   that were added after every period, exclamation point, and question mark
-    sentences = text.split("\n")
-    # Strip leading and trailing whitespace from every sentence in the list, and filter
-    #   the resulting sentences using sentenceFilter found below
-    cleaned = filter(sentenceFilter, [sentence.strip() for sentence in sentences])
-    # Convert the results back to a list, and return them
-    return list(cleaned)
 
-def sentenceFilter(sentence):
-    '''
-    This method is used as a filter for the filter method used in separateSentences above,
-    using a regular expression search imported from re
-    Parameters
-    ----------
-            sentence: str
-                    the sentence as a string
-    Output
-    ------
-            bool
-                    true if the sentence contains at least one letter, false otherwise
-    '''
-    if re.search('[a-zA-Z]', sentence):
-        return True
-    return False
-```
-
-
-##### 4.3.7 Stemming <a name="4.3.7"></a>
+##### 4.2.7 Stemming <a name="4.2.7"></a>
 ###### Description of Implementation
 Stemming is the process of reducing the number of words by ignoring suffixes and prefixes. This module’s secret is using the nltk library to stem words. (ref. [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output             | Description                          |
 |---------------------|--------------------|--------------------|--------------------------------------|
 | preStemming          | 2D list of strings | 2D list of strings | Change each word into root stem form |
-###### Module Internal Design
-def preStemming(text): <br>
-&nbsp;	stemmer = PorterStemmer() <br>
-&nbsp;	return stemmer.stem(WordNetLemmatizer().lemmatize(text, pos='v')) <br>
+
 ## 5. Uses Relationship <a name="5"></a>
 ![11](https://user-images.githubusercontent.com/73412954/104078828-01407580-51ee-11eb-9b98-05d6282c8e83.PNG)
 ![12](https://user-images.githubusercontent.com/73412954/104078869-3f3d9980-51ee-11eb-8f2f-32d34b7826da.PNG)
