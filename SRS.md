@@ -609,7 +609,7 @@ High
 | Priority:|  High |
 --->
 
-| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L45), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L31)) |
+| ID:|  3-2-10 <a name="3-2-10"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-414-jameslda-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L37)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall build an LDA model from the preprocessed data |
@@ -617,7 +617,7 @@ High
 | Fit Criterion:|  The tool must build a topic model all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L67), [2](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L83)) |
+| ID:|  3-2-11 <a name="3-2-11"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-414-jameslda-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L94)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall infer the topics from the LDA model |
@@ -625,7 +625,7 @@ High
 | Fit Criterion:|  The tool will infer the topics correctly 80% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L15), [2](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L105)) |
+| ID:|  3-2-12 <a name="3-2-12"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-414-jameslda-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesLDA.py#L94)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall categorize a text file by the topics it covers |
@@ -633,7 +633,7 @@ High
 | Fit Criterion:|  The tool will categorize a document correctly 70% of the time |
 | Priority:|  High |
 
-| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-load-sentiment-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L378), [2](https://github.com/myrithok/James/blob/main/api/server.py#L20)) |
+| ID:|  3-2-28 <a name="3-2-28"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-415-jamessa-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L102)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall incorporate labeled data from texts to train machine learning |
@@ -651,7 +651,7 @@ High
 | Priority:|  High |
 --->
 
-| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-413-find-topics-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L62)) |
+| ID:|  3-2-31 <a name="3-2-31"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-414-jameslda-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L64)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall identify the topic from each sentence in a text |
