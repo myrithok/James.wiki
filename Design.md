@@ -254,15 +254,13 @@ This module implements the interface for user interaction on the webpage. There 
 
 ##### 3.1.4 Visuals <a name="3.1.4"></a>
 ###### Description of Implementation
-This module implements the interface for presenting the user ancillary information. The user is shown through graphics on the interface that the model is processing, all previous model processing in recent history, and the summary of their results. The modules secret is design details for each graphic. 
+This module implements the interface for communicating the state of the tool and the summary results. The user is shown through graphics on the interface that the model is processing, and the results from the last execution. The modules secret is design details for each graphic. 
 (ref. [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                                          | Description                                                                                       |
 |---------------------|----------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 | 1. processing       | Form data containing processing graphic                  | The graphic through which the frontend interacts with the user to indicate processing in progress |
-| 2. history          | Form data containing historical results                  | The graphic through which the frontend interacts with the user to show past results               |
-| 3. statistics       | Form data containing statistical results from processing | The graphic through which the frontend interacts with the user to show results                    |
-###### Module Internal Design
+| 2. results         | Form data containing processed results                  | The graphic through which the frontend interacts with the user to show past results               |
 
 ## 4. Modules for Model Design <a name="4"></a>
 The Model Design section contains all the modules comprising the model elements of the MVC. It encompasses all of the methods necessary to fulfill the algorithmic requirements specified by the SRS. The outputted results are passed to the view and controller and presented to the user.
