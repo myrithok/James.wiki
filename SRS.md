@@ -689,7 +689,7 @@ High
 
 ###### GUI 
 
-| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-acquire-files-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L20), [2](https://github.com/myrithok/James/blob/main/ui/src/App.js#L22)) |
+| ID:|  3-2-15 <a name="3-2-15"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-acquire-files-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L43), [2](https://github.com/myrithok/James/blob/main/ui/src/App.js#L83)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall receive text files through the user interface and send it to the backend to be processed. |
@@ -697,7 +697,7 @@ High
 | Fit Criterion:|  The tool will send the user's input to the backend 100% of the time. |
 | Priority:|  High |
 
-| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L63), [2](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L25)) |
+| ID:|  3-2-16 <a name="3-2-16"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.js#L10)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain drop zones for multiple file uploads by the user |
@@ -705,7 +705,7 @@ High
 | Fit Criterion:|  The application will accept multiple file uploads all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1]) |
+| ID:|  3-2-17 <a name="3-2-17"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.js#L37)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall contain a button to clear the current uploaded files |
