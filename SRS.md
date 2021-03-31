@@ -866,7 +866,7 @@ High
 
 ###### Look and Feel Requirements
 
-| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L124)) |
+| ID:|  3-3-5 <a name="3-3-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/ApplicationDescription/ApplicationDescription.js#L16)) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The frontend UI shall provide simple clear instructions for operating the application |
@@ -874,7 +874,7 @@ High
 | Fit Criterion:|  All users will be able to operate the application with recourse to another source of information |
 | Priority:|  Medium |
 
-| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-the-webpage-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L94)) |
+| ID:|  3-3-6 <a name="3-3-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.js#L66)) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The required data type for inputs and outputs shall be clearly labelled |
