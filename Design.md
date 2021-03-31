@@ -295,12 +295,12 @@ This module contains the classes defined to store all intermediary and final res
 | corpusDoc   | string :'text title', string :'text contents' | | this class is used to represent a single document within a corpus |   |
 | jamesCorpus   | list :'docs', gensim.corpora.Dictionary, dictionary : 'lemma stems' | | this class is used to represent preprocessed corpus |   |
 | inputCorpus   | | | this class is used prior to preprocessing to represent input files |   |
-| docTopic   | tuple :'(int 'topic number', float 'weight') | | This class is used to represent the results of a single topic for a single document |   |
-| docResults   | string :'doc title', list of tuple :'(topic number, weight)' | | This class is used to represent the results of analyzing all topics for a single document |   |
-| exampleSentence   | string :'sentence', float :'weight' | | This class is used to represent a single topic example sentence and its corresponding weight towards the current topic |   |
-| topicWord   | string :'word', float :'weight' | | This class is used to represent a single word and its corresponding weight in the result set of a single topic |   |
-| topicResults  | int :'topicNum', list of tuple: '(float, str)', float: 'coherence' | | This class represents the results of a single topic from a gensim ldamodel |   |
-| jamesResults  | list :'topicOut', float :'coherence of model', list float :'coherence of topic' | | This class represents the results of this application |   |
+| docTopic   | tuple :'(int 'topic number', float 'weight') | dict| This class is used to represent the results of a single topic for a single document |   |
+| docResults   | string :'doc title', list of tuple :'(topic number, weight)' | dict | This class is used to represent the results of analyzing all topics for a single document |   |
+| exampleSentence   | string :'sentence', float :'weight' | dict | This class is used to represent a single topic example sentence and its corresponding weight towards the current topic |   |
+| topicWord   | string :'word', float :'weight' | dict | This class is used to represent a single word and its corresponding weight in the result set of a single topic |   |
+| topicResults  | int :'topicNum', list of tuple: '(float, str)', float: 'coherence' | dict | This class represents the results of a single topic from a gensim ldamodel |   |
+| jamesResults  | list :'topicOut', float :'coherence of model', list float :'coherence of topic' | dict | This class represents the results of this application |   |
 
 
 
