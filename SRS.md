@@ -428,7 +428,7 @@ No hardware requirements can be specified.
 
 ###### Software Interfaces
 
-| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L43)) |
+| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-311-acquire-files-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L43)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the import of text documents via UTF-8 text data format |
