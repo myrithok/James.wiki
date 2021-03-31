@@ -414,7 +414,7 @@ There are no future requirements to be implemented past the duration of the caps
 
 
 
-| ID:|  3-1-2 <a name="3-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.scss#L1)) |
+| ID:|  3-1-2 <a name="3-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.js#L1), [2](https://github.com/myrithok/James/blob/main/ui/src/components/FilesContainer/FilesContainer.js#L1), [3](https://github.com/myrithok/James/blob/main/ui/src/components/UploadControls/UploadControls.js#L1), [4](https://github.com/myrithok/James/blob/main/ui/src/components/UploadedFile/UploadedFile.js#L1), [5](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L1)) |
 --- | ---
 | Type:|  Non-functional |
 | Description:|  The application shall contain easy to manage toolbars, buttons, panes, containers, and grids. |
@@ -428,7 +428,7 @@ No hardware requirements can be specified.
 
 ###### Software Interfaces
 
-| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L31)) |
+| ID:|  3-1-3 <a name="3-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L43)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the import of text documents via UTF-8 text data format |
@@ -467,7 +467,7 @@ Priority:
 High
 -->
 
-| ID:| 3-1-6 <a name="3-1-6"></a> |
+| ID:| 3-1-6 <a name="3-1-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-31-jamesapp-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/server.py#L43))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The application shall allow the export of excel sheets via CSV data format |
