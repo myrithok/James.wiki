@@ -502,6 +502,7 @@ High
 | Fit Criterion:|  The tool exhibits semi-automated learning all of the time |
 | Priority:|  Very High |
 
+<!---
 | ID:|  3-2-25 <a name="3-2-25"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-411-calculate-lda-model-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesSA.py#L30)) |
 --- | ---
 | Type:|  Functional |
@@ -509,7 +510,7 @@ High
 | Rationale:|  The naive bayes machine learning algorithm is very accurate |
 | Fit Criterion:|  The supervised machine learning is accurate all of the time |
 | Priority:|  Very High |
-
+--->
 
 
 ###### Data Preprocessing
