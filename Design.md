@@ -34,14 +34,16 @@
 ### [3](#3). Modules for View-Controller Design
 - [3.1](#3.1) JamesApp
     - [3.1.1](#3.1.1) Acquire Files
-    - [3.1.2](#3.1.2) Model Output
+    - [3.1.2](#3.1.2) Download Results
     - [3.1.3](#3.1.3) Buttons
     - [3.1.4](#3.1.4) Visuals
 ### [4](#4). Modules for Model Design
-- [4.1](#4.1) JamesTM
-    - [4.1.1](#4.1.1) Calculate LDA Model
-    - [4.1.2](#4.1.2) Coherence Scoring
-    - [4.1.3](#4.1.3) Find Topics
+- [4.1](#4.1) James Topic Modelling and Sentiment Analysis
+    - [4.1.1](#4.1.1) JamesCSV
+    - [4.1.2](#4.1.2) JamesClasses
+    - [4.1.3](#4.1.3) JamesPreprocessing
+    - [4.1.4](#4.1.4) JamesLDA
+    - [4.1.5](#4.1.5) JamesSA
 - [4.2](#4.2) JamesSA
     - [4.2.1](#4.2.1) Load Sentiment Model
     - [4.2.2](#4.2.2) Sentence Sentiments
