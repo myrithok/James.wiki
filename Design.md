@@ -305,7 +305,7 @@ This module contains the classes defined to store all intermediary and final res
 
 ##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
 ###### Description of Implementation
-This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-2), [(3-2-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-3), [(3-2-4)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-4), [(3-2-5)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-5), [(3-2-7)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-7), [(3-2-8)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-8), [(3-2-26)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-26), [(3-2-27)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-27), [(3-2-29)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-29))
 
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
