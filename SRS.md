@@ -764,7 +764,7 @@ High
 | Priority:|  Medium |
 --->
 
-| ID:|  4-1-1 <a name="4-1-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-))|
+| ID:|  4-1-1 <a name="4-1-1"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/FileDrop/FileDrop.js#L16))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The upload button will be disabled once execution begins |
@@ -772,7 +772,7 @@ High
 | Fit Criterion:|  The processing state will not allow further interaction with uploads. |
 | Priority:|  Medium |
 
-| ID:|  4-1-2 <a name="4-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-))|
+| ID:|  4-1-2 <a name="4-1-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/components/ApplicationDescription/ApplicationDescription.js#L16))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool will have a description on the UI that facilitates user understanding |
@@ -780,7 +780,7 @@ High
 | Fit Criterion:|  The user will be able to learn about the tool through the description all of the time |
 | Priority:|  Medium |
 
-| ID:|  4-1-3 <a name="4-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) |
+| ID:|  4-1-3 <a name="4-1-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L18), [2](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/components/Topics/Topics.js#L5)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will report each topics top-words, coherence scores, and representative sentences |
@@ -788,7 +788,7 @@ High
 | Fit Criterion:|  The tool will output topic results to the UI all of the time |
 | Priority:|  High |
 
-| ID:|  4-1-4 <a name="4-1-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-))|
+| ID:|  4-1-4 <a name="4-1-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-314-visuals-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L18), [2](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/components/Sentiments/components/DocumentSection.js#L12), [3](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/components/Sentiments/components/Sentiment.js#L3)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will report the top-topic, its weight, and scored sentiments for each document uploaded |
@@ -796,7 +796,7 @@ High
 | Fit Criterion:|  The tool will output document results to the UI all of the time |
 | Priority:|  High |
 
-| ID:|  4-1-5 <a name="4-1-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-))|
+| ID:|  4-1-5 <a name="4-1-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/components/Topics/components/Topic.js#L43))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will allow the user to hide the topics not interesting to the user |
@@ -804,7 +804,7 @@ High
 | Fit Criterion:|  The tool will hide specific results at the user discretion |
 | Priority:|  High |
 
-| ID:|  4-1-6 <a name="4-1-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-))|
+| ID:|  4-1-6 <a name="4-1-6"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/scenes/ResultsContainer/ResultsContainer.js#L55))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI will allow the navigate from the bottom of the page to the top with a button |
@@ -812,7 +812,7 @@ High
 | Fit Criterion:|  The tool will have a button to jump the results page all of the time |
 | Priority:|  Medium |
 
-| ID:|  4-1-7 <a name="4-1-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-))|
+| ID:|  4-1-7 <a name="4-1-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-313-buttons-)) (code links: [1](https://github.com/myrithok/James/blob/main/ui/src/App.js#L81))|
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool UI requires the user to input a desired number of topics |
