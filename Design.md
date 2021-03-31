@@ -319,7 +319,7 @@ This module builds a gensim topic model with the user specified number of topics
 | separateSentences   | string :'text' | list of string :'sentence' | This method is used to separate a document into a clean list of sentences  |
 | sentenceFilter   | string :'sentence' | bool | This method is used as a filter with regular expression  |
 
-##### 4.1.4 JamesLDA <a name="4.1.3"></a>
+##### 4.1.4 JamesLDA <a name="4.1.4"></a>
 ###### Description of Implementation
 This module builds a gensim topic model with the user specified number of topics for an input corpus texts. The secret in this module is the use of the gensim coherencemodel, ldamodel, and wrapper library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 ###### Module Interface Specification
@@ -331,7 +331,7 @@ This module builds a gensim topic model with the user specified number of topics
 | getTopics   | list, gensim LDAmodel | list | This method is used to find the topic distribution of a given document or sentence |
 
 
-##### 4.1.5 JamesSA <a name="4.1.3"></a>
+##### 4.1.5 JamesSA <a name="4.1.5"></a>
 ###### Description of Implementation
 The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. This modules secret is the use of Tensorflows Keras models, preprocessing, and utils library functions, as well as sklearn and Pandas and numpy for processing data.
 ###### Module Interface Specification
