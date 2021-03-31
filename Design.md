@@ -304,17 +304,17 @@ This module contains the classes defined to store all intermediary and final res
 
 
 
-##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
+##### 4.1.3 JamesLDA <a name="4.1.3"></a>
 ###### Description of Implementation
-This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+This module builds a gensim topic model with the user specified number of topics for an input corpus texts. The secret in this module is the use of the gensim coherencemodel, ldamodel, and wrapper library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
-| preProcess   | inputCorpus | jamesCorpus | This function translates the inputCorpus to preprocessed jamesCorpus  |
-| preProcessSentence   | string :'text', gensim.corpora.Dictionar| list of tuple :'(word, index)' | This method is used to preprocess individual sentences for topic modeling  |
-| jamesLemmatize   | list of string :'words', bool :'stem' | dictionary | This method is used to lemmatize and stem text for topic modeling  |
-| separateSentences   | string :'text' | list of string :'sentence' | This method is used to separate a document into a clean list of sentences  |
-| sentenceFilter   | string :'sentence' | bool | This method is used as a filter with regular expression  |
+| buildTopicModel   | jamesCorpus, int :'number of topics' | gensim LDAmodel | This method is used to produce an LDA topic model from preprocessed text  |
+| buildCoherenceModel   | jamesCorpus, gensim LDAmodel| gensim CoherenceModel | This method provides a measure of how good the topic model is  |
+| getResults   | jamesCorpus, gensim LDamodel, gensim coherenceModel | jamesResults | This method is used build the jamesResults object containing the results of a topic model |
+| getTopics   | list, gensim LDAmodel | list | This method is used to find the topic distribution of a given document or sentence |
+
 
 ##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
 ###### Description of Implementation
