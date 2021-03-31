@@ -515,7 +515,7 @@ High
 
 ###### Data Preprocessing
 
-| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L130)) |
+| ID:|  3-2-2 <a name="3-2-2"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-422-removal-of-stopwords-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L146)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall filter out numerals, stop words, and newline characters |
@@ -523,7 +523,7 @@ High
 | Fit Criterion:|  The tool must remove numerals, stop words, and newline characters first all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L134)) |
+| ID:|  3-2-3 <a name="3-2-3"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L136)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall turn all word letters to lowercase |
