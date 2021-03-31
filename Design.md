@@ -222,7 +222,7 @@ These modules contains both the view and controller elements of the MVC design p
 
 ##### 3.1.1 Acquire Files <a name="3.1.1"></a>
 ###### Description of Implementation
-This module acquires any number of user files through dropbox functionality. It keeps secret the form data for the number of files counted, the set of file names, and the contents of each file, that is transmitted via POST request to the FLASK backend server. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+This module acquires any number of user files through dropbox functionality. It keeps secret the form data for the number of files counted, the set of file names, and the contents of each file, that is transmitted via POST request to the FLASK backend server. (ref. [(3-2-15)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-15), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2), [(3-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-3))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                            | Description                                                                                              |
 |---------------------|--------------------------------------------|----------------------------------------------------------------------------------------------------------|
