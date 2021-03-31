@@ -333,11 +333,24 @@ This module builds a gensim topic model with the user specified number of topics
 
 ##### 4.1.5 JamesSA <a name="4.1.3"></a>
 ###### Description of Implementation
-The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. 
+The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. This modules secret is the use of Tensorflows Keras models, preprocessing, and utils library functions, as well as sklearn and Pandas and numpy for processing data.
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
+| readFolder  | path, trainfolder, testfolder | list :'training', list :'testing' | This function is used to gather the files for training a model    |
+| createDataSet  | list :'files' | list :'files' | This function reads through the files and generates training data  |
+| generateSOData   | | csv | This function creates a dataframe of training and test data and produces the csv file of the data  |
+| read_file   | str :'filename', str :'filetype | txt | This function reads the data from a csv file  |
+| preprocess_data   | dataframe | dataframe | This function preprocesses data with regular expressions  |
+| get_tokenizer   | dataframe, int :'num features' | tokenizer | This function creates a dictionary based on word frequency |
 | getSentenceTopics   | corpus, ldamodel | integer | input an ldamodel and a corpus (bow form of string) and get the most likely topic of a sentence  |
+| train_RNN  | str :'files', int :'features', str :'name' | keras models sequential | This function performs training the data set with markers |
+| load_RNN   | str :'name' | model_RNN | This function loads a pretrained model  |
+| getSentenceSentiment   | model_RNN, str :'doc' | float :'sentiment'| This function gets the score of an input string determined by the model  |
+| RNN_prediction   |  model_RNN, str :'doc' | RNNprediction | This function makes sentiment predictions based on a model   |
+| reTrainModel   | modelType, int :'features', str :'model name' | model | This function retrains the model with a specified dataset |
+| getPredictor  | str :'model name', str :'files', int :'features' | model, tokenize| This function loads an RNN_predictor for a specified number of features |
+
 
 #### 4.2 JamesSA <a name="4.2"></a>
 The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. 
