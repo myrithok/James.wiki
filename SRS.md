@@ -531,7 +531,7 @@ High
 | Fit Criterion:|  The tool must turn all letters within a new text to lowercase every time |
 | Priority:|  Very High |
 
-| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L134)) |
+| ID:|  3-2-4 <a name="3-2-4"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L132)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall break strings into tokens of words |
@@ -539,7 +539,7 @@ High
 | Fit Criterion:|  The tool must tokenize new text all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L124)) |
+| ID:|  3-2-5 <a name="3-2-5"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-427-stemming-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L150)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall perform stemming to reduce each word to its stem |
@@ -557,7 +557,7 @@ High
 | Priority:|  Very High |
 --->
 
-| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-433-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L146)) |
+| ID:|  3-2-7 <a name="3-2-7"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-423-lemmatization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L148)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall lemmatize the data so words of various forms will be converted to their lemma form. |
@@ -565,7 +565,7 @@ High
 | Fit Criterion:|  The tool must run a new text through lemmatization all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-431-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L132)) |
+| ID:|  3-2-8 <a name="3-2-8"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-421-tokenization-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L129)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool shall remove noise from the data using regular expressions. |
@@ -573,7 +573,7 @@ High
 | Fit Criterion:|  The tool will remove noise from a new text all of the time. |
 | Priority:|  Very High |
 
-| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-434-create-dictionary-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L53)) |
+| ID:|  3-2-26 <a name="3-2-26"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-424-create-dictionary-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L59)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool creates a dictionary of the corpora list of words |
@@ -581,7 +581,7 @@ High
 | Fit Criterion:|  The will requires a dictionary for modelling all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-435-create-corpus-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L57), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L410)) |
+| ID:|  3-2-27 <a name="3-2-27"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-425-create-corpus-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L64), [2](https://github.com/myrithok/James/blob/main/api/jamesClasses.py#L597)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool creates a corpus, which is a vector form of words and there frequencies |
@@ -589,7 +589,7 @@ High
 | Fit Criterion:|  The tool will require a corpus for machine learning all of the time |
 | Priority:|  Very High |
 
-| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-436-separate-sentences-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesMain.py#L35), [2](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L40), [3](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L165)) |
+| ID:|  3-2-29 <a name="3-2-29"></a> (design wiki links: [1](https://github.com/myrithok/James/wiki/Design#user-content-426-separate-sentences-)) (code links: [1](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L46), [2](https://github.com/myrithok/James/blob/main/api/jamesPreProcessing.py#L167)) |
 --- | ---
 | Type:|  Functional |
 | Description:|  The tool converts text into a list of distinct sentences |
