@@ -85,6 +85,7 @@
 * (3-2-9) The tool now requires that the user must specify the number of topics
 * (3-2-30) The tool now requires the user must specify the number of topics
 * (3-2-23) The tool does not support visualization of statistical results on the UI
+* (3-2-20) The tool no longer supports storing historical results
 
 ###### Changes
 * [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23) The statistical results of the application are acquired in a downloadable file instead of on screen display.. 
