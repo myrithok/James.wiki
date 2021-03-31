@@ -11,22 +11,16 @@
 
 ### Usage
 
-- From the root, navigate to the the `ui` directory with:
-
-```code
-cd ui
-```
-
 - Install dependencies with:
 
 ```code
-npm i
+npm i --prefix ui
 ```
 
 - Run tests with:
 
 ```code
-npm run tests
+npm run tests --prefix ui
 ```
 
 ## Back End
