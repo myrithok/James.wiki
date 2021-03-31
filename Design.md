@@ -267,7 +267,7 @@ This module implements the interface for communicating the state of the tool and
 
 ## 4. Modules for Model Design <a name="4"></a>
 The Model Design section contains all the modules comprising the model elements of the MVC. It encompasses all of the methods necessary to fulfill the algorithmic requirements specified by the SRS. The outputted results are passed to the view and controller and presented to the user.
-#### 4.1 JamesTM <a name="4.1"></a>
+#### 4.1 James TM and SA <a name="4.1"></a>
 These modules belong to the 'api' class of python functions which process text files on the back end. The module includes functions for training a topic model and making predictions with a trained model.
 ###### Required Libraries
 | Name              | Description                                                |
@@ -278,6 +278,7 @@ These modules belong to the 'api' class of python functions which process text f
 | 4. Scikit-learn   | Machine learning models                                    |
 | 5. Numpy          | Multi-dimensional arrays and matrices                      |
 | 6. Beautiful Soup | Parsing HTML and XML documents                             |
+
 ##### 4.1.1 JamesCSV <a name="4.1.1"></a>
 ###### Description of Implementation
 This module contains the methods to convert the processed results into a 'csv' file. This module is called by the 'Server' module. This modules secret is converting a JSON object to a 2D list. (ref. [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
@@ -328,17 +329,9 @@ This module builds a gensim topic model with the user specified number of topics
 | getTopics   | list, gensim LDAmodel | list | This method is used to find the topic distribution of a given document or sentence |
 
 
-##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
+##### 4.1.5 JamesSA <a name="4.1.3"></a>
 ###### Description of Implementation
-This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
-###### Module Interface Specification
-| Access Program Name | Parameters       | Output  | Description                                                                                      |
-|---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
-| getSentenceTopics   | corpus, ldamodel | integer | input an ldamodel and a corpus (bow form of string) and get the most likely topic of a sentence  |
-
-##### 4.1.3 JamesPreprocessing <a name="4.1.3"></a>
-###### Description of Implementation
-This module handles all preprocessing for the input corpus to prepare it for topic modelling and sentiment analysis. The secret in this module is the use of the gensim simple_preprocess library method, and the nltk lemmatizing, and stemming library methods.  (ref. [(3-2-11)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-11))
+The Sentiment Analysis Modules encapsulate the sentiment analysis including both training the model and making predictions. Training the model involves pre-processing labelled training data and fitting a model to the data. Predicting involves pre-processing input data and computing an output using the trained model. 
 ###### Module Interface Specification
 | Access Program Name | Parameters       | Output  | Description                                                                                      |
 |---------------------|------------------|---------|--------------------------------------------------------------------------------------------------|
