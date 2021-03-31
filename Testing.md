@@ -11,6 +11,8 @@
 
 ### Usage
 
+From the root:
+
 - Install dependencies with:
 
 ```code
