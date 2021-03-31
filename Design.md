@@ -255,7 +255,7 @@ This module implements the interface for user interaction on the webpage. There 
 ##### 3.1.4 Visuals <a name="3.1.4"></a>
 ###### Description of Implementation
 This module implements the interface for communicating the state of the tool and the summary results. The user is shown through graphics on the interface that the model is processing, and the results from the last execution. The modules secret is design details for each graphic. 
-(ref. [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
+(ref. [(3-2-19)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-19), [(3-2-23)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-23), [(3-2-20)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-20), [(4-1-3)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-3), [(4-1-4)](https://github.com/myrithok/James/wiki/SRS#user-content-4-1-4), [(3-1-1)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-1), [(3-1-2)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-2))
 ###### Module Interface Specification
 | Access Program Name | Parameters Used                                          | Description                                                                                       |
 |---------------------|----------------------------------------------------------|---------------------------------------------------------------------------------------------------|
