@@ -802,6 +802,22 @@ High
 | Fit Criterion:|  The tool will hide specific results at the user discretion |
 | Priority:|  High |
 
+| ID:|  4-1-6 <a name="4-1-6"></a> |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool UI will allow the navigate from the bottom of the page to the top with a button |
+| Rationale:|  The user will be able to skip to the top of page for pages with long results |
+| Fit Criterion:|  The tool will have a button to jump the results page all of the time |
+| Priority:|  Medium |
+
+| ID:|  4-1-7 <a name="4-1-7"></a> |
+--- | ---
+| Type:|  Functional |
+| Description:|  The tool UI requires the user to input a desired number of topics |
+| Rationale:|  Inputting the number of topics substantially increases execution time |
+| Fit Criterion:|  The tool will execute faster for the user all of the time  |
+| Priority:|  High |
+
 #### 3.3 Usability Requirements  <a name="3.3"></a>
 
 ###### Cultural and Political Requirements
