@@ -268,7 +268,7 @@ This module implements the interface for communicating the state of the tool and
 ## 4. Modules for Model Design <a name="4"></a>
 The Model Design section contains all the modules comprising the model elements of the MVC. It encompasses all of the methods necessary to fulfill the algorithmic requirements specified by the SRS. The outputted results are passed to the view and controller and presented to the user.
 #### 4.1 JamesTM <a name="4.1"></a>
-These modules function on the preprocessed text files. The module includes functions for training a topic model and making predictions with a trained model.
+These modules belong to the 'api' class of python functions which process text files on the back end. The module includes functions for training a topic model and making predictions with a trained model.
 ###### Required Libraries
 | Name              | Description                                                |
 |-------------------|------------------------------------------------------------|
@@ -278,78 +278,33 @@ These modules function on the preprocessed text files. The module includes funct
 | 4. Scikit-learn   | Machine learning models                                    |
 | 5. Numpy          | Multi-dimensional arrays and matrices                      |
 | 6. Beautiful Soup | Parsing HTML and XML documents                             |
-##### 4.1.1 Calculate LDA Model <a name="4.1.1"></a>
+##### 4.1.1 JamesCSV <a name="4.1.1"></a>
 ###### Description of Implementation
-This module creates the LDA topic model with the preprocessed input of corpus and dictionary. This module’s secret is the use of the ldamodel function from the gensim library. (ref. [(3-2-10)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-10))
+This module contains the methods to convert the processed results into a 'csv' file. This module is called by the 'Server' module. This modules secret is converting a JSON object to a 2D list. (ref. [(3-1-6)](https://github.com/myrithok/James/wiki/SRS#user-content-3-1-6))
 ###### Module Interface Specification
 | Access Program Name | Parameters                  | Output   | Description                        |
 |---------------------|-----------------------------|----------|------------------------------------|
-| buildTopicModel     | corpus, dictionary, integer | ldamodel | build LDA with preprocessed inputs |
-###### Module Internal Design
+| makeCSV    | JSON object| 2D list | build csv from JSON results object |
 
-```python
-def buildTopicModel(corpus, topicNum):
- settings = jamesTMSettings()
- ldaModel = ldamodel.LdaModel(corpus=corpus.getBoW(),
-                                 num_topics=topicNum,
-                                 id2word=corpus.dic,
-                                 chunksize=settings['chunkSize'],
-                                 alpha=settings['alpha'],
-                                 eta=settings['eta'],
-                                 iterations=settings['iterations'],
-                                 passes=settings['passes'],
-                                 eval_every=settings['evalEvery'])
-  return ldaModel
-```
-
-##### 4.1.2 Coherence Scoring <a name="4.1.2"></a>
+##### 4.1.2 JamesClasses <a name="4.1.2"></a>
 ###### Description of Implementation
-Any number of topics can be specified for a given topic model, but the optimal number can be inferred from the highest coherence score. A group of LDA models are calculated and compared by coherence, and the number of topics with best score is returned. This module’s secret is the use of the previous module to build LDA and also hides all the scores generated except the best one. (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
+This module contains the classes defined to store all intermediary and final results from processing. This module secrets are the encapsulation of data within classes.  (ref. [(3-2-9)](https://github.com/myrithok/James/wiki/SRS#user-content-3-2-9))
 ###### Module Interface Specification
 | Access Program Name | Parameters         | Output  | Description                                              |   |
 |---------------------|--------------------|---------|----------------------------------------------------------|---|
-| optimal_coherence   | dictionary, corpus | integer | return the number of topics with optimal coherence score |   |
-###### Module Internal Design
-```python
-def buildBestCoherenceTopicModel(corpus):
-    '''
-    This method is used to the ideal number of topics for a topic model when
-    a number is not specified by the user
-    This is done by building a topic model for each number of topics between 2 and
-    a maximum, then picking the topic model from these that had the highest average
-    coherence score for its topics
-    Parameters
-    ----------
-            corpus: jamesCorpus
-                    the corpus to be modeled, as a jamesCorpus
-                    object (imported from jamesClasses)
-    Output
-    ------
-            gensim.models.ldamodel
-                    the topic model generated from the input corpus
-    '''
-    # Import the maximum number of topics to try from jamesConfig
-    maximum = jamesTopicMaximum()
-    # Initialize each variable to test the max
-    topScore = topModel = currentModel = currentResults = currentScore = None
-    # Iterate through each number of topics to try, between 2 and the maximum (inclusive)
-    for n in range(2, maximum + 1):
-        # Build the topic model for the current number of topics using buildTopicModel found above
-        currentModel = buildTopicModel(corpus, n)
-        # Get the topic results for the built topic model
-        currentResults = currentModel.top_topics(corpus.getBoW())
-        # Find the average coherence score for the topics in the current model
-        currentScore = (sum([t[1] for t in currentResults]) / len(currentResults))
-        # If this model has a higher average coherence score than the current best,
-        #   or it is the first model generated, store this model and score as the
-        #   top model and score
-        if topScore == None or currentScore > topScore:
-            topScore = currentScore
-            topModel = currentModel
-    # Return the top model that was found
-    return topModel
+| corpusDoc   | string :'text title', string :'text contents' | | this class is used to represent a single document within a corpus |   |
+| jamesCorpus   | list :'docs', gensim.corpora.Dictionary, dictionary : 'lemma stems' | | this class is used to represent preprocessed corpus |   |
+| inputCorpus   | | | this class is used prior to preprocessing to represent input files |   |
+| docTopic   | tuple :'(int 'topic number', float 'weight') | | This class is used to represent the results of a single topic for
+    a single document |   |
+| docResults   | string :'doc title', list of tuple :'(topic number, weight)' | | This class is used to represent the results of analyzing all topics for a single document |   |
+| exampleSentence   | string :'sentence', float :'weight' | | This class is used to represent a single topic example sentence and its corresponding weight towards the current topic |   |
+| topicWord   | string :'word', float :'weight' | | This class is used to represent a single word and its corresponding weight
+    in the result set of a single topic |   |
+| topicResults  | int :'topicNum', list of tuple: '(float, str)', float: 'coherence' | | This class represents the results of a single topic from a gensim ldamodel |   |
+| jamesResults  | list :'topicOut', float :'coherence of model', list float :'coherence of topic' | | This class represents the results of this application |   |
 
-```
+
 
 ##### 4.1.3 Find Topics <a name="4.1.3"></a>
 ###### Description of Implementation
