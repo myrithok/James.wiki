@@ -22,7 +22,7 @@ npm i --prefix ui
 - Run tests with:
 
 ```code
-npm run tests --prefix ui
+npm run test --prefix ui
 ```
 
 ## Back End
