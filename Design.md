@@ -1,10 +1,13 @@
-> Rev. 1
-
 > Design Documentation
 
 > **James Project**
 
-> **Prepared By**: Team James - Andrew Mitchell, Esam Haris, Indika Wijesundera, Robert Vardy, Samuel Alderson
+> **Prepared By**: Team James<br/>
+>Andrew Mitchell<br/>
+>Esam Haris<br/>
+>Indika Wijesundera<br/>
+>Robert Vardy<br/>
+>Samuel Alderson
 
 > **Instructor**: Dr. Jacques Carette 
 
