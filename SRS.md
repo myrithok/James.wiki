@@ -4,9 +4,7 @@
 
 > **James Project** 
 
-> **Prepared By**: Team James
-
-Andrew Mitchell
+> **Prepared By**: Team James\nAndrew Mitchell
 
 Esam Haris
 
