@@ -1,5 +1,11 @@
 # How to run the tests
 
+To run James locally, checkout the dev branch with:
+
+```code
+git checkout dev
+```
+
 ## Front End
 
 - Written in JavaScript with React
