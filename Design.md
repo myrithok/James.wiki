@@ -278,6 +278,7 @@ These modules belong to the 'api' class of python functions which process text f
 | 4. Scikit-learn   | Machine learning models                                    |
 | 5. Numpy          | Multi-dimensional arrays and matrices                      |
 | 6. Beautiful Soup | Parsing HTML and XML documents                             |
+| 7. Tensorflow     | Machine learning models                                    |
 
 ##### 4.1.1 JamesCSV <a name="4.1.1"></a>
 ###### Description of Implementation
