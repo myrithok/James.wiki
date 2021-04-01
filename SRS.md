@@ -1,31 +1,8 @@
 > Rev. 1
 
-
-
-
-
-
-
-
-
-
 > Software Requirement Specification
 
 > **James Project** 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 > **Prepared By**: Team James
 Andrew Mitchell
@@ -38,7 +15,7 @@ Samuel Alderson
 
 > **Course**: Computer Science 4ZP6
 
-> **Date**: March 30th, 2021
+> **Date**: March 3st, 2021
 # Table of Contents
 ### [1](#1). Introduction
 - [1.1](#1.1) The Purpose of the Project
