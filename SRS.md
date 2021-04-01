@@ -1,5 +1,3 @@
-> Rev. 1
-
 > Software Requirement Specification
 
 > **James Project** 
