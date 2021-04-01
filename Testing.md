@@ -13,21 +13,25 @@
 
 From the root:
 
-- Install dependencies with:
+- move into the ui folder with:
 
 ```code
-npm i --prefix ui
+cd ui
 ```
 
-- Run tests with:
+- install dependencies with:
 
 ```code
-npm run test --prefix ui
+npm i
+```
+
+- run tests with:
+
+```code
+npm run test
 ```
 
 ## Back End
-
-To run the tests for the backend, ensure that the server is running:
 
 - Written in python with flask, but also uses java (needed for LDA topic model)
 
@@ -36,6 +40,8 @@ To run the tests for the backend, ensure that the server is running:
 - python3
 - pip3
 - java 
+- git
+- locust
 
 ### Usage
 
